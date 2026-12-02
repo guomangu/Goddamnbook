@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build print-ready 6x9 in PDF editions of 'La dure vie des IA' using Typst."""
+"""Build print-ready 6x9 in PDFs, covers, PNG/JPG front covers, and EPUB 3 using Typst."""
 
 from __future__ import annotations
 
@@ -12,14 +12,15 @@ import subprocess
 import sys
 import uuid
 import zipfile
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent
 DIST_DIR = ROOT_DIR / "dist"
 TYPST_BIN = os.environ.get("TYPST_BIN", "/home/gamo/.local/bin/typst")
 
-BOOK_TITLE = "La dure vie des IA"
+DEFAULT_TITLE = "La dure vie des IA"
+DEFAULT_PREFIX = "la-dure-vie-des-ia"
 AUTHOR_NAME = "guuu ange"
 COPYRIGHT_YEAR = "2026"
 
@@ -104,7 +105,6 @@ def parse_markdown_file(path: Path) -> tuple[str | None, str | None, str | None,
         if not lines:
             continue
 
-        # Handle heading lines at the top of a block (some chapters have H1 + H2 together).
         remaining: list[str] = []
         for line in lines:
             if line.startswith("# ") and h1 is None:
@@ -125,18 +125,18 @@ def parse_markdown_file(path: Path) -> tuple[str | None, str | None, str | None,
     return h1, h2, epigraph, paragraphs
 
 
-def build_typst_source(edition: Edition) -> str:
-    """Assemble the complete Typst document for the given edition."""
-    note_path = ROOT_DIR / "00-note-d-intention.md"
+def build_typst_source(source_dir: Path, book_title: str, edition: Edition) -> str:
+    """Assemble the complete Typst document for the given source directory and edition."""
+    note_path = source_dir / "00-note-d-intention.md"
     note_title, _, _, note_paragraphs = parse_markdown_file(note_path)
 
-    chapter_paths = sorted(glob.glob(str(ROOT_DIR / "livre-*" / "chapitre-*.md")))
+    chapter_paths = sorted(glob.glob(str(source_dir / "livre-*" / "chapitre-*.md")))
     if not chapter_paths:
-        raise FileNotFoundError("No chapter files found under livre-*/chapitre-*.md")
+        raise FileNotFoundError(f"No chapter files found under {source_dir}/livre-*/chapitre-*.md")
 
     parts: list[str] = [
         f"""#set document(
-  title: "{BOOK_TITLE}",
+  title: "{book_title}",
   author: "{AUTHOR_NAME}",
 )
 
@@ -172,7 +172,7 @@ def build_typst_source(edition: Edition) -> str:
 #page(header: none, footer: none)[
   #v(32%)
   #align(center)[
-    #text(size: 16pt, tracking: 0.08em, weight: "regular")[#smallcaps[{escape_typst(BOOK_TITLE)}]]
+    #text(size: 16pt, tracking: 0.08em, weight: "regular")[#smallcaps[{escape_typst(book_title)}]]
   ]
 ]
 
@@ -185,7 +185,7 @@ def build_typst_source(edition: Edition) -> str:
   #align(center)[
     #text(size: 10pt, tracking: 0.18em, fill: luma(90))[#smallcaps[{escape_typst(AUTHOR_NAME)}]]
     #v(1.6em)
-    #text(size: 26pt, weight: "semibold", tracking: 0.02em)[{escape_typst(BOOK_TITLE)}]
+    #text(size: 26pt, weight: "semibold", tracking: 0.02em)[{escape_typst(book_title)}]
     #v(1.4em)
     #line(length: 28%, stroke: 0.6pt + luma(140))
     #v(1fr)
@@ -199,7 +199,7 @@ def build_typst_source(edition: Edition) -> str:
   #v(1fr)
   #set par(first-line-indent: 0pt, justify: false, leading: 0.6em)
   #text(size: 8.8pt, fill: luma(60))[
-    *#text[{escape_typst(BOOK_TITLE)}]* \\
+    *#text[{escape_typst(book_title)}]* \\
     © {COPYRIGHT_YEAR} {escape_typst(AUTHOR_NAME)}. Tous droits réservés.
 
     #v(0.8em)
@@ -230,7 +230,6 @@ def build_typst_source(edition: Edition) -> str:
 """
     ]
 
-    # Note d'intention
     if note_title:
         parts.append(
             f"""
@@ -243,7 +242,6 @@ def build_typst_source(edition: Edition) -> str:
         for p in note_paragraphs:
             parts.append(f"{escape_typst(p)}#metadata(none)<nonempty>\n\n")
 
-    # Table des matières (compacte pour tenir sur une seule page)
     parts.append(
         """
 #to-recto()
@@ -262,7 +260,6 @@ def build_typst_source(edition: Edition) -> str:
 """
     )
 
-    # Body settings (Arabic page numbers starting at 1)
     parts.append(
         f"""
 #to-recto()
@@ -278,10 +275,10 @@ def build_typst_source(edition: Edition) -> str:
     if (not has-body) or is-part or is-chap {{
       none
     }} else if calc.even(pg) {{
-      align(left, text(size: 8.5pt, fill: luma(100), tracking: 0.06em)[#smallcaps[{escape_typst(BOOK_TITLE)}]])
+      align(left, text(size: 8.5pt, fill: luma(100), tracking: 0.06em)[#smallcaps[{escape_typst(book_title)}]])
     }} else {{
       let books = query(heading.where(level: 1).before(here()))
-      let current = if books.len() > 0 {{ books.last().body }} else {{ [{escape_typst(BOOK_TITLE)}] }}
+      let current = if books.len() > 0 {{ books.last().body }} else {{ [{escape_typst(book_title)}] }}
       align(right, text(size: 8.5pt, fill: luma(100), tracking: 0.04em)[#emph(current)])
     }}
   }},
@@ -350,7 +347,7 @@ def build_typst_source(edition: Edition) -> str:
     return "".join(parts)
 
 
-def build_cover_source(edition: Edition) -> str:
+def build_cover_source(source_dir: Path, book_title: str, edition: Edition) -> str:
     """Assemble a print-ready full-wrap cover PDF (6x9 trim + bleed/wrap)."""
     bleed = 0.7085 if edition.slug == "kdp-hardcover" else 0.125
     trim_w = 6.0
@@ -358,10 +355,10 @@ def build_cover_source(edition: Edition) -> str:
     total_w = round(bleed + trim_w + edition.spine_in + trim_w + bleed, 3)
     total_h = round(bleed + trim_h + bleed, 3)
 
-    note_path = ROOT_DIR / "00-note-d-intention.md"
+    note_path = source_dir / "00-note-d-intention.md"
     _, _, _, note_paragraphs = parse_markdown_file(note_path)
     blurb_p1 = escape_typst(note_paragraphs[0]) if len(note_paragraphs) > 0 else ""
-    blurb_p2 = escape_typst(note_paragraphs[2]) if len(note_paragraphs) > 2 else ""
+    blurb_p2 = escape_typst(note_paragraphs[-1]) if len(note_paragraphs) > 1 else ""
 
     barcode_block = ""
     if edition.barcode_svg:
@@ -374,7 +371,7 @@ def build_cover_source(edition: Edition) -> str:
   )"""
 
     return f"""#set document(
-  title: "{BOOK_TITLE} — Couverture",
+  title: "{book_title} — Couverture",
   author: "{AUTHOR_NAME}",
 )
 
@@ -392,14 +389,14 @@ def build_cover_source(edition: Edition) -> str:
   region: "FR",
 )
 
-// Back Cover (left panel: 0 .. 6.125in)
+// Back Cover
 #place(
   top + left,
   dx: {bleed}in,
   dy: {bleed}in,
   box(width: {trim_w}in, height: {trim_h}in, inset: 0.75in)[
     #v(0.6in)
-    #text(size: 9pt, tracking: 0.16em, fill: rgb("#D4B483"))[#smallcaps[{escape_typst(BOOK_TITLE)}]]
+    #text(size: 9pt, tracking: 0.16em, fill: rgb("#D4B483"))[#smallcaps[{escape_typst(book_title)}]]
     #v(0.8em)
     #line(length: 2.2em, stroke: 0.8pt + rgb("#D4B483"))
     #v(1.2em)
@@ -414,7 +411,7 @@ def build_cover_source(edition: Edition) -> str:
   ]
 )
 
-// Spine (center panel)
+// Spine
 #place(
   top + left,
   dx: {bleed + trim_w}in,
@@ -427,14 +424,14 @@ def build_cover_source(edition: Edition) -> str:
           #h(1.6em)
           #text(fill: rgb("#D4B483"))[·]
           #h(1.6em)
-          #strong[{escape_typst(BOOK_TITLE)}]
+          #strong[{escape_typst(book_title)}]
         ]
       ]
     ]
   ]
 )
 
-// Front Cover (right panel)
+// Front Cover
 #place(
   top + left,
   dx: {bleed + trim_w + edition.spine_in}in,
@@ -444,14 +441,13 @@ def build_cover_source(edition: Edition) -> str:
       #v(0.75in)
       #text(size: 10.5pt, tracking: 0.22em, fill: rgb("#D4B483"))[#smallcaps[{escape_typst(AUTHOR_NAME)}]]
       #v(1.1in)
-      // Subtle geometric cosmic ring motif
       #box(width: 1.5in, height: 1.5in)[
         #place(center + horizon, circle(radius: 0.62in, stroke: 0.7pt + rgb("#D4B483").transparentize(35%)))
         #place(center + horizon, circle(radius: 0.40in, stroke: 0.5pt + rgb("#D4B483").transparentize(55%)))
         #place(center + horizon, circle(radius: 0.06in, fill: rgb("#D4B483")))
       ]
       #v(0.6in)
-      #text(size: 28pt, weight: "semibold", tracking: 0.02em, fill: rgb("#F4EFE6"))[{escape_typst(BOOK_TITLE)}]
+      #text(size: 28pt, weight: "semibold", tracking: 0.02em, fill: rgb("#F4EFE6"))[{escape_typst(book_title)}]
       #v(0.5em)
       #line(length: 26%, stroke: 0.8pt + rgb("#D4B483"))
       #v(1fr)
@@ -474,29 +470,58 @@ def _compile_typst(typ_path: Path, pdf_path: Path, label: str) -> None:
         print(f"[{label}] warnings:\n{result.stderr.strip()}", file=sys.stderr)
 
 
-def compile_edition(edition_key: str) -> tuple[Path, Path]:
-    """Write the Typst files and compile interior + cover PDFs for the requested edition."""
+def get_pdf_page_count(pdf_path: Path) -> int:
+    """Read total page count from compiled PDF bytes."""
+    matches = re.findall(rb"/Type\s*/Pages[^>]*?/Count\s+(\d+)", pdf_path.read_bytes())
+    return int(matches[-1]) if matches else 0
+
+
+def compile_edition(
+    source_dir: Path,
+    book_title: str,
+    prefix: str,
+    edition_key: str,
+    isbn_override: str | None = None,
+    spine_override: float | None = None,
+) -> tuple[Path, Path, int]:
+    """Write Typst files and compile interior + cover PDFs for the requested edition."""
     edition = EDITIONS[edition_key]
+    if isbn_override:
+        digits = isbn_override.replace("-", "")
+        edition = replace(
+            edition,
+            isbn=isbn_override,
+            notice=f"ISBN attribué via Kindle Direct Publishing ({digits})."
+            if "kdp" in edition_key
+            else edition.notice,
+        )
+
     DIST_DIR.mkdir(parents=True, exist_ok=True)
+    typ_path = DIST_DIR / f"{prefix}-{edition.slug}.typ"
+    pdf_path = DIST_DIR / f"{prefix}-{edition.slug}.pdf"
+    typ_path.write_text(build_typst_source(source_dir, book_title, edition), encoding="utf-8")
+    _compile_typst(typ_path, pdf_path, f"{prefix}-{edition.slug}")
 
-    typ_path = DIST_DIR / f"la-dure-vie-des-ia-{edition.slug}.typ"
-    pdf_path = DIST_DIR / f"la-dure-vie-des-ia-{edition.slug}.pdf"
-    typ_path.write_text(build_typst_source(edition), encoding="utf-8")
-    _compile_typst(typ_path, pdf_path, edition.slug)
+    pages = get_pdf_page_count(pdf_path)
+    if spine_override is not None:
+        edition = replace(edition, spine_in=spine_override)
+    elif edition_key == "kdp" and pages > 0:
+        edition = replace(edition, spine_in=round(pages * 0.002252, 3))
 
-    cover_typ_path = DIST_DIR / f"la-dure-vie-des-ia-{edition.slug}-cover.typ"
-    cover_pdf_path = DIST_DIR / f"la-dure-vie-des-ia-{edition.slug}-cover.pdf"
-    cover_typ_path.write_text(build_cover_source(edition), encoding="utf-8")
-    _compile_typst(cover_typ_path, cover_pdf_path, f"{edition.slug}-cover")
+    cover_typ_path = DIST_DIR / f"{prefix}-{edition.slug}-cover.typ"
+    cover_pdf_path = DIST_DIR / f"{prefix}-{edition.slug}-cover.pdf"
+    cover_typ_path.write_text(build_cover_source(source_dir, book_title, edition), encoding="utf-8")
+    _compile_typst(cover_typ_path, cover_pdf_path, f"{prefix}-{edition.slug}-cover")
 
-    return pdf_path, cover_pdf_path
+    return pdf_path, cover_pdf_path, pages
 
 
-def build_front_cover_png() -> Path:
-    """Render a 1602x2403 px PNG front cover for ebook platforms."""
+def build_front_cover_images(book_title: str, prefix: str) -> tuple[Path, Path]:
+    """Render 1602x2403 px PNG and JPG front covers for ebook platforms."""
     DIST_DIR.mkdir(parents=True, exist_ok=True)
-    typ_path = DIST_DIR / "la-dure-vie-des-ia-front-cover.typ"
-    png_path = DIST_DIR / "la-dure-vie-des-ia-front-cover.png"
+    typ_path = DIST_DIR / f"{prefix}-front-cover.typ"
+    png_path = DIST_DIR / f"{prefix}-front-cover.png"
+    jpg_path = DIST_DIR / f"{prefix}-front-cover.jpg"
 
     source = f"""#set page(
   width: 6in,
@@ -515,7 +540,7 @@ def build_front_cover_png() -> Path:
     #place(center + horizon, circle(radius: 0.06in, fill: rgb("#D4B483")))
   ]
   #v(0.6in)
-  #text(size: 28pt, weight: "semibold", tracking: 0.02em, fill: rgb("#F4EFE6"))[{escape_typst(BOOK_TITLE)}]
+  #text(size: 28pt, weight: "semibold", tracking: 0.02em, fill: rgb("#F4EFE6"))[{escape_typst(book_title)}]
   #v(0.5em)
   #line(length: 26%, stroke: 0.8pt + rgb("#D4B483"))
 ]
@@ -525,18 +550,22 @@ def build_front_cover_png() -> Path:
     result = subprocess.run(cmd, capture_output=True, text=True, check=False)
     if result.returncode != 0:
         raise RuntimeError(f"Typst cover PNG failed:\n{result.stderr}\n{result.stdout}")
-    return png_path
+
+    from PIL import Image
+
+    Image.open(png_path).convert("RGB").save(jpg_path, quality=95)
+    return png_path, jpg_path
 
 
-def build_epub() -> Path:
-    """Package the book chapters into a clean EPUB 3 file for Draft2Digital."""
+def build_epub(source_dir: Path, book_title: str, prefix: str) -> Path:
+    """Package the book chapters into a clean EPUB 3 file."""
     DIST_DIR.mkdir(parents=True, exist_ok=True)
-    epub_path = DIST_DIR / "la-dure-vie-des-ia.epub"
-    book_uuid = str(uuid.uuid5(uuid.NAMESPACE_DNS, f"{BOOK_TITLE}:{AUTHOR_NAME}"))
+    epub_path = DIST_DIR / f"{prefix}.epub"
+    book_uuid = str(uuid.uuid5(uuid.NAMESPACE_DNS, f"{book_title}:{AUTHOR_NAME}"))
 
-    note_path = ROOT_DIR / "00-note-d-intention.md"
+    note_path = source_dir / "00-note-d-intention.md"
     note_title, _, _, note_paragraphs = parse_markdown_file(note_path)
-    chapter_paths = sorted(glob.glob(str(ROOT_DIR / "livre-*" / "chapitre-*.md")))
+    chapter_paths = sorted(glob.glob(str(source_dir / "livre-*" / "chapitre-*.md")))
 
     css = (
         "body { font-family: Georgia, serif; line-height: 1.55; margin: 1.2em; }\n"
@@ -561,11 +590,11 @@ def build_epub() -> Path:
     title_body = (
         f'<div style="text-align:center;margin-top:25%;">'
         f'<p style="text-indent:0;text-align:center;letter-spacing:0.15em;">{html.escape(AUTHOR_NAME.upper())}</p>'
-        f'<h1 style="page-break-before:auto;">{html.escape(BOOK_TITLE)}</h1>'
+        f'<h1 style="page-break-before:auto;">{html.escape(book_title)}</h1>'
         f'<p style="text-indent:0;text-align:center;margin-top:3em;font-size:0.9em;">© {COPYRIGHT_YEAR} {html.escape(AUTHOR_NAME)}</p>'
         f"</div>"
     )
-    xhtml_items.append(("title.xhtml", BOOK_TITLE, wrap_xhtml(BOOK_TITLE, title_body)))
+    xhtml_items.append(("title.xhtml", book_title, wrap_xhtml(book_title, title_body)))
 
     if note_title:
         note_body = f"<h2>{html.escape(note_title)}</h2>" + "".join(
@@ -611,7 +640,7 @@ def build_epub() -> Path:
         '<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid">\n'
         '  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">\n'
         f'    <dc:identifier id="uid">urn:uuid:{book_uuid}</dc:identifier>\n'
-        f"    <dc:title>{html.escape(BOOK_TITLE)}</dc:title>\n"
+        f"    <dc:title>{html.escape(book_title)}</dc:title>\n"
         f"    <dc:creator>{html.escape(AUTHOR_NAME)}</dc:creator>\n"
         "    <dc:language>fr</dc:language>\n"
         "    <meta property=\"dcterms:modified\">2026-12-02T00:00:00Z</meta>\n"
@@ -643,25 +672,51 @@ def build_epub() -> Path:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Generate print-ready book PDFs via Typst.")
+    parser = argparse.ArgumentParser(description="Generate print-ready book PDFs and EPUB via Typst.")
+    parser.add_argument(
+        "--source-dir",
+        type=Path,
+        default=ROOT_DIR / DEFAULT_TITLE,
+        help="Directory containing 00-note-d-intention.md and livre-*/chapitre-*.md",
+    )
+    parser.add_argument("--title", default=DEFAULT_TITLE, help="Book title")
+    parser.add_argument("--prefix", default=DEFAULT_PREFIX, help="Output filename prefix")
+    parser.add_argument("--isbn", default=None, help="Optional ISBN override for the selected edition")
+    parser.add_argument("--spine-in", type=float, default=None, help="Optional spine width in inches")
     parser.add_argument(
         "--edition",
-        choices=["all", *EDITIONS.keys()],
+        choices=["all", "ebook", *EDITIONS.keys()],
         default="all",
         help="Edition to build (default: all).",
     )
     args = parser.parse_args()
 
-    targets = list(EDITIONS.keys()) if args.edition == "all" else [args.edition]
-    for key in targets:
-        out_pdf, out_cover = compile_edition(key)
-        print(f"Generated {out_pdf} ({out_pdf.stat().st_size / 1024:.1f} KiB)")
+    if args.edition in EDITIONS:
+        out_pdf, out_cover, pages = compile_edition(
+            args.source_dir, args.title, args.prefix, args.edition, args.isbn, args.spine_in
+        )
+        print(f"Generated {out_pdf} ({out_pdf.stat().st_size / 1024:.1f} KiB, {pages} pages)")
         print(f"Generated {out_cover} ({out_cover.stat().st_size / 1024:.1f} KiB)")
-    if args.edition == "all":
-        cover_png = build_front_cover_png()
-        epub_file = build_epub()
-        print(f"Generated {cover_png} ({cover_png.stat().st_size / 1024:.1f} KiB)")
-        print(f"Generated {epub_file} ({epub_file.stat().st_size / 1024:.1f} KiB)")
+        return 0
+
+    if args.edition == "ebook":
+        png, jpg = build_front_cover_images(args.title, args.prefix)
+        epub = build_epub(args.source_dir, args.title, args.prefix)
+        print(f"Generated {png} ({png.stat().st_size / 1024:.1f} KiB)")
+        print(f"Generated {jpg} ({jpg.stat().st_size / 1024:.1f} KiB)")
+        print(f"Generated {epub} ({epub.stat().st_size / 1024:.1f} KiB)")
+        return 0
+
+    for key in EDITIONS:
+        out_pdf, out_cover, pages = compile_edition(args.source_dir, args.title, args.prefix, key)
+        print(f"Generated {out_pdf} ({out_pdf.stat().st_size / 1024:.1f} KiB, {pages} pages)")
+        print(f"Generated {out_cover} ({out_cover.stat().st_size / 1024:.1f} KiB)")
+
+    png, jpg = build_front_cover_images(args.title, args.prefix)
+    epub = build_epub(args.source_dir, args.title, args.prefix)
+    print(f"Generated {png} ({png.stat().st_size / 1024:.1f} KiB)")
+    print(f"Generated {jpg} ({jpg.stat().st_size / 1024:.1f} KiB)")
+    print(f"Generated {epub} ({epub.stat().st_size / 1024:.1f} KiB)")
     return 0
 
 
