@@ -100,7 +100,7 @@ She might rise toward the sky soon.
 "Why not," answered Drop, dreamy.
 "Life goes on, that's the eternal cycle."
 
-In the evening, the plant's water was released into the river.
+In the evening, the plant released its water into the river.
 Drop flowed toward the sea again, peacefully.
 She had gone all the way around the system.
 

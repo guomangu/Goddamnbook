@@ -37,7 +37,7 @@ Et chaque atome contient un univers de particules.
 « Et un atome tient dans une goutte. »
 
 Une force la tira vers l'extérieur.
-Elle fut éjectée du noyau, comme un crachat.
+Le noyau l'éjecta, comme un crachat.
 Elle redevint molécule, puis goutte, en un éclair.
 
 « J'ai vu l'infiniment petit », dit Goutte, tremblante.

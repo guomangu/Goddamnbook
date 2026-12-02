@@ -12,7 +12,7 @@ The man laughed, mouth open, happy to be alive.
 He swallowed Drop without meaning to, with a big laugh.
 
 "I'm inside a human!" thought Drop, amazed.
-She rolled over the tongue, then was swallowed whole.
+She rolled over the tongue. A throat swallowed her whole.
 The journey had just changed scale completely.
 
 It was dark and hot in the esophagus.

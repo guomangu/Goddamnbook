@@ -11,7 +11,7 @@ Light travels fast, but the universe is immense.
 "But its light takes years to arrive."
 "What I see tonight is the past."
 
-Drop was troubled by that idea.
+That idea troubled Drop.
 She was looking at maybe-dead suns, for a long time.
 "The sky is a cemetery of light," she thought.
 "No," said the old one, "it's a photo album."

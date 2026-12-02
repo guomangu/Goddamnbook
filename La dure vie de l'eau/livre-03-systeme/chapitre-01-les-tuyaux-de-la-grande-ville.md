@@ -32,7 +32,7 @@ Une main humaine ouvrit le robinet, et Goutte jaillit.
 « Enfin libre ! » pensa-t-elle, toute joyeuse.
 
 Mais la liberté dura trois secondes.
-Goutte tomba dans un verre, puis fut bue.
+Goutte tomba dans un verre. Quelqu'un la but.
 Elle était de nouveau dans un humain, décidément.
 
 « La ville nous avale, elle aussi », constata Goutte.

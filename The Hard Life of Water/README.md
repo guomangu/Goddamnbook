@@ -2,7 +2,7 @@
 
 The odyssey of a water drop named Drop across nine books — from the primordial ocean to the silicon circuits and the edge of the cosmos.
 
-Each chapter contains exactly 99 sentences and opens with a divine incipit.
+Each chapter opens with a divine incipit and follows a rhythm of short sentences, designed for smooth reading.
 
 ## Table of Contents
 

@@ -27,9 +27,9 @@ Drop was one of those dots, anonymous.
 "The radar saw it all before us."
 Drop, in the cloud, almost heard his voice.
 
-She understood the sky was watched permanently.
+She understood that the radar watched the sky permanently.
 No cloud could surprise the earth anymore.
-Everything was predicted, calculated, announced.
+The machines predicted everything, calculated it, announced it.
 
 "It's reassuring," said a young drop.
 "Yes," said Drop, "but it's also suffocating."
@@ -44,8 +44,8 @@ Drop felt those measurements pass over her.
 "The cloud's water is counted before it even falls."
 
 Drop found it strange: being counted in the sky.
-She who had been counted in the city's pipes.
-Now she was counted in the cloud too.
+The city had counted her in its pipes.
+Now the radar counted her in the cloud too.
 
 "We're counted everywhere," concluded Drop.
 "In the cloud, in the pipes, in the body."
@@ -90,7 +90,7 @@ Seeing is not understanding, even for a machine.
 
 In the evening, the cloud dispersed a little.
 The radar followed each piece, one by one.
-Drop was separated from the old drop.
+The radar separated Drop from the old drop.
 
 "We'll meet again in the river!" cried the old one.
 "Yes!" answered Drop, and the radar wave passed between them.

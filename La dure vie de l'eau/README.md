@@ -2,7 +2,7 @@
 
 L'odyssée d'une goutte d'eau à travers neuf livres — du fond de l'océan primordial jusqu'aux circuits du silicium et aux confins du cosmos.
 
-Chaque chapitre compte exactement 99 phrases et s'ouvre sur un incipit divin.
+Chaque chapitre s'ouvre sur un incipit divin et suit un rythme de phrases courtes, pensé pour une lecture fluide.
 
 ## Sommaire
 

@@ -99,7 +99,7 @@ People checked the weather on their phones.
 Drop fell into a puddle, in the middle of the street.
 Cars passed, splashing.
 Feet walked through her puddle.
-She was stirred, quickly forgotten.
+The feet stirred her, then forgot her quickly.
 
 "City life is fast," said Drop.
 "You pass, you splash, you're forgotten."

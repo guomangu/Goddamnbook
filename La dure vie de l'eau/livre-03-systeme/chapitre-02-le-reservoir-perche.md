@@ -127,7 +127,7 @@ C'était la loi du réservoir perché.
 
 Dans le verre de la cuisine, Goutte attendit.
 Une main s'approcha, prit le verre, but.
-Goutte fut avalée, et le cycle continua.
+La main l'avala, et le cycle continua.
 
 « Encore un humain », pensa-t-elle en roulant dans l'œsophage.
 « La ville nous envoie partout, décidément. »

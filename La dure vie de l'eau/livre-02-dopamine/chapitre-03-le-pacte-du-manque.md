@@ -104,7 +104,7 @@ Elle allait peut-être remonter vers le ciel bientôt.
 « Pourquoi pas », répondit Goutte, rêveuse.
 « La vie continue, c'est le cycle éternel. »
 
-Le soir, l'eau de la station fut rejetée dans la rivière.
+Le soir, la station rejeta son eau dans la rivière.
 Goutte coula vers la mer, de nouveau paisiblement.
 Elle avait fait tout le tour du système.
 

@@ -4,14 +4,14 @@
 > "And in the brain, a circuit lit up like a neon sign; then the water knew that pleasure had a fixed address."
 
 In the brain, a neon sign had just lit up without warning.
-Drop was dragged into a bundle of neurons, against her will.
+The signal dragged Drop into a bundle of neurons, against her will.
 Somewhere in Leo's head, a counter had just dropped to zero.
 
 The circuit had a complicated name: the nucleus accumbens.
 Drop found the name pretty, despite its difficulty.
 She entered it like a great party hall.
 
-There, every pleasure signal was amplified, magnified.
+There, the circuit amplified every pleasure signal and magnified it.
 A simple glass of water became a shining victory.
 Drop saw Leo smile just at the thought of drinking.
 
@@ -129,7 +129,7 @@ But Leo drank plain water, and the circuit went back to sleep.
 
 "He won this round," said Drop, satisfied.
 "And he'll win the next ones, one by one."
-The reward circuit was tamed, not defeated.
+Drop tamed the reward circuit. She did not defeat it.
 
 The seal still held, but Drop had seen the crack.
 One question remained open: what if Leo chose plain water tomorrow?

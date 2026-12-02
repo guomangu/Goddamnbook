@@ -3,7 +3,7 @@
 
 > « Et l'eau coula dans les bureaux du pouvoir ; alors elle vit que le statut se tamponne, se classe et se perd dans des couloirs sans fin. »
 
-Ce jour-là, Goutte fut bue dans un grand bureau climatisé.
+Ce jour-là, Léo but Goutte dans un grand bureau climatisé.
 Léo travaillait dans l'administration, aujourd'hui.
 Il but son verre d'eau devant son ordinateur.
 
@@ -33,7 +33,7 @@ Le tampon fit un bruit sec, officiel.
 
 « C'est accepté », dit le chef.
 Léo sourit, soulagé, et but un grand verre d'eau.
-Goutte fut avalée avec la joie de la victoire.
+Léo l'avala avec la joie de la victoire.
 
 « On a gagné grâce au tampon », dit Goutte.
 « Oui, dit le cerveau, le tampon valide tout. »
@@ -83,7 +83,7 @@ Le bureau laissait des traces dans l'eau.
 « Toute vie humaine laisse des traces dans l'eau. »
 C'était la vérité de la ville.
 
-À la station, Goutte fut nettoyée, recyclée.
+À la station, on la nettoya et on la recycla.
 Elle allait repartir à la rivière, puis peut-être à la mer.
 Le cycle reprenait, propre et neuf.
 

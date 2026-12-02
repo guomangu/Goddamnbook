@@ -3,11 +3,11 @@
 
 > "And the old creator laid down his paper crown; then the water saw that letting go is sometimes the greatest victory."
 
-That evening, Leo returned his badge, and something was released in him.
+That evening, Leo returned his badge, and a weight lifted from him.
 The decision was made, and it changed everything.
-Drop was drunk while Leo told his family he was leaving.
+Leo drank her while telling his family he was leaving.
 
-Drop was drunk that evening, while he talked to his family.
+Leo drank her that evening, while he talked to his family.
 She passed into Leo's body, which seemed lighter.
 "You look relieved," said Drop in the blood.
 "Yes," said Leo. "I finally let go."
@@ -34,7 +34,7 @@ Each sip washed away a little of the stress.
 "Water also washes the inside," said Drop to Leo.
 "Yes," said Leo while drinking. "Thanks, little one."
 He talked to the water in his glass, seriously.
-Drop was touched, in the esophagus.
+His words touched Drop in the esophagus.
 
 The next morning, Leo woke without an alarm.
 No meeting, no stamp, no grade.
@@ -113,7 +113,7 @@ But she carried Leo's lesson with her.
 "Letting go is sometimes life's greatest act," she thought.
 She flowed into the sewers, light.
 
-At the plant, she was cleaned, recycled.
+At the plant, they cleaned and recycled her.
 She would go back to the river, the sea, the sky.
 The great cycle continued.
 

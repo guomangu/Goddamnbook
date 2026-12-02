@@ -12,7 +12,7 @@ L'homme riait, la bouche ouverte, heureux de vivre.
 Il avala Goutte sans faire exprès, avec un grand rire.
 
 « Je suis dans un humain ! » pensa Goutte, ébahie.
-Elle roula sur la langue, puis fut avalée d'un coup.
+Elle roula sur la langue. La gorge l'avala d'un coup.
 Le voyage venait de changer complètement d'échelle.
 
 Il faisait noir et chaud dans l'œsophage.

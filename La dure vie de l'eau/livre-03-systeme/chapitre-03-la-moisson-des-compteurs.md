@@ -119,7 +119,7 @@ Goutte était comptée, payée, utile.
 
 « Ma vie de goutte a un prix, mais elle a du sens », pensa-t-elle.
 « Chaque litre compte, littéralement. »
-Elle but... non, elle fut bue, et le cycle continua.
+Elle but... non, on la but, et le cycle continua.
 
 Dans le réservoir d'en haut, la vieille goutte surveillait le niveau.
 Si trop de gouttes partaient, le niveau baissait.

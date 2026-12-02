@@ -80,9 +80,9 @@ Il faut toujours se rappeler d'écouter.
 « Bien », dit Goutte. « Ton projet sera encore meilleur. »
 Il but son verre d'eau, et sourit, cette fois en pensant aux autres.
 
-Le soir, le projet amélioré fut présenté.
+Le soir, on présenta le projet amélioré.
 Cette fois, tout le monde était d'accord.
-Le tampon du chef fut posé, mais avec le cœur.
+Le chef posa son tampon, mais avec le cœur.
 
 Goutte, dans le sang de Léo, sentit la vraie joie.
 Pas la joie de créer seul, la joie de créer ensemble.
@@ -100,7 +100,7 @@ Dehors, dans les égouts, Goutte retrouva d'autres gouttes de bureau.
 « Chacun sa dure vie, dit Goutte. Mais on coule toutes pareil. »
 Elles avancèrent ensemble dans le noir.
 
-À la station d'épuration, Goutte fut nettoyée.
+À la station d'épuration, on nettoya Goutte.
 Elle allait repartir, propre, vers la rivière.
 Elle emportait la leçon du créateur.
 

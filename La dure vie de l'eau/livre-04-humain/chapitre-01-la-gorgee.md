@@ -5,7 +5,7 @@
 
 Ce matin-là, Léo avait très soif.
 Il prit son verre d'un geste machinal, but d'un trait.
-Goutte fut avalée avec trois autres gouttes, d'un seul coup.
+On l'avala avec trois autres gouttes, d'un seul coup.
 
 La bouche de Léo était chaude et salée.
 Goutte glissa sur la langue, douce et râpeuse.
@@ -59,7 +59,7 @@ Goutte passa au milieu, émerveillée par tant d'ordre.
 « Tout ce qui est mauvais, on le retire. »
 Goutte trouva ça très propre, très organisé.
 
-Dans les reins, Goutte fut presque éjectée.
+Dans les reins, le corps l'éjecta presque.
 Les reins triaient l'eau : utile ou pas utile.
 « Toi, tu es utile pour l'instant », dit une cellule.
 « Reste dans le sang encore un peu. »

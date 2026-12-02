@@ -41,7 +41,7 @@ And each atom contains a universe of particles.
 "And an atom fits in a drop."
 
 A force pulled her outward.
-She was ejected from the nucleus, like a spit.
+The nucleus ejected her, like a spit.
 She became molecule, then drop again, in a flash.
 
 "I've seen the infinitely small," said Drop, trembling.

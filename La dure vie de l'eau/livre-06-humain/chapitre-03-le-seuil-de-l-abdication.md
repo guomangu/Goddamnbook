@@ -85,7 +85,7 @@ Elle sentait que Léo allait bien, enfin.
 
 « Merci, petite goutte », dit Léo à voix haute.
 Il parlait à l'eau de la gourde, sérieusement.
-Goutte en fut touchée, dans l'œsophage.
+Ces mots la touchèrent, dans l'œsophage.
 
 Le soir, Léo rentra, le cœur léger.
 Il but un verre d'eau du robinet, comme avant.
@@ -110,7 +110,7 @@ Mais elle emportait la leçon de Léo.
 « Lâcher prise, c'est parfois le plus grand acte de vie », pensa-t-elle.
 Elle coula dans les égouts, légère.
 
-À la station, elle fut nettoyée, recyclée.
+À la station, on la nettoya et on la recycla.
 Elle allait repartir vers la rivière, la mer, le ciel.
 Le grand cycle continuait.
 

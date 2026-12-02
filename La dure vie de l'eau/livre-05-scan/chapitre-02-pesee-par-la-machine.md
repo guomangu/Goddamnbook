@@ -35,7 +35,7 @@ Le pluviomètre transformait les gouttes en chiffres.
 « Oui, dit la vieille goutte, c'est le prix de la mesure. »
 « Être comptée, c'est exister pour les humains. »
 
-Dans le sol, Goutte fut absorbée par une racine d'arbre.
+Dans le sol, une racine d'arbre absorba Goutte.
 La racine la pesa à sa façon, en la buvant.
 « L'arbre boit combien de litres par jour ? » demanda Goutte.
 

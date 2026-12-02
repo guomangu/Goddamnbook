@@ -46,7 +46,7 @@ Machines removed salt from seawater.
 
 In the evening, Drop passed a control screen.
 Curves showed river and water table levels.
-Everything was measured, predicted, optimized.
+The system measured, predicted, and optimized everything.
 
 "Water is managed like a program," said Drop.
 "Yes," said the old one, "it's a closed system."

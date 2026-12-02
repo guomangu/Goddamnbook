@@ -123,7 +123,7 @@ That was the law of the tower reservoir.
 
 In the kitchen glass, Drop waited.
 A hand approached, took the glass, drank.
-Drop was swallowed, and the cycle continued.
+The hand swallowed her, and the cycle continued.
 
 "Another human," she thought as she rolled in the esophagus.
 "The city sends us everywhere, really."

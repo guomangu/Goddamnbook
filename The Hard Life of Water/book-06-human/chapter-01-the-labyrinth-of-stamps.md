@@ -37,7 +37,7 @@ The stamp made a dry, official sound.
 
 "It's approved," said the boss.
 Leo smiled, relieved, and drank a big glass of water.
-Drop was swallowed along with the joy of victory.
+Leo swallowed Drop along with the joy of victory.
 
 "We won thanks to the stamp," said Drop.
 "Yes," said the brain, "the stamp validates everything."
@@ -87,7 +87,7 @@ The office left traces in the water.
 "Every human life leaves traces in water."
 That was the truth of the city.
 
-At the plant, Drop was cleaned, recycled.
+At the plant, the machines cleaned and recycled Drop.
 She would go back to the river, then maybe the sea.
 The cycle started over, clean and new.
 
