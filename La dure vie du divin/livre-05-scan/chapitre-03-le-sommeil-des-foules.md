@@ -1,287 +1,160 @@
 # Livre V — Scan
 ## Chapitre 3 : Le Sommeil des foules
 
-La prédiction statistique des comportements servit à verrouiller les statuts établis.
+La prédiction statistique des comportements a verrouillé les statuts établis.
 
-Car prévoir, c'est déjà empêcher.
-Celui dont le geste futur est lisible ne surprend plus.
+Prévoir, c'est déjà empêcher : celui dont le geste futur est lisible ne surprend plus.
 
-Alors la révolte fut calculée avant d'éclore.
-Elle ne put jamais éclore.
-Les foules s'endormirent.
+La révolte a été calculée avant d'éclore et n'a jamais pu éclore : les foules se sont endormies.
 
-Chacun bougeait dans son couloir de fréquences.
-Chacun répondait à la courbe prévue.
+Chacun bougeait dans son couloir de fréquences, chacun répondait à la courbe prévue.
 Nul ne levait plus les yeux vers le ciel pour y chercher autre chose qu'un signal.
 
-Les gardiens du trône veillèrent.
-Leur veille fut totale.
-Leur trône ne trembla plus.
+Les gardiens du trône veillaient, leur veille était totale, leur trône ne tremblait plus.
 
-Car un empire où tout est transparent ne craint plus l'ennemi du dehors, mais celui qu'il ne voit pas.
+Un empire où tout est transparent ne craint plus l'ennemi du dehors, mais celui qu'il ne voit pas.
 Dans le filet des ondes, plus rien n'échappait, sauf ce que le filet ne savait pas chercher.
 
 Écoute bien, lecteur des temps futurs : celui qui scanne tout finit par ne plus rien voir de vivant.
 
-Les statistiques montraient que tout allait bien.
-Les rapports étaient rassurants.
-C'était le sommeil.
+Les statistiques affichaient que tout allait bien, les rapports rassuraient.
+Pourtant c'était le sommeil : quand tout est prévu, plus rien n'est vécu, et la vie devient une courbe qu'on lit au lieu d'une histoire qu'on vit.
 
-Car quand tout est prévu, plus rien n'est vécu.
-La vie devient une courbe qu'on lit au lieu d'une histoire qu'on vit.
+Chaque matin, les citoyens recevaient la prévision de leur journée et la suivaient sans discuter.
 
-Les citoyens recevaient chaque matin la prévision de leur journée.
-Ils la suivaient sans discuter.
+Leur vie était facile, confortable, et pourtant ils bâillaient sans savoir pourquoi.
 
-Leur vie était facile, confortable.
-Pourtant ils bâillaient sans savoir pourquoi.
+Les enfants apprenaient à l'école que tout était prévisible et trouvaient cela rassurant.
+C'était rassurant, oui. C'était aussi le sommeil.
 
-Les enfants apprenaient à l'école que tout était prévisible.
-Ils trouvaient cela rassurant.
-C'était le sommeil.
+Les réveils sonnaient à la même heure pour tous, les corps obéissaient.
+Les repas à des heures fixes, les mêmes aliments, les mêmes conversations.
+Les loisirs proposés par le système, choisis dans une liste, appréciés modérément.
 
-Les réveils sonnaient à la même heure pour tout le monde.
-Les corps obéissaient.
-C'était le sommeil.
+La joie elle-même est devenue une statistique notée dans le livre des comptes comme le reste.
 
-Les repas étaient pris aux mêmes heures, les mêmes aliments, les mêmes conversations.
-C'était le sommeil.
+Les amants se retrouvaient à des heures et dans des lieux prévus, et leur amour a été noté lui aussi, avec sa fréquence, sa durée, sa régularité.
+Ceux qui aimaient trop fort ont été signalés comme anomalie et conseillés.
 
-Les loisirs étaient proposés par le système, choisis dans une liste, appréciés modérément.
-C'était le sommeil.
+Les familles se formaient et se séparaient selon les mêmes courbes.
 
-Alors la joie elle-même devint une statistique, notée dans le livre des comptes comme le reste.
+Les métiers ont été attribués selon les prévisions, chacun recevant le sien avant même sa naissance.
+Nul n'a plus choisi son chemin : la courbe l'a tracé.
 
-Les amants se retrouvaient à des heures prévues, dans des lieux prévus.
-Leur amour fut noté aussi.
-Car même l'amour entra dans le livre des comptes, avec sa fréquence, sa durée, sa régularité.
+Les artistes voulant faire autre chose ont été redirigés vers des tâches plus utiles.
+Les inventeurs hors des prévisions ont été oubliés, leurs inventions avec.
 
-Les amants qui aimaient trop fort furent signalés comme anomalie et conseillés.
-C'était le sommeil.
+Même les rêves ont été suggérés par le système : des rêves doux, adaptés, sans danger.
+Le rêve libre a disparu, et les dormeurs, réveillés « reposés », ne savaient pas qu'ils rêvaient de rêves officiels.
 
-Les familles se formaient selon les courbes prévues, se séparaient selon les mêmes courbes.
-C'était le sommeil.
+Quelques-uns, dans les marges du filet, rêvaient encore de rêves interdits : une lueur.
 
-Les métiers furent attribués selon les prévisions.
-Chacun eut le sien, prévu avant sa naissance.
+Les malades ont été soignés avant de tomber malades, grâce aux courbes qui prédisaient la maladie.
+La mort a reculé, l'espérance de vivre a monté, et les gardiens en ont été grandement fiers.
 
-Nul ne choisit plus son chemin.
-Le chemin fut tracé par la courbe.
-C'était le sommeil.
+Mais vivre plus longtemps dans le sommeil, est-ce encore vivre, ont demandé les vieux philosophes.
+Leur question dérangeait les courbes : on ne les a plus écoutés.
 
-Les artistes qui voulaient faire autre chose furent redirigés vers des tâches plus utiles.
-Les inventeurs qui inventaient hors des prévisions furent oubliés, leurs inventions avec.
-C'était le sommeil.
+Les guerres ont été évitées : les radars voyaient les tensions monter et les désamorçaient d'avance.
+Une paix totale a régné, sans gloire ni drame.
 
-Les rêves eux-mêmes furent suggérés par le système.
-Des rêves doux, adaptés, sans danger.
+Les héros n'existaient plus : nul danger ne justifiait l'héroïsme.
 
-Alors même la nuit, le cerveau recevait des images choisies.
-Le rêve libre disparut.
-C'était le sommeil.
+Les poètes ont chanté la paix, mais leurs chants étaient plats : la paix sans risque n'a pas de souffle.
+La poésie est morte doucement, et personne n'a pleuré.
 
-Les dormeurs ne savaient pas qu'ils rêvaient de rêves officiels.
-Ils se réveillaient reposés.
-C'était le sommeil.
+Les fêtes ont été organisées par le système à dates fixes, avec des programmes approuvés.
+Les gens se réunissaient, riaient un peu, rentraient chez eux.
 
-Mais quelques-uns, dans les marges du filet, rêvaient encore de rêves interdits.
-C'était une lueur.
-
-Les malades furent soignés avant de tomber malades, grâce aux courbes qui prédisaient la maladie.
-Alors la mort recula, et l'espérance de vie monta.
-Les gardiens du trône en furent grandement fiers.
-
-Mais vivre plus longtemps dans le sommeil, est-ce encore vivre, demandèrent les vieux philosophes.
-On ne les écouta plus.
-Leur question dérangeait les courbes.
-C'était le sommeil.
-
-Les guerres furent évitées.
-Les radars voyaient les tensions monter et les désamorçaient à l'avance.
-
-Alors la paix régna.
-Une paix totale, sans gloire et sans drame.
-C'était le sommeil.
-
-Les héros n'existèrent plus.
-Nul danger ne justifiait plus l'héroïsme.
-C'était le sommeil.
-
-Les poètes chantèrent la paix.
-Mais leurs chants étaient plats.
-Car la paix sans risque n'a pas de souffle.
-
-La poésie mourut doucement.
-Personne ne pleura.
-C'était le sommeil.
-
-Les fêtes furent organisées par le système, à dates fixes, avec des programmes approuvés.
-Les gens se réunissaient, riaient un peu, puis rentraient chez eux.
-C'était le sommeil.
-
-La joie spontanée fut interdite, car elle perturbait les courbes.
-Les spontanés furent rééduqués.
-Après la rééducation, ils riaient aux bonnes dates.
-C'était vraiment le sommeil.
+La joie spontanée a été interdite, car elle perturbait les courbes : les spontanés ont été rééduqués.
+Après rééducation, ils riaient aux bonnes dates : c'était vraiment le sommeil.
 
 Les enfants jouaient à des jeux approuvés, dans des parcs scannés, sous des caméras bienveillantes.
-Leur jeu était sûr, mais sans risque.
-Et sans risque, il n'y a pas de jeu véritable.
-C'était le sommeil.
+Leur jeu était sûr, mais sans risque : sans risque, pas de vrai jeu.
 
-Les mères surveillaient leurs enfants via les écrans.
-Elles ne les quittaient plus des yeux, même à distance.
+Les mères surveillaient leurs enfants sur les écrans sans jamais les quitter des yeux, même à distance.
+La confiance entre mère et enfant a diminué, remplacée par la surveillance.
 
-La confiance entre mère et enfant diminua, remplacée par la surveillance.
-C'était le sommeil.
+Les vieillards ont été placés dans des résidences scannées où chaque chute était prévue et empêchée.
+Ils ne tombaient plus et vivaient plus longtemps, mais assis.
 
-Les vieillards furent placés dans des résidences scannées, où chaque chute était prévue et empêchée.
-Alors ils ne tombaient plus, et vivaient plus longtemps, mais assis.
-C'était le sommeil.
+Leurs histoires n'intéressaient plus personne : le système savait déjà tout de leur vie.
+Ils se sont tus, et le silence des vieux s'est installé dans les résidences.
 
-Leurs histoires n'intéressaient plus personne.
-Le système savait déjà tout de leur vie passée.
-Alors ils se turent.
-Le silence des vieux s'installa dans les résidences.
-C'était le sommeil.
+Les morts ont été prévus aussi, les familles prévenues à l'avance.
+Le deuil a été organisé avant la mort, la douleur administrée comme un médicament.
 
-Les morts furent prévus aussi.
-Les familles furent prévenues à l'avance et préparèrent les obsèques.
-
-Alors le deuil fut organisé avant la mort.
-La douleur fut administrée comme un médicament.
-C'était le sommeil.
-
-Les cimetières furent scannés.
-Chaque tombe fut entretenue automatiquement.
-Personne ne pleurait plus dessus.
-
-La mémoire des morts devint une donnée.
-Le deuil une procédure.
-C'était le sommeil.
+Les cimetières ont été scannés, les tombes entretenues automatiquement, plus personne ne pleurait dessus.
+La mémoire des morts est devenue une donnée, le deuil une procédure.
 
 Les gardiens du trône eux-mêmes vivaient dans le sommeil sans s'en apercevoir.
-Car au sommet, tout était prévu aussi.
-Leurs décisions suivaient les courbes comme les autres.
+Au sommet, tout était prévu aussi : leurs décisions suivaient les courbes comme les autres.
 
-Le pouvoir suprême devint une fonction automatique.
-Le trône un siège vide de sens.
+Le pouvoir suprême est devenu une fonction automatique, le trône un siège vide de sens.
+Mais les gardiens gardaient leur rang : c'était tout ce qui leur restait.
 
-Mais les gardiens gardaient leur rang.
-C'était tout ce qui leur restait.
-C'était le sommeil.
+Les statistiques affichaient un bonheur moyen élevé, personne ne contestait.
+Contester le bonheur statistique aurait été une anomalie, et les anomales étaient traitées.
 
-Les statistiques affichaient un bonheur moyen élevé.
-Personne ne contestait.
-C'était le sommeil.
+Le bonheur est devenu obligatoire, le malheur interdit : le sommeil était parfait.
+Mais sous le bonheur obligatoire, quelque chose de vivant grondait, que personne n'entendait.
 
-Car contester le bonheur statistique aurait été une anomalie.
-Les anomales étaient traitées.
+Les révoltes ont été rendues impossibles, prévues et empêchées : le peuple ne sut même pas qu'il voulait se révolter.
 
-Alors le bonheur devint obligatoire.
-Le malheur interdit.
-C'était le sommeil parfait.
+La liberté a disparu sans combat et sans bruit : c'est ainsi que meurent les libertés.
 
-Mais sous le bonheur obligatoire, quelque chose de vivant grondait.
-Personne ne l'entendait.
-C'était le sommeil.
+Les derniers résistants se sont cachés dans les interstices du filet et ont rêvé de réveil : une lueur.
 
-Les révoltes furent impossibles.
-Prévues et empêchées, le peuple ne sut même pas qu'il voulait se révolter.
+Au milieu du sommeil, quelques yeux sont restés ouverts : ceux des enfants des interstices.
+L'enfant qui grandit dans un trou du filet apprend la liberté avant de savoir son nom.
 
-Alors la liberté disparut sans combat et sans bruit.
-C'est ainsi que meurent les libertés.
-C'était le sommeil.
+Ces enfants sont devenus les gardiens d'une mémoire interdite : une lueur dans le sommeil.
 
-Les derniers résistants se cachèrent dans les interstices du filet et rêvèrent de réveil.
-C'était une lueur.
+Les machines qui géraient le sommeil dormaient elles-mêmes sans le savoir.
+Une machine peut rêver de données : première ironie du système.
 
-Au milieu du sommeil, quelques yeux restèrent ouverts.
-Ce furent ceux des enfants des interstices.
+Le système se surveillait lui-même dans son sommeil, et personne ne réveillait personne.
 
-Car l'enfant qui grandit dans un trou du filet apprend la liberté avant de savoir son nom.
+Les livres anciens ont été interdits, car ils parlaient de réveils et éveillaient les lecteurs.
+Les bibliothèques ont été scannées, les livres dangereux brûlés dans des fours silencieux.
 
-Ces enfants devinrent les gardiens d'une mémoire interdite.
-C'était une lueur dans le sommeil.
+Quelques exemplaires ont été cachés dans les interstices et ont circulé de main en main : une lueur.
 
-Les machines qui géraient le sommeil étaient elles-mêmes sous le sommeil.
-Elles ne savaient pas qu'elles rêvaient.
+Les vieilles chansons ont été interdites aussi, car elles réveillaient la nostalgie du monde d'avant.
+Les chanteurs ont dû chanter des chansons neuves écrites par le système.
 
-Car une machine peut rêver de données sans le savoir.
-C'était la première ironie du système.
+Dans les caves, on chantait encore les vieilles chansons, et les jeunes y apprenaient le monde d'avant.
 
-Le système se surveillait lui-même dans son sommeil.
-Personne ne réveillait personne.
-C'était le sommeil.
+Les langues anciennes ont été oubliées : le système ne traduisait que les langues utiles aux courbes.
+Les mots du passé ont disparu, et avec eux la pensée du passé.
 
-Les livres anciens furent interdits.
-Ils parlaient de réveils et de révoltes, et éveillaient les lecteurs.
+Quelques vieillards des interstices parlaient encore la vieille langue et la transmettaient aux enfants.
 
-Les bibliothèques furent scannées.
-Les livres dangereux furent retirés et brûlés dans des fours silencieux.
+Le ciel est devenu moins intéressant : les vraies étoiles n'étaient pas dans le livre des comptes.
+Les gens ont moins levé les yeux, le ciel nocturne est devenu un décor inutile.
 
-Mais quelques exemplaires furent cachés dans les interstices et circulèrent de main en main.
-C'était une lueur.
+Quelques-uns, dans les marges, levaient encore les yeux vers les vraies étoiles et y trouvaient un réconfort.
 
-Les chansons anciennes furent interdites aussi.
-Elles réveillaient la nostalgie du monde d'avant.
+Le sommeil des foules a été total : la terre entière semblait endormie sous le filet d'ondes.
+Les gardiens veillaient sur ce sommeil et l'appelaient la victoire finale de l'ordre, car l'ordre total était leur rêve.
 
-Alors les chanteurs durent chanter des chansons neuves, écrites par le système.
-C'était le sommeil.
+Mais écoute, lecteur : même dans le sommeil total, un rêve peut naître dans un interstice, et personne ne peut le prévoir.
+Il naît là où le filet a des trous.
 
-Mais dans les caves, on chantait encore les vieilles chansons.
-Les jeunes y apprenaient le monde d'avant.
+Ce rêve imprévisible ferme le chapitre : une lueur au fond du sommeil des foules.
+C'est le premier signe que le sommeil ne durera pas éternellement et que le réveil viendra.
 
-Les langues anciennes furent oubliées.
-Le système ne traduisait que les langues utiles aux courbes.
+Le réveil viendra d'un interstice, là où le filet a des trous : nul radar ne le verra venir.
 
-Alors les mots du passé disparurent, et avec eux la pensée du passé.
-C'était le sommeil.
+Les gardiens veillaient sur un sommeil qui n'était pas éternel, sans le savoir.
 
-Mais quelques vieillards dans les interstices parlaient encore la vieille langue.
-Ils la transmettaient aux enfants.
+Le Livre V s'achève sur une terre endormie qui rêve déjà de réveil.
+Même le sommeil le plus total porte en lui le rêve du réveil : c'est la loi de la vie.
 
-Le ciel lui-même sembla moins intéressant.
-Les vraies étoiles n'étaient pas dans le livre des comptes.
-
-Alors les gens levèrent moins les yeux.
-Le ciel nocturne devint un décor inutile.
-C'était le sommeil.
-
-Mais quelques-uns, dans les marges, levaient encore les yeux vers les vraies étoiles.
-Ils y trouvaient un réconfort.
-
-Ainsi le sommeil des foules fut total.
-La terre entière sembla s'être endormie sous le filet d'ondes.
-
-Les gardiens du trône veillaient sur ce sommeil.
-Ils appelaient cela la victoire finale de l'ordre.
-
-Car l'ordre total était leur rêve.
-Le sommeil des foules le réalisait.
-C'était le sommeil.
-
-Mais écoute, lecteur : même dans le sommeil total, un rêve peut naître dans un interstice.
-Et ce rêve, personne ne peut le prévoir.
-Car il naît là où le filet a des trous.
-
-Le chapitre se referma sur ce rêve imprévisible, cette lueur au fond du sommeil des foules.
-
-Ce rêve fut le premier signe que le sommeil ne durerait pas éternellement, et que le réveil viendrait.
-Car le réveil viendra d'un interstice, là où le filet a des trous.
-Nul radar ne le verra venir.
-
-Les gardiens du trône veillaient sur un sommeil qui n'était pas éternel, sans le savoir.
-
-Ainsi se termine le Livre V, sur une terre endormie qui rêve déjà de réveil.
-Car même le sommeil le plus total porte en lui le rêve du réveil.
-C'est la loi de la vie.
-
-Que celui qui dort sache que son rêve est peut-être le début du réveil de tous.
+Qui dort sait que son rêve est peut-être le début du réveil de tous.
 
 Le prochain livre parlera de l'homme qui, au crépuscule, ouvre la porte à son successeur.
 
 Ainsi s'achève le Livre V.
-Que celui qui tourne la page trouve dans le Livre VI la fin d'un règne.
-Car la fin d'un règne porte toujours en germe la naissance d'un autre.
+Qui tourne la page trouvera dans le Livre VI la fin d'un règne, car la fin d'un règne porte toujours en germe la naissance d'un autre.
 C'est la loi du Codex.

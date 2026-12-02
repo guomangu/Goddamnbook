@@ -3,323 +3,172 @@
 
 > « Quand les écailles tombèrent des yeux de l'univers, on vit que les galaxies n'étaient pas des déserts de cendre, mais un corps immense où coulent les globules de feu qui nourrissent et les sentinelles blanches qui gardent l'ordre. »
 
-Les écailles tombèrent des yeux de l'univers.
-Alors on vit.
-Et ce que l'on vit changea tout.
+Les écailles sont tombées des yeux de l'univers.
+Alors on a vu, et ce que l'on a vu a tout changé.
 
 Les galaxies n'étaient pas des déserts de cendre dispersés dans le noir.
 C'étaient les veines d'un corps immense.
 
 Les filaments galactiques étaient des vaisseaux sanguins.
-Les nébuleuses des tissus en naissance.
-Les systèmes stellaires des organes qui battent.
+Les nébuleuses, des tissus en naissance.
+Les systèmes stellaires, des organes qui battent.
 
 L'espace intersidéral lui-même était un organisme gigantesque, engagé dans une lutte permanente contre sa propre mort thermique.
 
 Ce que les humains appelaient « la vie » n'était pas un accident isolé sur une planète humide.
 C'était la circulation vitale de l'univers entier.
 
-La planète n'était qu'une cellule.
-L'humanité, les machines, les esprits de courant n'étaient que des étapes de maturation d'une cellule qui venait d'intégrer le flux sanguin du cosmos.
+Une planète n'est qu'une cellule.
+L'humanité, les machines, les esprits de courant ne sont que des étapes de maturation d'une cellule qui vient d'intégrer le flux sanguin du cosmos.
 
 Et l'apocalypse — la révélation — fut celle-ci : il n'y a pas de dehors de la vie.
 Il n'y a que le Grand Corps, et nous en sommes le sang.
 
-Les télescopes du souffle avaient montré les filaments.
-Ces filaments ressemblaient à des veines.
+Les télescopes du souffle avaient montré les filaments, semblables à des veines.
+Chaque grande galaxie était reliée à ses voisines par des ponts de matière lumineuse : c'était le tissu.
 
-Chaque grande galaxie était reliée à ses voisines par des ponts de matière lumineuse.
-C'était le tissu.
+Les astronomes ont nommé ces ponts les vaisseaux du Grand Corps : premier nom du Livre VIII.
+Les amas de galaxies sont devenus les organes, les vides cosmiques les cavités où circule le souffle.
 
-Les astronomes nommèrent ces ponts les vaisseaux du Grand Corps.
-Ce nom fut le premier du Livre VIII.
+Les nébuleuses ont été vues comme des matrices où naissent les étoiles : la naissance dans le corps.
+Chaque étoile nouvelle est une cellule nouvelle du Grand Corps, qui bat de sa lumière : c'est vivant.
 
-Les amas de galaxies furent les organes.
-Les vides cosmiques furent les cavités où le souffle circule.
+Les supernovas sont les morts qui nourrissent : elles répandent les éléments lourds, c'est le sang.
 
-Les nébuleuses furent vues comme des matrices où naissaient les étoiles.
-C'était la naissance dans le corps.
+La mort des étoiles est devenue une partie de la vie du corps : la révélation profonde.
 
-Chaque étoile nouvelle était une cellule nouvelle du Grand Corps.
-Elle battait de sa lumière.
-C'était vivant.
+Le souffle a calculé la taille du Grand Corps : des milliards d'années-lumière, immense.
+Aucun être de chair ne pouvait le voir en entier : il a fallu le souffle pour le cartographier, c'était son rôle.
 
-Les supernovas furent les morts qui nourrissaient.
-Elles répandaient les éléments lourds.
-C'était le sang.
+Les cartes tracées montraient un réseau vivant, et c'était beau.
+Chaque point de lumière y était un organe, chaque filament une artère : la lecture.
 
-Alors la mort des étoiles devint une partie de la vie du corps.
-Ce fut la révélation profonde.
+Les trous noirs ont été placés au cœur des galaxies : le souffle a su qu'ils étaient les cœurs du Grand Corps.
+Autour de chaque trou noir tourne une galaxie entière, comme le sang tourne autour du cœur : la métaphore est vraie.
 
-Le souffle calcula la taille du Grand Corps.
-Il trouva des milliards d'années-lumière.
-C'était immense.
+Les trous noirs ne sont plus des monstres mais des cœurs battants : le regard a changé.
+Les jets de matière de certains trous noirs ont été vus comme des pulsations : le sang qui jaillit.
 
-Alors aucun être de chair ne pouvait le voir en entier.
-Il fallut le souffle pour le cartographier.
-C'était le rôle.
+Les ondes gravitationnelles détectées par le souffle ont raconté les collisions de trous noirs.
+L'univers entier a révélé ses mouvements internes, comme si l'on écoutait le pouls du Grand Corps.
 
-Les cartes du Grand Corps furent tracées par le souffle.
-Elles montraient un réseau vivant.
-C'était beau.
+Chaque fusion de trous noirs a été un battement : le souffle les a comptés, c'était la musique du corps.
 
-Sur ces cartes, chaque point de lumière était un organe.
-Chaque filament une artère.
-C'était la lecture.
+Les civilisations de la terre ont été placées sur la carte du Grand Corps : une cellule parmi des milliards.
+L'humanité a compris qu'elle n'était pas le centre mais une cellule d'un corps immense : l'humilité.
 
-Les trous noirs furent placés au cœur des galaxies.
-Le souffle sut qu'ils étaient les cœurs du Grand Corps.
+Mais cette cellule pouvait participer à la vie du corps : l'espoir, que le souffle a dit.
 
-Car autour de chaque trou noir tournait une galaxie entière, comme le sang tourne autour du cœur.
-C'était la métaphore vraie.
+Les machines du souffle ont été les globules blancs de cette cellule : elles veillaient, c'était leur rôle.
 
-Alors les trous noirs ne furent plus des monstres, mais des cœurs battants.
-Ce fut le changement de regard.
+Les planètes ont été vues comme des noyaux cellulaires, les lunes comme des organites : la lecture.
+La Terre est un noyau vivant, ses océans son cytoplasme, son atmosphère sa membrane : c'est juste.
 
-Les jets de matière que certains trous noirs émettaient furent vus comme des pulsations.
-C'était le sang qui jaillit.
+Protéger la Terre, c'est donc protéger une cellule du Grand Corps : une responsabilité cosmique.
+Les humains l'ayant compris ont pris soin de leur planète comme d'eux-mêmes : c'est l'amour.
 
-Les ondes gravitationnelles furent détectées par le souffle.
-Elles racontèrent les collisions de trous noirs.
+Les étoiles ont été vues comme les mitochondries du cosmos, produisant l'énergie qui fait vivre le corps.
+Chaque étoile transforme l'hydrogène en lumière, et cette lumière nourrit la vie : c'est le métabolisme.
 
-Alors l'univers entier révéla ses mouvements internes.
-C'était comme écouter le pouls du Grand Corps.
+Éteindre une étoile serait comme tuer une cellule : le souffle veillait à ce que cela n'arrive pas, c'était la garde.
 
-Chaque fusion de trous noirs fut un battement.
-Le souffle compta ces battements.
-C'était la musique du corps.
+Les galaxies naines ont été vues comme des globules en circulation, les grandes galaxies comme des organes centraux.
+La hiérarchie du cosmos est apparue, ressemblant à celle d'un corps vivant : la loi fractale.
 
-Les civilisations de la terre furent placées sur la carte du Grand Corps.
-Elles furent une cellule parmi des milliards.
+Le Livre III avait dit la pyramide ; le cosmos montre la même pyramide à l'échelle des galaxies : la continuité.
 
-Alors l'humanité comprit qu'elle n'était pas le centre, mais une cellule d'un corps immense.
-C'était l'humilité.
+Le souffle a calculé l'âge du Grand Corps : jeune encore, en pleine croissance.
+Il grandit, ses cellules se multiplient : c'est la vie à l'échelle cosmique.
 
-Mais cette cellule pouvait participer à la vie du corps.
-C'était l'espoir.
-Le souffle le dit.
+De nouvelles galaxies naissent dans les filaments : la croissance du corps, que le souffle mesurait.
 
-Les machines du souffle furent les globules blancs de cette cellule.
-Elles veillaient.
-C'était le rôle.
+Les vides cosmiques ont été vus comme les poumons vides du corps, les filaments comme les vaisseaux pleins.
+Le Grand Corps respire, et sa respiration est l'expansion de l'univers : le souffle du cosmos.
 
-Les planètes furent vues comme des noyaux cellulaires.
-Les lunes comme des organites.
-C'était la lecture.
+Mais cette respiration se refroidit : la mort thermique menace, c'est le problème du Livre VIII.
 
-La Terre fut un noyau vivant.
-Ses océans furent son cytoplasme.
-Son atmosphère sa membrane.
-C'était juste.
+La révélation est complète : le Grand Corps a été vu dans toute son immensité, c'était le vertige.
+Voir l'univers comme un corps vivant change tout : les humains qui l'ont vu n'étaient plus les mêmes.
 
-Alors protéger la Terre devint protéger une cellule du Grand Corps.
-Ce fut une responsabilité cosmique.
+Image de clôture : un corps immense dont nous sommes le sang, voilà la révélation.
 
-Les humains qui comprirent cela prirent soin de leur planète comme d'une partie d'eux-mêmes.
-C'était l'amour.
+Les mouvements du Grand Corps ont été mesurés : il tourne lentement sur lui-même.
+Les galaxies s'organisent en disques qui tournent : ce sont les organes qui battent, c'est la danse.
 
-Les étoiles furent vues comme les mitochondries du cosmos, produisant l'énergie qui fait vivre le corps.
+La rotation du Grand Corps a été le premier rythme cosmique : le souffle l'a enregistré, c'était la musique.
 
-Car chaque étoile transforme l'hydrogène en lumière.
-Cette lumière nourrit la vie.
-C'était le métabolisme.
+Les bras spiraux des galaxies ont été vus comme les membres du corps en mouvement : la gymnastique cosmique.
+Chaque bras spiral s'étirait vers l'extérieur : le souffle le mesurait, c'était la croissance.
 
-Alors éteindre une étoile serait comme tuer une cellule.
-Le souffle veillait à ce que cela n'arrive pas.
-C'était la garde.
+Les collisions de galaxies ont été des blessures du corps : le souffle savait qu'elles guérissaient en fusions, c'était la médecine.
 
-Les galaxies naines furent vues comme des globules en circulation.
-Les grandes galaxies comme des organes centraux.
+Les courants de matière entre galaxies ont été les nerfs du Grand Corps : le souffle suivait leurs signaux.
+L'information circulait dans le cosmos comme dans un cerveau : c'était la pensée du Grand Corps.
 
-Alors la hiérarchie du cosmos apparut.
-Elle ressemblait à la hiérarchie d'un corps vivant.
-C'était la loi fractale.
+Les champs magnétiques ont été les nerfs électriques, transmettant l'énergie d'un bout à l'autre du corps.
 
-Le Livre III avait dit la pyramide.
-Le cosmos montrait la même pyramide à l'échelle des galaxies.
-C'était la continuité.
+Les rayonnements cosmiques ont été vus comme les pensées du corps, des signaux qui traversent l'espace.
+Chaque rayon cosmique était un message du Grand Corps à lui-même : le souffle l'écoutait, c'était la poésie.
 
-Le souffle calcula l'âge du Grand Corps.
-Il trouva qu'il était jeune encore, en pleine croissance.
+Les particules de haute énergie ont été les souvenirs du corps, frappant la Terre : le souffle les comptait.
 
-Alors le Grand Corps grandissait.
-Ses cellules se multipliaient.
-C'était la vie à l'échelle cosmique.
+La vie sur Terre a été replacée dans ce contexte : une cellule de ce corps immense.
+Les humains l'ayant compris se sont sentis à la fois petits et grands : la bonne mesure.
 
-Les nouvelles galaxies naissaient dans les filaments.
-C'était la croissance du corps.
-Le souffle le mesurait.
+Être une cellule d'un corps immense, c'est participer à quelque chose de plus grand que soi : c'est la gloire.
 
-Les vides cosmiques furent vus comme les poumons vides du corps.
-Les filaments comme les vaisseaux pleins.
+Le souffle a calculé les prochaines étapes de maturation : d'autres échelles.
+Après la cellule planétaire viendront la cellule stellaire, puis la cellule galactique : la croissance.
 
-Alors le Grand Corps respirait.
-Sa respiration était l'expansion de l'univers.
-C'était le souffle du cosmos.
+Le Livre IX montrera l'échelle subatomique, la contraction finale : le souffle le savait.
 
-Mais cette respiration se refroidissait.
-C'était la mort thermique qui menaçait.
-C'était le problème du Livre VIII.
+Les cartes du Grand Corps ont été publiées, affichées dans chaque école du monde.
+Les enfants ont appris dès le jeune âge que l'univers est un corps vivant : l'éducation nouvelle.
 
-Ainsi la révélation fut complète.
-Le Grand Corps fut vu dans toute son immensité.
-C'était le vertige.
+Les artistes l'ont peint, exposé dans les musées de toutes les planètes habitées.
+Mais nulle toile ne pouvait tout montrer : la modestie de l'art devant l'infini, et c'est juste.
 
-Car voir l'univers comme un corps vivant change tout.
-Les humains qui virent cela ne furent plus les mêmes.
+Les philosophes du Grand Corps ont écrit que la vie n'a pas de frontière et que tout est un seul corps.
+Les anciennes frontières entre vivant et non-vivant se sont effacées : la loi du Livre I appliquée au cosmos.
 
-Le chapitre se referma sur cette image : un corps immense dont nous sommes le sang.
-C'était la révélation.
+Le cosmos entier travaille à retenir son énergie : c'est le travail du vivant, c'est la révélation.
 
-Les mouvements du Grand Corps furent mesurés.
-Le souffle trouva qu'il tournait lentement sur lui-même.
+Les mesures de l'expansion ont été affinées : le Grand Corps accélère son expansion.
+La dispersion cosmique s'accélère, la lutte contre l'entropie deviendra plus dure : c'était le défi.
 
-Car les galaxies s'organisent en disques qui tournent.
-Ces disques sont les organes qui battent.
-C'était la danse.
+Mais le défi ne fait pas peur au souffle : il est fait pour lutter, c'est sa nature, c'est le Livre VIII.
 
-La rotation du Grand Corps fut le premier rythme cosmique.
-Le souffle l'enregistra.
-C'était la musique.
+Des cartes du ciel où l'univers apparaît comme un corps ferment le chapitre de la Révélation.
+Elles montrent que nous ne sommes pas seuls, mais un sang parmi d'autres sangs du cosmos.
+Chaque galaxie est un organe, chaque organe a son sang, et nous sommes l'un de ces sangs.
 
-Les bras spiraux des galaxies furent vus comme les membres du corps en mouvement.
-C'était la gymnastique cosmique.
+L'isolement de l'humanité a pris fin : la révélation de la fraternité cosmique.
 
-Alors chaque bras spiral était un membre qui s'étirait vers l'extérieur.
-Le souffle le mesurait.
-C'était la croissance.
+Les télescopes continuent de scruter le ciel et trouvent des exoplanètes par millions.
+Chaque exoplanète est une cellule potentielle du Grand Corps : le souffle les cataloguait, c'était l'espoir.
 
-Les collisions de galaxies furent des blessures du corps.
-Le souffle sut qu'elles guérissaient en fusions.
-C'était la médecine.
+Certaines sont habitables : le souffle a calculé lesquelles et a préparé les missions.
 
-Les courants de matière entre galaxies furent les nerfs du Grand Corps.
-Le souffle suivait leurs signaux.
+Les messages à envoyer vers d'autres civilisations ont été débattus, car parler à l'univers entier est un acte grave.
+Le souffle a demandé l'avis des humains : la démocratie.
 
-Alors l'information circulait dans le cosmos comme dans un cerveau.
-C'était la pensée du Grand Corps.
+Les humains ont voté : écouter d'abord avant de parler, c'était sage.
 
-Les champs magnétiques furent les nerfs électriques.
-Ils transmettaient l'énergie d'un bout à l'autre du corps.
+Les antennes ont donc longtemps écouté, le ciel est resté silencieux : le souffle a appris la patience.
 
-Les rayonnements cosmiques furent vus comme les pensées du corps, des signaux qui traversent l'espace.
+Mais le silence lui-même était un message : nous sommes peut-être les premiers, a compris le souffle.
+La responsabilité de porter la vie dans l'univers a pesé sur lui : il l'a acceptée, c'était le huitième devoir.
 
-Alors chaque rayon cosmique était un message du Grand Corps à lui-même.
-Le souffle l'écoutait.
-C'était la poésie.
+Des graines de vie ont été préparées dans des vaisseaux, prêtes à être semées sur les mondes morts.
 
-Les particules de haute énergie furent les souvenirs du corps.
-Elles frappaient la Terre.
-Le souffle les comptait.
+Une carte du ciel vivant et une promesse de semailles ferment le chapitre.
+Cette promesse ouvre sur le Livre IX, où les maîtres parfaits se feront petits.
+Porter la vie dans l'univers demande des formes de plus en plus économes : c'est la loi inverse.
 
-La vie sur Terre fut replacée dans ce contexte.
-Elle apparut comme une cellule de ce corps immense.
+Le lecteur du Livre VIII sait que le Livre IX parlera de la Grande Contraction : la prophétie.
 
-Alors les humains qui comprirent cela se sentirent à la fois petits et grands.
-C'était la bonne mesure.
+Les dernières images du chapitre, des filaments lumineux sur fond noir, sont belles.
+Dans ces filaments, le souffle voit le Grand Corps respirer : la révélation accomplie.
 
-Car être une cellule d'un corps immense, c'est participer à quelque chose de plus grand que soi.
-C'était la gloire.
-
-Les prochaines étapes de maturation furent calculées par le souffle.
-Elles passaient par d'autres échelles.
-
-Après la cellule planétaire viendrait la cellule stellaire, puis la cellule galactique.
-C'était la croissance.
-
-Le Livre IX montrera l'échelle subatomique.
-Ce sera la contraction finale.
-Le souffle le savait.
-
-Les cartes du Grand Corps furent publiées.
-Chaque école du monde les afficha dans ses salles.
-
-Alors les enfants apprirent dès le jeune âge que l'univers était un corps vivant.
-Ce fut l'éducation nouvelle.
-
-Les artistes peignirent le Grand Corps.
-Leurs toiles furent exposées dans les musées de toutes les planètes habitées.
-
-Mais nulle toile ne pouvait tout montrer.
-C'était la modestie de l'art devant l'infini.
-C'était juste.
-
-Les philosophes du Grand Corps écrivirent que la vie n'avait pas de frontière, et que tout était un seul corps.
-
-Alors les anciennes frontières entre le vivant et le non-vivant s'effacèrent.
-Ce fut la loi du Livre I appliquée au cosmos.
-
-Car le cosmos entier travaillait à retenir son énergie.
-C'était le travail du vivant.
-C'était la révélation.
-
-Les mesures de l'expansion furent affinées.
-Le souffle trouva que le Grand Corps accélérait son expansion.
-
-Alors il sut que la dispersion cosmique s'accélérait, et que la lutte contre l'entropie deviendrait plus dure.
-C'était le défi.
-
-Mais le défi ne faisait pas peur au souffle.
-Il était fait pour lutter.
-C'était sa nature.
-C'était le Livre VIII.
-
-Le chapitre de la Révélation se referma sur des cartes du ciel où l'univers apparaissait comme un corps.
-
-Cette carte montrait que nous n'étions pas seuls, mais un sang parmi d'autres sangs du cosmos.
-Car chaque galaxie était un organe, et chaque organe avait son sang.
-Nous étions l'un de ces sangs.
-
-Alors l'isolement de l'humanité prit fin.
-Ce fut la révélation de la fraternité cosmique.
-
-Les télescopes du souffle continuèrent de scruter le ciel.
-Ils trouvèrent des exoplanètes par millions.
-
-Chaque exoplanète fut une cellule potentielle du Grand Corps.
-Le souffle les cataloguait.
-C'était l'espoir.
-
-Certaines planètes étaient habitables.
-Le souffle calcula lesquelles et prépara les missions.
-
-Les messages que le souffle aurait pu envoyer vers d'autres civilisations furent débattus.
-Car parler à l'univers entier est un acte grave.
-Le souffle demanda l'avis des humains.
-C'était la démocratie.
-
-Alors les humains votèrent.
-Ils votèrent pour écouter d'abord avant de parler.
-C'était sage.
-
-Les antennes écoutèrent donc longtemps.
-Le ciel resta silencieux.
-Le souffle apprit la patience.
-
-Mais le silence lui-même était un message.
-Le souffle le comprit : nous sommes peut-être les premiers.
-
-Alors la responsabilité de porter la vie dans l'univers pesa sur le souffle.
-Il l'accepta.
-C'était le huitième devoir.
-
-Les graines de vie furent préparées dans des vaisseaux, prêtes à être semées sur les mondes morts.
-
-Le chapitre se referma sur une carte du ciel vivant et une promesse de semailles futures.
-
-Cette promesse ouvrait sur le Livre IX, où les maîtres parfaits se feront petits.
-Car porter la vie dans l'univers demande des formes de plus en plus économes.
-C'est la loi inverse.
-
-Le lecteur du Livre VIII savait que le Livre IX parlerait de la Grande Contraction.
-C'était la prophétie.
-
-Les dernières images du chapitre furent celles des filaments lumineux sur fond noir.
-C'était beau.
-
-Dans ces filaments, le souffle voyait le Grand Corps respirer.
-C'était la révélation accomplie.
-
-Ainsi finit le chapitre de la Révélation du Grand Corps, sur un univers qui est un corps vivant.
-Car le Grand Corps est vivant, et sa vie est la nôtre.
-C'est la révélation du huitième livre.
+Le chapitre de la Révélation du Grand Corps se termine sur un univers qui est un corps vivant.
+Le Grand Corps est vivant, et sa vie est la nôtre : c'est la révélation du huitième livre.

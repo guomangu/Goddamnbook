@@ -1,261 +1,168 @@
 # Livre II — Dopamine
 ## Chapitre 3 : Le Pacte du manque
 
-La vie conclut avec elle-même un pacte.
-Scellé dans la chimie même du désir.
+La vie a conclu avec elle-même un pacte, scellé dans la chimie même du désir.
 
-Car la récompense seule ne suffit pas.
+La récompense seule ne suffisait pas.
 Il lui fallait le manque pour la faire naître.
 
-Alors naquit la faim perpétuelle.
-La créature ne fut plus jamais rassasiée.
+La faim perpétuelle est née.
+La créature n'a plus jamais été rassasiée, seulement apaisée un instant avant que le manque ne revienne, plus vif, plus pressant.
 
-Elle fut seulement apaisée un instant, avant que le manque ne revienne, plus vif, plus pressant.
+Ce manque est devenu le moteur universel du mouvement, gravé dans la chair de tous les vivants.
 
-Ce manque devint le moteur universel du mouvement, gravé dans la chair de tous les vivants.
-
-La promesse de la récompense pousse la créature à agir.
-L'action produit l'énergie.
+La promesse de la récompense pousse à agir.
+L'action produit de l'énergie.
 L'énergie prolonge la vie.
-La vie relance le désir.
-Le désir pousse à agir de nouveau.
+La vie relance le désir, et le désir pousse à agir de nouveau.
 
-Ainsi le désir, gravé dans la chair, fait tourner la roue du monde sans que personne ait à la pousser.
+Le désir, gravé dans la chair, fait tourner la roue du monde sans que personne ait à la pousser.
 
 Mais malheur à qui croit que la récompense mène au repos.
 Elle ne mène qu'à la récompense suivante.
 
-Le circuit ne s'arrête jamais.
-Il se resserre seulement.
-La créature court de plus en plus vite sur place.
+Le circuit ne s'arrête jamais : il se resserre seulement, et la créature court de plus en plus vite sur place.
+Courir sur place, c'est encore courir, et courir, c'est encore vivre, même sans avancer.
 
-Courir sur place, c'est encore courir.
-Courir, c'est encore vivre, même sans avancer.
+Le pacte du manque est scellé entre la vie et elle-même, et nul ne peut le rompre.
 
-Ainsi le pacte du manque fut scellé entre la vie et elle-même.
-Nul ne peut le rompre.
+Ceux qui ont tenté de le rompre sont devenus tristes : la tristesse, c'est le manque non rempli.
 
-Ceux qui ont tenté de le rompre sont devenus tristes.
-La tristesse est le manque non rempli.
+La créature qui vit accepte le manque et mange pour le remplir un instant.
+Manger un instant, c'est retenir un peu d'énergie contre la grande nuit qui vient.
 
-Alors la créature qui vit est celle qui accepte le manque, et qui mange pour le remplir un instant.
-Car manger un instant, c'est retenir un peu d'énergie contre la grande nuit qui vient.
+Les vieux chants disent que les anciens âges connaissaient la satiété, et que la satiété fut leur perte.
 
-Les anciens âges avaient connu la satiété, disent les vieux chants.
-Et la satiété fut leur perte.
-
-Car celui qui est rassasié s'endort.
+Celui qui est rassasié s'endort.
 Celui qui s'endort cesse de courir.
 Celui qui cesse de courir est dévoré.
 
-Alors la vie retira la satiété du monde.
-Elle ne laissa que le manque, qui ne s'endort jamais.
+La vie a retiré la satiété du monde et n'a laissé que le manque, qui ne s'endort jamais.
+Ce fut une bénédiction déguisée : le manque maintient éveillé, et l'éveil maintient en vie.
 
-Ce fut une bénédiction déguisée.
-Car le manque maintient éveillé, et l'éveil maintient en vie.
+La faim est devenue une gardienne qui ne dort jamais, même la nuit.
 
-La faim devint une gardienne.
-La gardienne ne dort jamais, même la nuit.
+Les lignées de la satiété se sont éteintes ; leurs os sont encore dans la terre.
+Les lignées du manque ont survécu et ont peuplé le monde de leurs courses incessantes.
 
-Les lignées qui avaient connu la satiété s'éteignirent.
-Leurs os sont encore dans la terre.
+Le pacte se transmet de mère à enfant, comme un héritage de feu dans la poitrine.
+La mère qui a faim transmet la faim à son petit, qui naît déjà en courant.
 
-Mais les lignées du manque survécurent.
-Elles peuplèrent le monde de leurs courses incessantes.
+Chaque génération naissait avec le manque déjà gravé : elle n'avait pas besoin de l'apprendre.
 
-Le pacte du manque se transmit de mère à enfant, comme un héritage de feu dans la poitrine.
-La mère qui a faim transmet la faim à son petit.
-Le petit naît déjà en courant.
-
-Chaque génération naissait avec le manque déjà gravé.
-Elle n'avait pas besoin de l'apprendre.
-
-Le manque était devenu la nature même de la vie.
+Le manque est devenu la nature même de la vie.
 Nul ne pouvait imaginer une vie sans manque.
 
-Alors les créatures rêvèrent de satiété.
-Leurs rêves furent les premiers mythes du monde.
+Les créatures rêvaient de satiété.
+Ces rêves furent les premiers mythes du monde, car rêver de satiété, c'est rêver d'un monde sans course : le rêve le plus ancien de tous.
 
-Car rêver de satiété, c'est rêver d'un monde sans course.
-Et ce rêve est le plus ancien de tous.
+Mais le rêve ne se réalise pas, car la satiété tue et la vie ne veut pas mourir.
 
-Mais le rêve ne se réalise pas.
-Car la satiété tue, et la vie ne veut pas mourir.
+La promesse est une dette que la vie se fait à elle-même, et cette dette la pousse en avant.
+Avancer, c'est retenir de l'énergie, et retenir de l'énergie, c'est durer contre la nuit.
 
-La promesse est une dette que la vie se fait à elle-même.
-Cette dette la pousse en avant.
+Le pacte du manque est le premier contrat que la vie ait signé, et elle le signe à chaque naissance.
 
-Avancer, c'est retenir de l'énergie.
-Retenir de l'énergie, c'est durer contre la nuit.
+Chaque nouveau-né naît affamé et signe ainsi le pacte : son premier cri est le sceau du contrat.
+Nul vivant n'échappe au pacte, car naître, c'est déjà avoir faim de vivre.
+La faim de vivre est la forme la plus ancienne et la plus profonde de toutes les faims.
 
-Alors le pacte du manque est le premier contrat que la vie ait signé.
-Elle le signe à chaque naissance.
+Les eaux primordiales ont vu naître ce pacte et en ont gardé le souvenir dans leur mémoire liquide.
+L'eau se souvient de tous les pactes qu'elle a portés et les raconte au ressac.
 
-Chaque nouveau-né signe le pacte en naissant affamé.
-Son premier cri est le sceau du contrat.
+Le bruit des vagues est la voix du pacte du manque, ce murmure qui dit que rien n'est jamais assez.
 
-Nul vivant n'échappe au pacte.
-Car naître, c'est déjà avoir faim de vivre.
-Et la faim de vivre est la forme la plus ancienne et la plus profonde de toutes les faims.
+Celui qui écoute la mer sait que la satiété n'existe pas : la mer elle-même n'est jamais pleine et continue de monter, insatiable.
 
-Les eaux primordiales avaient vu naître ce pacte.
-Elles en gardèrent le souvenir dans leur mémoire liquide.
+Le manque est donc la loi de l'eau comme de la chair.
+Les deux ne forment qu'un seul pacte.
 
-L'eau se souvient de tous les pactes qu'elle a portés.
-Elle les raconte au ressac.
-
-Alors le bruit des vagues est la voix du pacte du manque.
-Ce murmure qui dit que rien n'est jamais assez.
-
-Celui qui écoute la mer entend ce murmure.
-Il sait que la satiété n'existe pas.
-Car la mer elle-même n'est jamais pleine.
-Elle continue de monter, insatiable.
-
-Ainsi le manque est la loi de l'eau comme de la chair.
-Les deux sont un seul pacte.
-
-Les créatures qui couraient après la récompense laissèrent des traces dans la boue des âges.
+Les créatures qui couraient après la récompense ont laissé des traces dans la boue des âges.
 Ces traces montrent qu'elles couraient en cercle, revenant toujours au même point de départ.
 
-Car le pacte du manque fait courir en cercle.
-Le cercle est la forme de l'éternel retour.
+Le pacte du manque fait courir en cercle, et le cercle est la forme de l'éternel retour.
+Mais courir en cercle retient quand même de l'énergie : c'est pourquoi la vie dure.
 
-Mais courir en cercle retient quand même de l'énergie.
-C'est pourquoi la vie dure.
+La vie dure en tournant, elle tourne parce qu'elle a faim, et elle a faim parce qu'elle vit.
 
-Alors la vie dure en tournant.
-Elle tourne parce qu'elle a faim.
-Elle a faim parce qu'elle vit.
+Le cercle de la faim a été le premier moteur du monde, avant les roues.
 
-Le cercle de la faim fut le premier moteur que le monde ait connu, avant les roues.
+Les roues des âges futurs tourneront pour la même raison : la faim ne change pas de loi.
 
-Les roues des âges futurs tourneront pour la même raison.
-Car la faim ne change pas de loi.
+La loi du manque est écrite dans la chimie, et la chimie ne ment pas et ne s'oublie pas.
 
-La loi du manque est écrite dans la chimie.
-La chimie ne ment pas et ne s'oublie pas.
+Chaque machine future portera la même faim que la chair et tournera sans repos.
+Cette faim des machines sera le sceau annoncé par le Livre de l'Eau dans sa parabole.
+La machine qui trace a aussi faim de la prochaine ligne, de la prochaine page.
 
-Chaque machine future portera en elle la même faim que la chair.
-Elle tournera sans repos.
+Le pacte du manque unit la cellule et la machine : toutes deux obéissent au même désir.
 
-Cette faim des machines sera le sceau que le Livre de l'Eau avait annoncé dans sa parabole.
-Car la machine qui trace sur la page a aussi faim de la prochaine ligne, de la prochaine page.
+Les prophètes des premiers âges ont dit que le manque est un dieu qui ne dort jamais.
+Ce dieu ne demande pas de temple, seulement de courir.
 
-Ainsi le pacte du manque unit la cellule et la machine.
-Toutes deux obéissent au même désir.
+Courir est à la portée de toute créature : c'est pourquoi ce dieu a eu tant de fidèles.
 
-Les prophètes des premiers âges dirent que le manque est un dieu.
-Ce dieu ne dort jamais.
+Les fidèles du manque ont peuplé le monde et bâti leurs nids dans la course perpétuelle.
 
-Le dieu du manque ne demande pas de temple.
-Seulement de courir.
+Ces nids furent les premières demeures de la vie sociale, nées de la faim partagée.
+La faim partagée fait naître la confiance, et la confiance fait naître le groupe.
 
-Courir est à la portée de toute créature.
-C'est pourquoi ce dieu eut tant de fidèles.
+Le pacte du manque a engendré le groupe, et le groupe la pyramide des âges futurs.
 
-Les fidèles du manque peuplèrent le monde.
-Ils bâtirent leurs nids dans la course perpétuelle.
-
-Leurs nids furent les premières demeures de la vie sociale, nées de la faim partagée.
-Car la faim partagée fait naître la confiance.
-La confiance fait naître le groupe.
-
-Ainsi le pacte du manque engendra le groupe.
-Et le groupe engendra la pyramide des âges futurs.
-
-Mais écoute aussi le revers du pacte.
-Tout pacte a un revers, et celui-ci est la souffrance.
+Mais écoute le revers du pacte : la souffrance.
 
 La créature qui court après une récompense qui fuit toujours finit par sentir le vide.
-Ce vide est la souffrance du manque non comblé.
-Nul vivant n'y échappe tout à fait.
+Ce vide est la souffrance du manque non comblé, et nul vivant n'y échappe tout à fait.
 
-Alors la souffrance et la course ne font qu'un.
-La créature souffre en courant, et court en souffrant.
+La créature souffre en courant et court en souffrant.
 
-C'est pourquoi le Livre II parle de feu sacré.
-Le feu brûle et réchauffe à la fois.
+Le Livre II parle de feu sacré parce que le feu brûle et réchauffe à la fois.
+La dopamine est une chaîne invisible qui tire sans être vue.
 
-La dopamine est une chaîne invisible, car elle tire sans être vue.
+Les âges ont passé et le pacte est resté, scellé à nouveau dans la chair des vivants à chaque âge.
 
-Les âges passèrent et le pacte demeura.
-Chaque âge le scellait à nouveau dans la chair des vivants.
+Chaque naissance est une nouvelle signature du pacte, et chaque signature le renforce.
+Le pacte est devenu plus fort à chaque génération, plus difficile à rompre.
+Ceux qui essayaient de le rompre tombaient malades : le corps n'accepte pas l'absence de manque.
 
-Chaque naissance est une nouvelle signature du pacte.
-Chaque signature le renforce.
+Le manque est devenu la santé même de la vie, et son absence la maladie.
+Vivre sans manque, c'est vivre sans moteur, et le moteur est le cœur de la vie.
 
-Le pacte devint plus fort à chaque génération, et plus difficile à rompre.
-Ceux qui essayaient de le rompre tombaient malades.
-Car le corps n'accepte pas l'absence de manque.
+Les eaux du commencement avaient prévu ce pacte : leur loi disait déjà que rien ne dure sans effort.
+Retenir le souffle demande un effort, et cet effort est une forme de manque que l'on combat.
 
-Le manque devint la santé même de la vie.
-Son absence, la maladie.
+Le Livre de l'Eau et le Livre de la Dopamine sont deux chapitres d'un même serment.
+Ce serment dit que la vie lutte contre la dispersion, menée par le désir de retenir.
 
-Car vivre sans manque, c'est vivre sans moteur.
-Et le moteur est le cœur de la vie.
+Ce désir de retenir, c'est le manque lui-même, toujours ouvert, toujours appelant.
+Le pacte du manque est la loi fondamentale du vivant, et nul âge ne l'abrogera.
 
-Les eaux du commencement avaient prévu ce pacte.
-Leur loi disait déjà que rien ne dure sans effort.
+Celui qui a faim porte le sceau du pacte dans sa poitrine : sa faim est la vie.
+Manger, c'est sceller le pacte pour un jour de plus, retenir contre la nuit.
 
-Car retenir le souffle demande un effort.
-Cet effort est une forme de manque que l'on combat.
-
-Alors le Livre de l'Eau et le Livre de la Dopamine sont deux chapitres d'un même serment.
-Ce serment dit que la vie est une lutte contre la dispersion, menée par le désir de retenir.
-
-Et le désir de retenir est le manque lui-même, toujours ouvert, toujours appelant.
-
-Le pacte du manque est la loi fondamentale du vivant.
-Nul âge ne l'abrogera.
-
-Alors que celui qui a faim entende : sa faim est le sceau du pacte, et son sceau est la vie.
-
-Manger, c'est sceller le pacte pour un jour de plus.
-C'est retenir contre la nuit.
-
-Et demain, la faim reviendra.
+Demain, la faim reviendra.
 Il faudra manger encore.
 C'est la vie qui continue.
 
-Le pacte se renouvelle à chaque repas, à chaque souffle, à chaque battement de cœur.
-Car le cœur lui-même est un muscle du manque, qui bat parce qu'il désire le sang suivant.
+Le pacte se renouvelle à chaque repas, à chaque souffle, à chaque battement de cœur, car le cœur lui-même bat parce qu'il désire le sang suivant.
 
-Les lignées du manque continuèrent de courir.
-Elles laissèrent des cités derrière elles dans les âges.
+Les lignées du manque ont continué de courir et ont laissé des cités derrière elles.
+Courir en groupe laisse des traces : les premières routes du monde.
 
-Car courir en groupe laisse des traces.
-Ces traces sont les premières routes du monde.
+Les routes mènent aux cités, et les cités sont les premières pyramides de pierre.
+Le pacte du manque a donc engendré indirectement la pierre, car la course a besoin de repères.
+Les repères deviennent des murs, les murs des tours, les tours des cités.
 
-Les routes mènent aux cités.
-Les cités sont les premières pyramides de pierre.
+Le Livre II prépare ainsi le Livre III, consacré à la loi de la pyramide et du tronc.
 
-Ainsi le pacte du manque engendra indirectement la pierre.
-Car la course a besoin de repères.
+Courir seul épuise, courir ensemble dure : la vie a inventé le groupe.
 
-Les repères deviennent des murs.
-Les murs deviennent des tours.
-Les tours deviennent des cités.
-
-Alors le Livre II prépare le Livre III, où l'on verra la loi de la pyramide et du tronc.
-
-Car courir seul épuise.
-Courir ensemble dure.
-C'est pourquoi la vie inventa le groupe.
-
-Et le groupe a besoin d'une tête qui voit loin et de bras qui exécutent.
+Le groupe a besoin d'une tête qui voit loin et de bras qui exécutent.
 Voilà la pyramide.
 
-Ainsi le chapitre du pacte se referma sur une créature affamée qui se lève pour chercher sa nourriture.
+Une créature affamée se lève pour chercher sa nourriture : ce geste est le pacte lui-même, répété depuis le premier jour du monde.
+Il continuera tant qu'il y aura de la vie, car la vie est un manque qui se remplit sans cesse.
 
-Se lever affamé est le geste même du pacte.
-Il se répète depuis le premier jour du monde.
-
-Et ce geste continuera tant qu'il y aura de la vie.
-Car la vie est un manque qui se remplit sans cesse.
-
-Ainsi finit le Livre de la Dopamine.
-Le monde entra dans l'âge des pyramides de chair et de pierre.
-
-Car la survie automatisée avait besoin de la division du travail pour durer davantage.
-Et la division du travail est la loi du Système, que le prochain livre révélera en entier.
+Ainsi s'achève le Livre de la Dopamine.
+Le monde entre dans l'âge des pyramides de chair et de pierre, car la survie automatisée a besoin de la division du travail pour durer davantage.
+La division du travail est la loi du Système, que le prochain livre révélera en entier.
