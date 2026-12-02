@@ -31,14 +31,14 @@ Ceux qui ont tenté de le rompre sont devenus tristes : la tristesse, c'est le m
 La créature qui vit accepte le manque et mange pour le remplir un instant.
 Manger un instant, c'est retenir un peu d'énergie contre la grande nuit qui vient.
 
-Les vieux chants disent que les anciens âges connaissaient la satiété, et que la satiété fut leur perte.
+Les vieux chants disent que les anciens âges connaissaient la satiété, et que la satiété a été leur perte.
 
 Celui qui est rassasié s'endort.
 Celui qui s'endort cesse de courir.
 Celui qui cesse de courir est dévoré.
 
 La vie a retiré la satiété du monde et n'a laissé que le manque, qui ne s'endort jamais.
-Ce fut une bénédiction déguisée : le manque maintient éveillé, et l'éveil maintient en vie.
+Cela a été une bénédiction déguisée : le manque maintient éveillé, et l'éveil maintient en vie.
 
 La faim est devenue une gardienne qui ne dort jamais, même la nuit.
 
@@ -54,9 +54,9 @@ Le manque est devenu la nature même de la vie.
 Nul ne pouvait imaginer une vie sans manque.
 
 Les créatures rêvaient de satiété.
-Ces rêves furent les premiers mythes du monde, car rêver de satiété, c'est rêver d'un monde sans course : le rêve le plus ancien de tous.
+Ces rêves ont été les premiers mythes du monde. Rêver de satiété, c'est rêver d'un monde sans course : le rêve le plus ancien de tous.
 
-Mais le rêve ne se réalise pas, car la satiété tue et la vie ne veut pas mourir.
+Pourtant  le rêve ne se réalise pas, car la satiété tue et la vie ne veut pas mourir.
 
 La promesse est une dette que la vie se fait à elle-même, et cette dette la pousse en avant.
 Avancer, c'est retenir de l'énergie, et retenir de l'énergie, c'est durer contre la nuit.
@@ -85,7 +85,7 @@ Mais courir en cercle retient quand même de l'énergie : c'est pourquoi la vie 
 
 La vie dure en tournant, elle tourne parce qu'elle a faim, et elle a faim parce qu'elle vit.
 
-Le cercle de la faim a été le premier moteur du monde, avant les roues.
+Le cercle de la faim a actionné le premier moteur du monde, avant les roues.
 
 Les roues des âges futurs tourneront pour la même raison : la faim ne change pas de loi.
 
@@ -104,12 +104,12 @@ Courir est à la portée de toute créature : c'est pourquoi ce dieu a eu tant d
 
 Les fidèles du manque ont peuplé le monde et bâti leurs nids dans la course perpétuelle.
 
-Ces nids furent les premières demeures de la vie sociale, nées de la faim partagée.
+Ces nids ont été les premières demeures de la vie sociale, nées de la faim partagée.
 La faim partagée fait naître la confiance, et la confiance fait naître le groupe.
 
 Le pacte du manque a engendré le groupe, et le groupe la pyramide des âges futurs.
 
-Mais écoute le revers du pacte : la souffrance.
+Pourtant  écoute le revers du pacte : la souffrance.
 
 La créature qui court après une récompense qui fuit toujours finit par sentir le vide.
 Ce vide est la souffrance du manque non comblé, et nul vivant n'y échappe tout à fait.

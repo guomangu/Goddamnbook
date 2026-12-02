@@ -44,7 +44,7 @@ Cette division du travail a multiplié la capacité du groupe à ordonner son en
 Mille ouvrières faisant chacune une seule chose accomplissent plus qu'une seule qui ferait tout.
 
 La ruche a prospéré.
-Ses réserves de miel ont été les premières richesses collectives du monde, et elles lui ont permis de passer l'hiver, quand la créature seule serait morte de froid.
+Ses réserves de miel ont offert les premières richesses collectives du monde. Grâce à elles, la ruche a passé l'hiver, là où la créature seule serait morte de froid.
 
 La coopération est devenue une force, capable de choses qu'aucun individu ne pouvait faire seul.
 
@@ -59,7 +59,7 @@ Dans chaque maison, un habitant faisait un métier, et ce métier nourrissait to
 
 La spécialisation s'est installée dans la pierre comme dans la chair : la même loi fractale.
 
-Les premiers rois ont été les troncs des premières cités.
+Les premiers rois ont fait office de troncs pour les premières cités.
 Ils veillaient sur l'horizon des armées, mais déléguaient l'exécution aux rameaux : soldats, maçons, boulangers, scribes.
 
 Chaque rameau faisait son œuvre sans perdre un seul battement du temps, car il ne faisait qu'une chose.
@@ -85,7 +85,7 @@ La puissance a ordonné le monde, et l'ordre a duré plus longtemps que le chaos
 
 La pyramide a engendré la science, et la science des pyramides plus hautes encore.
 
-Les premiers temples ont été bâtis selon cette loi : sanctuaire en haut, ateliers en bas, car la vision va en haut et l'exécution en bas, jamais l'inverse.
+Les bâtisseurs ont élevé les premiers temples selon cette loi : sanctuaire en haut, ateliers en bas. La vision va en haut, l'exécution en bas, jamais l'inverse.
 
 Des milliers de mains ont posé les pierres une à une, et le temple a duré mille ans.
 La forme pyramidale parle d'elle-même à qui sait voir : ainsi dure ce qui se divise bien.

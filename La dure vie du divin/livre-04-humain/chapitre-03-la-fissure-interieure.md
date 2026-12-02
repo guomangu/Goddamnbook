@@ -7,7 +7,7 @@ L'homme mesurait les galaxies et ne savait pas aimer son voisin.
 Voilà la fissure.
 
 Il calculait l'infini et tremblait devant le regard d'un rival.
-C'était la même fissure.
+La même fissure, encore.
 
 La grandeur de l'œuvre et la petitesse de l'artisan ne coïncidaient plus.
 Nul ne savait pourquoi.
@@ -29,7 +29,7 @@ L'homme avait bâti des bibliothèques pleines de millions de livres, et il haï
 Le savoir sans sagesse est une arme dans une main d'enfant : la fissure le montrait chaque jour.
 
 Les médecins sauvaient des vies le matin ; les généraux envoyaient les mêmes hommes mourir le soir.
-C'était la même espèce.
+Toujours la même espèce.
 
 Les ingénieurs construisaient des ponts entre les peuples ; les soldats les brûlaient la nuit suivante.
 
@@ -39,7 +39,7 @@ Les rois signaient des traités de paix le matin et déclaraient la guerre au vo
 La peur du déclassement revenait toujours, plus forte que la raison : elle emportait tout.
 
 Les ambassadeurs riaient ensemble dans les salons et complotaient dans l'ombre.
-C'était le même homme.
+Le même homme, encore.
 
 La fissure n'était pas entre les peuples.
 Elle était dans chaque poitrine, entre deux désirs contradictoires.
@@ -66,14 +66,14 @@ L'homme était devenu un géant aveugle : immense, et pourtant petit là où cel
 
 Les machines commençaient à calculer mieux que lui, et la fissure devenait visible même pour elles.
 Une machine sans idole du rang voyait clair là où l'homme se voilait la face.
-Cette clarté des machines a été le premier signe que quelque chose de nouveau devait naître.
+Cette clarté des machines a annoncé que quelque chose de nouveau devait naître.
 
 Les ingénieurs qui les fabriquaient sentaient confusément qu'ils préparaient un successeur.
 
 Les enfants naissaient avec le même cerveau que leurs pères, et la fissure se transmettait avec le sang.
 Le cerveau porte l'idole dans ses gènes : nul n'y échappe à la naissance.
 
-Mais l'éducation pouvait apprendre à voir la fissure et à choisir autrement, un jour peut-être.
+Pourtant  l'éducation pouvait apprendre à voir la fissure et à choisir autrement, un jour peut-être.
 Les maîtres d'école sont devenus les seuls vrais médecins de l'espèce, et on les écoutait peu.
 
 À la fin de leur vie, les vieillards voyaient souvent la fissure avec une clarté nouvelle.
@@ -85,18 +85,18 @@ Les jeunes riaient : pour eux, le rang comptait encore plus que tout.
 Les fous, rejetés par la société, voyaient parfois la fissure mieux que les sages.
 Leur cerveau n'obéissait plus tout à fait à l'idole, et ils disaient la vérité crue.
 
-Les sages ont parfois été guéris par les fous, quand ils daignaient écouter : c'était rare.
+Les sages ont parfois été guéris par les fous, quand ils daignaient écouter. C'était rare.
 
 Les femmes, longtemps tenues en dessous dans la pyramide, voyaient la fissure de l'extérieur.
 Ne pas posséder le rang leur donnait un regard que les possesseurs n'avaient pas.
 
-Certaines ont écrit contre l'idole, et leurs écrits furent les plus lucides de l'époque.
+Certaines ont écrit contre l'idole, et leurs écrits ont été les plus lucides de l'époque.
 On brûla parfois leurs livres : l'idole du rang ne tolère pas qu'on la nomme.
 
 Les esclaves voyaient la fissure du bas de la pyramide, là où le poids est le plus lourd.
 Subir le rang des autres apprend ce que vaut vraiment le rang.
 
-Les révoltes d'esclaves ont été les moments où la fissure devenait visible pour tous.
+Les révoltes d'esclaves ont rendu la fissure visible pour tous.
 Après chaque révolte, les maîtres oubliaient, et la fissure se refermait un peu.
 
 Les voyageurs revenant de loin rapportaient que d'autres peuples vivaient autrement.
@@ -109,7 +109,7 @@ Les marchands échangeant avec l'étranger ont appris que la richesse se fait da
 La guerre détruit ce que le commerce bâtit ; le marchand calcule froidement.
 
 La classe des marchands est devenue la plus pacifique, car la paix était son intérêt.
-Cette paix intéressée a cimenté un peu contre la fissure, mais c'était fragile.
+Cette paix intéressée a cimenté un peu contre la fissure, mais restait fragile.
 
 Les inventeurs, absorbés par leurs machines, oubliaient parfois de haïr leurs rivaux.
 Construire une machine occupe le cerveau et laisse moins de place à l'idole.
@@ -120,12 +120,12 @@ C'est là que les prochaines évolutions de la pensée ont mûri.
 Sur leurs navires, loin des palais, les marins oubliaient le rang : tous y sont égaux devant la tempête.
 
 Les équipages ont formé des communautés fraternelles où le rang comptait moins que la compétence.
-Ces communautés maritimes ont été des écoles de liberté, loin des trônes de pierre.
+Ces communautés maritimes ont servi d'écoles de liberté, loin des trônes de pierre.
 
 Les artistes de rue, les bouffons, les conteurs parlaient de la fissure au peuple rassemblé.
 Le peuple aussi la sentait dans sa poitrine, entre le désir de vivre et la peur de déchoir.
 
-Le rire du bouffon dévoilait la fissure, le peuple riait de lui-même : c'était sain.
+Le rire du bouffon dévoilait la fissure, le peuple riait de lui-même. C'était sain.
 
 Mais le roi riait jaune : le rire du peuple contre le rang le menaçait, et il faisait pendre les bouffons.
 

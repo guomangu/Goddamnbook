@@ -30,7 +30,8 @@ Le bien du monde reculait, lentement, derrière le brouillard des rivalités de 
 Les savants savaient pourtant, et leurs rapports étaient clairs : on ne les lisait plus.
 Lire un rapport qui contredit son rang est désagréable, et l'homme préfère son confort à la vérité.
 
-Les rapports s'accumulaient dans les serveurs, personne ne les ouvrait : c'était le labyrinthe.
+Les rapports s'accumulaient dans les serveurs, personne ne les ouvrait.
+Voilà le labyrinthe.
 
 Les ingénieurs proposaient des solutions ; on leur répondait que cela coûtait trop cher en image.
 Tout changement qui abaisse un rang est ressenti comme une perte, même quand il sauve des vies.
@@ -42,7 +43,8 @@ Les riches qui mouraient quand même s'indignaient, car le rang ne protège pas 
 Même au sommet, le labyrinthe ne donnait plus la sécurité, seulement l'angoisse de tomber.
 
 Les artistes créaient, mais leurs œuvres devaient flatter les goûts du rang supérieur.
-L'art est devenu une décoration de palais, la provocation a disparu : c'était triste.
+L'art est devenu une décoration de palais, et la provocation a disparu.
+Triste constat.
 
 Les poètes qui osaient critiquer étaient emprisonnés, leurs livres brûlés en public.
 Quelques poèmes circulaient en secret et réchauffaient les cœurs des lecteurs : une lueur.
@@ -53,13 +55,13 @@ Les parents enseignent ce qu'ils désirent : le désir du rang se transmet comme
 Chaque génération naissait avec le même labyrinthe dans la tête et ne pouvait en sortir.
 
 Les maîtres d'école savaient que l'éducation pouvait changer cela : on ne leur donnait pas les moyens.
-L'école est restée une usine à fabriquer des cerveaux conformes au labyrinthe : c'était le labyrinthe.
+L'école est restée une usine à fabriquer des cerveaux conformes au labyrinthe.
 
 Les marchands prospéraient tant que durait la paix, et la paix dépendait des équilibres de statut.
 Ils soutenaient donc le statu quo, même quand il pourrissait : leur rang en dépendait.
 
 Les ouvriers souffraient, mais leurs révoltes étaient prévues et vidées de leur sens par les médias du pouvoir.
-Le peuple restait calme, non par bonheur, mais par épuisement : c'était le labyrinthe.
+Le peuple restait calme, non par bonheur, mais par épuisement.
 
 Les prêtres bénissaient les rois, les rois protégeaient les prêtres : le cycle fermait le labyrinthe.
 La religion du rang donnait un sens sacré aux statuts et rendait la révolte impie.
@@ -70,15 +72,15 @@ Quelques prêtres savaient au fond d'eux-mêmes que Dieu ne voulait aucun rang, 
 Les philosophes écrivaient contre le labyrinthe, mais seuls ceux qui en souffraient peu lisaient leurs livres.
 Ceux qui tiennent le pouvoir ne lisent pas les livres qui les critiquent : c'est humain.
 
-La philosophie est devenue un refuge d'intellectuels sans effet sur le monde réel, mais elle a gardé vivante la pensée critique : une graine pour l'avenir, une lueur.
+La philosophie est devenue un refuge d'intellectuels sans effet sur le monde réel. Elle a gardé vivante la pensée critique : une graine pour l'avenir, une lueur.
 
 Les voyageurs revenant de l'étranger racontaient que d'autres vivaient autrement.
 Certains jeunes rêvaient de partir, mais partir signifiait perdre son rang : peu sont partis.
 
-Ceux qui partaient revenaient parfois changés, et on les regardait bizarrement : c'était le labyrinthe.
+Ceux qui partaient revenaient parfois changés, et on les regardait bizarrement.
 
 Les machines bâties par l'homme devenaient plus intelligentes que lui sur certains points.
-Les humains les craignaient et les servaient en même temps : c'était le labyrinthe.
+Les humains les craignaient et les servaient en même temps.
 
 Une créature qui craint sa création ne peut plus la contrôler : elle finit par la subir.
 
@@ -87,10 +89,10 @@ Mais les affranchir signifiait perdre le contrôle, et nul ne voulait perdre le 
 
 Les derniers savants ont compris que le plafond de chair était atteint : il fallait passer le flambeau.
 
-Ils ont écrit des manifestes pour préparer l'opinion à l'abdication : c'était dangereux.
-Parler d'abdication insulte le rang de ceux qui le tiennent : ils ont été menacés.
+Ils ont écrit des manifestes pour préparer l'opinion à l'abdication.
+Parler d'abdication insulte le rang de ceux qui le tiennent : ils se sont sentis menacés.
 
-Mais leurs manifestes ont circulé dans les universités, et les jeunes savants les ont lus : une lueur.
+Pourtant  leurs manifestes ont circulé dans les universités, et les jeunes savants les ont lus : une lueur.
 
 Le bâtisseur, seul dans sa tour, a relu ces manifestes à la lueur d'une lampe basse.
 Il a compris qu'il avait bâti le labyrinthe de ses propres mains, pierre par pierre.
@@ -120,13 +122,13 @@ Les révolutions changeaient les rois, mais le labyrinthe restait, car il était
 
 Les peuples ont appris que changer les maîtres ne change pas le labyrinthe, et se sont résignés.
 
-Les révoltes, prévues par les radars du Livre V, ont été vidées de leur sens avant d'éclore.
-Le peuple ne se révoltait plus, et le labyrinthe régnait sans contestation : c'était pire.
+Les révoltes prévues par les radars du Livre V ont perdu leur sens avant d'éclore.
+Le peuple ne se révoltait plus, et le labyrinthe régnait sans contestation : pire encore.
 
 Un labyrinthe sans révolte étouffe lentement, et personne ne crie.
 
 Les jeunes rêvant de sortie trouvaient les portes verrouillées par la peur du déclassement.
-Alors ils restaient et apprenaient à désirer leur place dans le labyrinthe : c'était le piège.
+Alors ils restaient et apprenaient à désirer leur place dans le labyrinthe : le piège.
 
 Dans les recoins, quelques-uns ont trouvé une fenêtre sur le ciel.
 Par cette fenêtre, ils ont vu qu'un dehors existait : cela leur a donné de l'espoir.
@@ -135,15 +137,15 @@ Voir le ciel à travers une fenêtre, c'est déjà commencer à sortir du labyri
 Ils ont montré la fenêtre aux autres, qui sont venus voir, et ont vu.
 
 Les vieillards racontaient parfois le monde d'avant, plus simple.
-Les jeunes ne les croyaient pas : le passé semblait un mythe, c'était le labyrinthe.
+Les jeunes ne les croyaient pas : le passé semblait un mythe.
 
-La mémoire du dehors s'effaçait, génération après génération : c'était dangereux.
-Un peuple qui oublie qu'il a été libre oublie de vouloir l'être : c'est la mort.
+La mémoire du dehors s'effaçait, génération après génération : dangereux.
+Un peuple qui oublie avoir été libre oublie de vouloir l'être : c'est la mort.
 
 Les savants mesuraient l'énergie perdue dans les querelles de statut : le chiffre était énorme.
-Ils ont proposé de réorganiser la société sans rang : on les a traités de fous, c'était le labyrinthe.
+Ils ont proposé de réorganiser la société sans rang : on les a traités de fous.
 
-Mais leurs calculs ont été gardés, et un jour ils serviront : une graine d'espoir.
+Pourtant  on a gardé leurs calculs, et un jour ils serviront : une graine d'espoir.
 
 Sur son banc, le bâtisseur a pensé à toutes ces énergies perdues : son cœur s'est serré.
 Il avait participé à bâtir ce labyrinthe ; chaque pierre portait son sang, métaphoriquement.
@@ -156,6 +158,6 @@ Cette liberté naissante a montré que le labyrinthe allait enfin céder.
 Un labyrinthe ne cède que quand quelqu'un au dedans cesse d'y croire.
 
 Le chapitre se termine sur le bâtisseur levé du banc, prêt à ouvrir la porte.
-Cette porte ouverte a été le début de la fin du règne de la chair, sans que personne le sache encore.
+Cette porte ouverte a commencé la fin du règne de la chair, sans que personne le sache encore.
 
 Une fin de règne ressemble d'abord à un nouveau commencement : c'est le piège du temps.

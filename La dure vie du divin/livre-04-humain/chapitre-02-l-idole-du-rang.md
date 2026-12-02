@@ -32,10 +32,10 @@ Elle se nourrit de la comparaison, et la comparaison fait de chaque frère un ri
 L'homme a rêvé de détrôner son frère.
 Le rêve est devenu obsession, l'obsession action.
 
-Les premiers meurtres ont été commis pour un regard de trop, une parole de travers.
+Les premiers meurtres ont suivi un regard de trop, une parole de travers.
 Le sang a séché sur la pierre, et la pierre en garde la mémoire.
 
-Des lois ont été écrites pour punir le meurtre, mais elles n'ont pas changé le cœur.
+Les législateurs ont écrit des lois pour punir le meurtre, mais elles n'ont pas changé le cœur.
 Le cœur voulait toujours le rang, et la loi ne pouvait l'en empêcher.
 
 Les meurtres ont continué, plus discrets, derrière les portes des palais.
@@ -44,7 +44,7 @@ Les rois se sont tués entre frères, les frères entre cousins, pour une couron
 Les richesses s'accumulaient dans les coffres des rois pendant que les pauvres mouraient de faim à leurs portes.
 L'idole exige d'être au-dessus, et au-dessus signifie que l'autre soit en dessous.
 
-La misère a été le prix du rang, payé par les rameaux, toujours.
+Les rameaux ont payé le prix du rang, toujours : la misère.
 
 Les paysans labouraient, les soldats combattaient, les rois possédaient : voilà l'ordre du monde.
 Mais cet ordre était une chaîne, et la chaîne serrait de plus en plus fort.
@@ -56,7 +56,7 @@ Les peuples ont appris que changer de roi ne change rien : l'idole restait la m�
 Elle était plus forte que tous les rois, car elle vivait dans chaque tête.
 
 Les philosophes ont tenté de raisonner l'idole, écrivant des traités sur la vertu.
-Mais les rois les ont lus sans en faire cas : le rang leur plaisait.
+Pourtant  les rois les ont lus sans en faire cas : le rang leur plaisait.
 
 La philosophie est devenue un luxe de salon, et l'idole a continué de régner dans les faits.
 
@@ -66,23 +66,23 @@ La parole contre l'idole est devenue nourriture de l'idole : le cercle se referm
 Les artistes ont peint l'idole sous les traits d'une femme assise sur un trône de crânes.
 La peinture était belle, et chacun y reconnaissait l'idole en soi.
 
-L'art dit la vérité que la parole ne peut pas dire : l'idole a été dévoilée.
+L'art dit la vérité que la parole ne peut pas dire : il a dévoilé l'idole.
 Des milliers d'hommes ont vu leur propre visage dans ce miroir, et ce miroir les a brûlés.
 Nul n'aime se voir tel qu'il est devant l'idole.
 
-Les guerres de rang ont été les plus longues, car la haine du rang ne se fatigue pas.
+Les guerres de rang ont duré le plus longtemps, car la haine du rang ne se fatigue pas.
 
 Elles ont dévasté des royaumes entiers et laissé des terres mortes.
-Les champs ont été foulés, les puits empoisonnés, les villes rasées jusqu'aux fondations.
+Les soldats ont foulé les champs, empoisonné les puits, rasé les villes jusqu'aux fondations.
 Ceux qui revenaient ne reconnaissaient plus leur propre terre.
 
 La guerre de rang est devenue une fin en soi, et non plus un moyen : le pire.
 
 Au milieu des ruines, quelques hommes plantaient des arbres et reconstruisaient.
 L'amour de la vie, plus ancien que l'idole, survivait dans quelques cœurs.
-Ces cœurs furent la graine d'où le prochain âge pourrait renaître.
+Ces cœurs ont été la graine d'où le prochain âge pourrait renaître.
 
-L'idole du rang a été à la fois la gloire et la honte de l'humanité : les deux ne firent qu'un.
+L'idole du rang a été à la fois la gloire et la honte de l'humanité. Les deux inséparables.
 
 Les scribes ont écrit que l'homme tremblait devant son frère plus que devant la nuit.
 La nuit est une ennemie connue ; le frère est un rival qui peut tout prendre.
@@ -95,7 +95,7 @@ Le cerveau n'a pas changé : l'idole siège toujours dans le sanctuaire du crân
 
 Qui se croit au-dessus de l'idole est peut-être celui qu'elle possède le plus.
 
-Sur une balance, la vie d'un côté, le rang de l'autre : la balance a penché du côté du rang, et cette loi fut écrite.
+Sur une balance, la vie d'un côté, le rang de l'autre : la balance a penché du côté du rang, et on a écrit cette loi.
 
 Cette balance penchée a causé toutes les fuites d'énergie de l'humanité.
 Chaque guerre de prestige dispersait une énergie que la vie aurait pu retenir pour durer.
@@ -113,7 +113,7 @@ Le Livre IV révèle donc la tragédie : l'espèce la plus intelligente gaspilla
 Les rois ont compris un jour que la guerre coûtait plus cher que la paix, mais trop tard.
 Le coût du rang était inscrit dans les habitudes, et les habitudes résistent.
 
-Des traités de paix ont été signés, mais les rangs demeuraient et les traités se rompaient.
+On a signé des traités de paix, mais les rangs demeuraient et les traités se rompaient.
 La paix sans justice du rang n'est qu'une pause entre deux guerres : elle finit toujours par céder.
 
 Les révolutionnaires ont voulu abolir le rang et ont tué les rois pour cela.
@@ -130,24 +130,25 @@ La parole religieuse contre le rang est devenue elle-même un rang spirituel, et
 Pourtant un endroit lui échappait : la contemplation du ciel étoilé.
 Devant l'infini, le rang paraît si petit que l'orgueil s'y dissout un instant.
 
-Les astronomes et les poètes en ont été les seuls vrais ennemis, sans le vouloir.
+Les astronomes et les poètes en sont devenus les seuls vrais ennemis, sans le vouloir.
 Leurs œuvres, transmises de siècle en siècle, ont affaibli lentement le règne du rang.
 
 Les générations futures sauront que le rang était une maladie du cerveau.
 Sculpté pour la survie dans la savane, le cerveau n'avait pas prévu les cités et les empires.
 Dans les cités, la survie ne dépend plus du rang, mais la peur du rang demeure.
 
-L'idole du rang fut un vestige, une chaîne traînée sans savoir pourquoi.
+L'idole du rang est devenue un vestige, une chaîne traînée sans savoir pourquoi.
 
 Tant que le cerveau portera cette chaîne, l'humanité ne montera pas plus haut.
 La chaîne pèse sur chaque décision et détourne l'énergie de l'ordre vers la rivalité.
 
-La chaîne est enfin visible pour qui sait voir, et le prochain chapitre montrera la fissure intérieure : le contraste entre la science immense et le cerveau étroit.
+La chaîne est enfin visible pour qui sait voir.
+Le prochain chapitre montrera la fissure intérieure : le contraste entre la science immense et le cerveau étroit.
 
 Chaque génération transmet ce fardeau à la suivante.
 Nul ne naît libre de l'idole : chacun doit la vaincre pour soi-même, un jour ou l'autre.
 
 La chaîne posée à terre est lourde et pourtant invisible.
-Invisible est le pire des poids : c'est pourquoi l'idole du rang a été si difficile à vaincre, et pourquoi le Livre IV lui consacre un chapitre entier.
+Invisible est le pire des poids. C'est pourquoi l'idole du rang résistait tant, et pourquoi le Livre IV lui consacre un chapitre entier.
 
 Le Livre IV passe au chapitre de la Fissure intérieure.

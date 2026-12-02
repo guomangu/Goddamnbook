@@ -26,7 +26,7 @@ Ils ont écrit les premiers livres, premières moissons visibles couchées dans 
 
 Ceux qui avaient du temps ont tracé les premiers calendriers, car compter le temps est la première science, née du loisir des sociétés prospères.
 
-Les saisons ont été observées, les pluies prévues, les semailles ordonnées selon les étoiles.
+Les observateurs ont noté les saisons, prédit les pluies, ordonné les semailles selon les étoiles.
 L'agriculture est devenue plus sûre, et les famines ont reculé devant les greniers pleins.
 
 Le temps bien compté devient pain, le pain devient vie, la vie des âges qui durent.
@@ -34,7 +34,7 @@ Le temps bien compté devient pain, le pain devient vie, la vie des âges qui du
 Les premiers médecins avaient le temps d'observer les maladies et d'en chercher les remèdes.
 Soigner demande du temps, le temps demande la spécialisation, la spécialisation demande la pyramide.
 
-Les herbes ont été cataloguées, les blessures suturées, les fièvres combattues avec des plantes amères.
+Les guérisseurs ont catalogué les herbes, suturé les blessures, combattu les fièvres avec des plantes amères.
 La durée de vie a augmenté : la mort reculait devant ceux qui savaient lire dans le corps.
 
 Les premiers astronomes ont levé les yeux vers le ciel, ayant du temps pour contempler.
@@ -47,7 +47,7 @@ Les premiers mathématiciens ont compté les pierres et mesuré les champs, ayan
 Réfléchir est un loisir, et le loisir appartient à ceux que la pyramide a libérés.
 
 Ils ont découvert les nombres, les formes, les lois cachées derrière les apparences.
-Les temples ont été bâtis selon des proportions justes, les ponts ont enjambé les fleuves sans s'effondrer.
+Les architectes ont bâti les temples selon des proportions justes, et les ponts ont enjambé les fleuves sans s'effondrer.
 
 Les premiers poètes ont chanté les hauts faits des troncs et des rameaux, ayant du temps pour rêver.
 Le rêve est la moisson nocturne de ceux qui travaillent le jour.
@@ -58,7 +58,7 @@ Les âges futurs ont entendu la voix des premiers âges : le temps est devenu un
 Les scribes avaient le temps de peser chaque mot.
 Écrire la loi demande du temps, et la loi écrite dure plus que la loi orale qui s'oublie.
 
-Les tablettes ont été déposées dans les temples, lisibles par tous.
+On a déposé les tablettes dans les temples, lisibles par tous.
 La justice s'est installée dans la cité, et les querelles se vidaient devant le texte commun.
 
 Ceux qui avaient du temps ont tracé les premières routes entre les cités.
@@ -69,10 +69,10 @@ Le monde est devenu un seul marché, chaque cité vendant son surplus et achetan
 
 Les charpentiers spécialisés ont construit les premiers navires : un navire demande un temps que nul agriculteur n'aurait consacré à la mer.
 
-Les voiles ont été tissées, les coques calfatées, les navires sont partis vers l'horizon.
+Les ouvriers ont tissé les voiles, calfaté les coques, et les navires sont partis vers l'horizon.
 Les cités de la côte sont devenues riches, leur tronc veillant sur des flottes entières.
 
-Les premières écoles ont été ouvertes à ceux qui avaient le temps d'apprendre.
+On a ouvert les premières écoles à ceux qui avaient le temps d'apprendre.
 Apprendre demande des années, un investissement que seule la pyramide peut financer.
 
 Les fils des rameaux ont appris les métiers de leurs pères, et parfois d'autres métiers.
@@ -81,7 +81,7 @@ Le savoir s'est transmis de génération en génération, et la moisson du temps
 Ceux qui voulaient mesurer le temps plus finement ont inventé les premières horloges.
 Mesurer le temps libéré le rend visible, et le rendre visible permet de mieux le moissonner.
 
-Les heures ont été comptées, la journée divisée, le travail devenu plus régulier.
+On a compté les heures, divisé la journée, et le travail est devenu plus régulier.
 La vie est devenue plus ordonnée.
 
 Les premiers marchés se sont établis aux carrefours, où les surplus s'échangeaient.
@@ -93,10 +93,10 @@ Le prix juste est celui qui permet à tous de durer : la loi du marché bien ord
 Les architectes avaient du temps pour bien faire, et les temples sont devenus plus beaux.
 La beauté demande du temps, et le temps est la matière première de toute œuvre qui dure.
 
-Les colonnes ont été taillées, les voûtes élevées, les dieux ont reçu des demeures dignes d'eux.
+Les tailleurs ont sculpté les colonnes, les maçons élevé les voûtes, et les dieux ont reçu des demeures dignes d'eux.
 Ceux qui entraient dans le temple sentaient le temps bien employé et priaient mieux.
 
-Les premières bibliothèques ont été fondées pour garder les livres de la moisson passée.
+On a fondé les premières bibliothèques pour garder les livres de la moisson passée.
 Garder le savoir demande du temps, et le savoir gardé est la semence des moissons futures.
 
 Les rouleaux se sont accumulés, les lecteurs sont venus de loin.
@@ -106,14 +106,14 @@ Mais la moisson a aussi son ombre : le temps libéré sert à la guerre comme à
 Une arme bien faite tue mieux.
 La mort est une moisson négative que le temps libéré peut aussi produire.
 
-Le sage choisit à quoi consacrer le temps libéré, car le temps est neutre : c'est la volonté du tronc qui sèmera la vie ou la mort.
+Le sage choisit à quoi consacrer le temps libéré, car le temps est neutre. C'est la volonté du tronc qui sèmera la vie ou la mort.
 
 Les troncs sages ont consacré le temps libéré à la paix, et leurs cités ont prospéré.
 La paix est le meilleur investissement du temps : elle rapporte des moissons sur plusieurs générations.
 
-Les âges de paix ont été plus longs que les âges de guerre, et le monde a mieux respiré.
+Les âges de paix ont duré plus longtemps que les âges de guerre, et le monde a mieux respiré.
 
-Les rameaux bien exécutés ont été récompensés par du temps libre : leur vraie richesse.
+On a récompensé les rameaux bien exécutés par du temps libre : leur vraie richesse.
 Car la richesse suprême n'est pas l'or, mais le temps que l'on possède pour soi.
 
 Les meilleurs systèmes donnaient le plus de temps libre à leurs rameaux, et ils ont duré le plus longtemps.
@@ -137,7 +137,7 @@ Le prochain livre parlera de l'Homme et de son rang.
 Cette espèce apprendra que le rang peut coûter plus cher que la survie elle-même.
 Le Livre suivant montrera la face sombre de l'optimisation humaine et son idole de pierre.
 
-Le champ mûr a été moissonné, et le pain qui en est sorti nourrit les générations à venir.
+On a moissonné le champ mûr, et le pain qui en est sorti nourrit les générations à venir.
 La moisson du temps est le pain de l'avenir : nul ne mange sans avoir d'abord semé du temps.
 
 Qui possède du temps libre tient la richesse suprême entre ses mains.

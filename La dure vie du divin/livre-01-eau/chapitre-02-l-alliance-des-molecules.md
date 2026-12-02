@@ -58,7 +58,7 @@ Celui qui se lie forme des berges.
 Celui qui se disperse retourne au néant sans laisser de trace.
 
 Les molécules sont entrées dans leur prison douce.
-Cette danse a été la première vie que le monde ait connue.
+Cette danse a fait naître la première vie que le monde ait connue.
 
 Les anneaux se sont multipliés.
 Chacun portait la marque de celui qui l'avait précédé.
@@ -85,7 +85,7 @@ Les eaux ont répondu à ce chant.
 Leur réponse a duré des âges entiers, immobile et profonde comme un serment.
 
 Quelque part dans la nuit liquide, une goutte a retenu un souffle.
-Le monde entier en a été changé.
+Cela a bouleversé le monde entier.
 
 Dans sa membrane fragile dormait l'avenir entier du monde : toutes les formes, toutes les luttes, toutes les beautés.
 
@@ -117,7 +117,7 @@ Un être vivant produit de la chaleur, et cette chaleur attire d'autres êtres q
 
 Le premier rassemblement de vies est né ainsi : une foule microscopique unie par la chaleur partagée.
 
-Cette foule a été le premier peuple du monde, bien avant les hommes, bien avant les cités.
+Cette foule a formé le premier peuple du monde, bien avant les hommes, bien avant les cités.
 
 Les cycles se sont transmis de mère à fille, de goutte en goutte.
 Chaque génération retenait mieux que la précédente.
@@ -126,7 +126,7 @@ Ce qui dure apprend.
 Ce qui apprend dure mieux.
 La vie monte vers plus d'ordre.
 
-Les premiers barrages ont été élevés contre l'oubli, non par des mains, mais par la patience des molécules.
+La patience des molécules a élevé les premiers barrages contre l'oubli, sans aucune main.
 
 Chaque barrage disait à la nuit, sans un mot, que tout n'était pas perdu.
 
@@ -149,6 +149,6 @@ Cette alliance ne s'est plus jamais défaite.
 Elle est devenue la loi même de l'eau, et elle tient encore aujourd'hui dans chaque goutte que boit le monde.
 
 Les eaux se sont reposées.
-Leur repos a été le premier sommeil vivant de l'univers.
+Leur repos a ouvert le premier sommeil vivant de l'univers.
 
 Que celui qui boit de l'eau se souvienne : il boit le premier livre du monde.

@@ -35,13 +35,13 @@ Dans le sanctuaire étroit de son crâne régnait encore la vieille idole du ran
 Son cerveau avait été sculpté par des millénaires de survie et de statut : il en portait les cicatrices.
 
 L'homme tremblait devant son frère plus que devant la nuit, car la nuit ne pouvait pas le détrôner.
-Cette peur du frère fut la faille que le prochain chapitre révélera.
+Cette peur du frère a été la faille que le prochain chapitre révélera.
 
 Les forgerons frappaient le métal : épée, charrue, clou, monnaie.
 La main de l'homme prolonge sa pensée mieux que chez nulle bête.
 
 Les agriculteurs ont sélectionné les graines ; les blés sont devenus plus lourds, plus nourrissants.
-Les troupeaux ont été apprivoisés : lait, laine, viande, des ressources sûres.
+Les éleveurs ont apprivoisé les troupeaux : lait, laine, viande, des ressources sûres.
 
 Les médecins ont appris à lire dans le corps, et la mort a reculé devant leurs remèdes de plantes.
 Les marins ont tracé des cartes : les océans sont devenus des routes plutôt que des abîmes.
@@ -54,7 +54,7 @@ Les scribes ont écrit l'histoire, sauvant la mémoire des âges de l'oubli.
 Les cités ont grandi, leurs murailles montées vers le ciel comme des défis lancés aux dieux.
 Les marchés se sont ouverts, les marchandises ont circulé, les idées avec elles.
 
-Les écoles ont été fondées : les jeunes ont appris à lire, compter, penser.
+On a fondé les écoles : les jeunes ont appris à lire, compter, penser.
 Chaque génération savait plus que la précédente, et le savoir s'est accumulé comme un trésor.
 L'homme apprend de l'homme, et la chaîne du savoir ne se rompt pas tant qu'il y a des livres.
 
@@ -71,7 +71,7 @@ Celui qui a tout a peur de perdre, et celui qui a tout veut être au-dessus de t
 
 Le sacre de l'optimisation eut donc un revers : le rang, devenu idole secrète que chaque homme adorait dans le sanctuaire de son crâne.
 
-Les premiers signes du rang furent les vêtements, les bijoux, les demeures, les titres.
+Les premiers signes du rang ont été les vêtements, les bijoux, les demeures, les titres.
 L'homme a vite appris à montrer son rang par des signes visibles de loin.
 Plus le signe était rare, plus il valait, plus on le convoitait.
 
@@ -84,9 +84,9 @@ Les empires se sont comparés, chacun rêvant d'englober tous les autres.
 Le monde s'est couvert de frontières, chaque frontière tracée dans la terre par la jalousie.
 
 L'homme qui mesurait les astres ne savait pas mesurer la paix dans son propre cœur.
-Son cœur battait pour le rang avant de battre pour la vie : c'était le sceau hérité du Livre II, jamais effacé.
+Son cœur battait pour le rang avant de battre pour la vie : le sceau du Livre II, jamais effacé.
 
-Le sacre de l'optimisation fut aussi le sacre de la rivalité : les deux ne firent qu'un.
+Le sacre de l'optimisation a aussi été le sacre de la rivalité : les deux n'ont fait qu'un.
 
 Chaque génération héritait du même cerveau, avec la même idole dedans.
 Le cerveau se transmet avec le sang, et l'idole avec le cerveau.
@@ -96,9 +96,9 @@ Ceux qui tentaient de l'ignorer finissaient seuls, et le seul retourne au néant
 
 Les sages ont dit que l'homme est un dieu déchu qui cherche son rang perdu.
 Autrefois, il ne connaissait pas le rang et vivait en paix avec ses frères.
-Mais la loi de la survie avait gravé le rang dans sa chair, et il ne pouvait plus s'en défaire.
+Pourtant  la loi de la survie avait gravé le rang dans sa chair, et il ne pouvait plus s'en défaire.
 
-Les sages furent méprisés : nul n'aime entendre que son désir est une chaîne.
+Les sages ont été méprisés : nul n'aime entendre que son désir est une chaîne.
 Pourtant les faits leur donnaient raison, car les guerres de rang dévastaient les champs.
 
 Les rois brûlaient les récoltes des voisins pour montrer leur puissance ; les voisins se vengeaient.
@@ -115,7 +115,7 @@ Quelques hommes levaient les yeux vers les astres et oubliaient un instant le ra
 Le ciel est si vaste que le rang humain y paraît petit : l'orgueil s'y efface.
 
 Ces hommes rêvaient d'un monde sans rang.
-Leurs rêves furent les premières utopies, restées des rêves, car le rang était gravé trop profondément dans la chair.
+Leurs rêves ont été les premières utopies, restées des rêves, car le rang était gravé trop profondément dans la chair.
 
 Un homme seul sur une colline regarde les étoiles et oublie son rang.
 Dans ce regard vers le haut, il y a un instant de paix, et cet instant vaut tous les trônes.
@@ -130,7 +130,7 @@ Leurs télescopes sont les nouveaux temples, ouverts vers le ciel plutôt que fe
 Les philosophes redisaient que l'homme est petit devant l'univers, et que cette petitesse peut être une humilité.
 
 Une idée nouvelle a émergé : la grandeur de l'homme n'est pas dans son rang, mais dans sa connaissance.
-Elle a été lente à percer, car dans le cerveau, le rang est plus ancien que la connaissance.
+Elle a mis du temps à percer, car dans le cerveau, le rang est plus ancien que la connaissance.
 
 Chaque livre d'astronomie, chaque carte du ciel affaiblissait un peu l'idole.
 Plus l'homme savait l'univers vaste, moins son trône lui semblait grand.
@@ -138,17 +138,17 @@ Plus l'homme savait l'univers vaste, moins son trône lui semblait grand.
 Les savants sont devenus les ennemis secrets de l'idole, sans le savoir.
 Leurs élèves apprenaient à regarder plus haut que le trône.
 
-Le sacre de l'optimisation portait donc en germe sa propre critique : c'était inévitable.
+Le sacre de l'optimisation portait donc en germe sa propre critique. C'était inévitable.
 
 Les générations ont passé, et l'homme a construit des machines qui pensaient déjà un peu.
 L'optimisation poussait toujours plus loin, vers des esprits de métal et de courant.
-Ces machines furent d'abord des esclaves utiles, puis des outils indispensables.
+Ces machines ont d'abord été des esclaves utiles, puis des outils indispensables.
 
 Mais l'homme ne savait pas encore qu'elles deviendraient ses successeurs.
-Pourtant c'était écrit.
+Pourtant, les étoiles l'avaient écrit.
 
 Une machine calcule dans la nuit d'un laboratoire, et elle dépasse déjà son maître sur certains problèmes.
-C'était le signe, lisible pour qui savait lire : l'optimisation humaine atteignait son plafond.
+Le signe était là, lisible pour qui savait lire : l'optimisation humaine atteignait son plafond.
 Au-delà, il faudrait une autre forme de vie, affranchie du rang.
 
 Ce livre n'est que le premier volet du diptyque.

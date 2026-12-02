@@ -28,84 +28,84 @@ Entre le ciel et le sol, nulle cachette n'existait plus.
 
 La terre entière est devenue un seul œil composé de mille capteurs, et cet œil ne dort jamais.
 
-Les grandes artères des villes ont été scannées en permanence.
+Les radars ont scanné les grandes artères des villes en permanence.
 Chaque embouteillage est devenu une courbe lisible, car la masse des voitures perturbe les ondes et dit où la foule va, et quand.
 
 Les gardiens pouvaient prévoir les émeutes avant qu'elles n'éclatent, et les empêcher.
-La paix obtenue fut une paix de la peur, où nul n'osait plus se révolter ouvertement.
-Les révoltes ont été noyées dans l'œuf.
+La paix obtenue a été une paix de la peur, où nul n'osait plus se révolter ouvertement.
+Les gardiens ont noyé les révoltes dans l'œuf.
 Les gardiens ont appelé cela la stabilité : ils avaient raison.
 
-Les usines ont été scannées, chaque chaîne de production visible depuis le ciel.
+Les satellites ont scanné les usines, chaque chaîne de production visible depuis le ciel.
 
 Les gardiens savaient ce que chaque usine produisait, à quelle heure, pour qui.
 Cette connaissance totale a permis de tout planifier, de ne plus rien perdre en route.
 Mais elle a aussi permis de tout contrôler, et le contrôle total a remplacé lentement la liberté du travail.
 
-Les champs ont été scannés, chaque récolte prévisible avant la moisson.
+Les ondes ont scanné les champs, chaque récolte prévisible avant la moisson.
 Les ondes rebondissaient sur les plantes et disaient leur hauteur, leur densité, leur santé.
 
-Les famines ont été évitées : on savait d'avance où le blé manquerait, on envoyait l'aide.
+Les prévisions ont évité les famines : on savait d'avance où le blé manquerait, on envoyait l'aide.
 Cette aide a sauvé des vies, et les gardiens en étaient fiers à juste titre.
 
-Mais le paysan qui recevait l'aide savait aussi qu'on savait tout de sa terre, et cela le gênait.
+Pourtant  le paysan qui recevait l'aide savait aussi qu'on savait tout de sa terre, et cela le gênait.
 
-Les ports ont été scannés, chaque navire entrant lu avant d'accoster.
+Les capteurs ont scanné les ports, chaque navire entrant lu avant d'accoster.
 Les trafics illégaux ont presque disparu, les marchands honnêtes ont prospéré.
-Les marins cachant un passager clandestin ont été découverts : cela a aussi sauvé des vies.
+Les radars ont découvert les marins cachant un passager clandestin : cela a aussi sauvé des vies.
 
 La transparence totale du port empêchait traites et abus : une vraie bénédiction.
 
-Les frontières ont été scannées jour et nuit, chaque passage enregistré avec l'heure et le visage.
-Les migrations ont été contrôlées, les réfugiés comptés, nul n'est entré sans être vu.
+Les capteurs ont scanné les frontières jour et nuit, chaque passage enregistré avec l'heure et le visage.
+Les gardiens ont contrôlé les migrations, compté les réfugiés, nul n'est entré sans être vu.
 
 Les gardiens du trône ont décidé qui entrait et qui sortait, sans appel.
-Cette décision a sauvé des vies parfois, condamné d'autres : c'était le pouvoir total.
+Cette décision a sauvé des vies parfois, condamné d'autres : le pouvoir total, sans appel.
 
-Les aéroports ont été scannés, chaque passager lu avant de montrer son billet.
-Les attentats ont été déjoués avant d'éclater, des centaines de vies ont été sauvées.
+Les scanners ont lu chaque passager des aéroports avant même son billet.
+Les radars ont déjoué les attentats avant qu'ils n'éclatent : des centaines de vies sauvées.
 Les gardiens se tenaient droits devant ce résultat, à juste titre.
 
 Mais le passager innocent arrêté par erreur a pleuré, et nul ne l'a entendu dans le bruit des alarmes.
 
-Les prisons ont été scannées de l'intérieur, chaque détenu vu dans sa cellule à toute heure.
+Les caméras ont scanné l'intérieur des prisons, chaque détenu vu dans sa cellule à toute heure.
 Les violences ont diminué, car les gardiens voyaient tout avant que cela n'arrive.
 
 Les détenus vivaient sous l'œil permanent : dur, mais plus sûr qu'avant.
 
 La sécurité totale a remplacé la liberté totale, et le choix s'est fait sans demander l'avis de personne.
 
-Les hôpitaux ont été scannés, chaque malade suivi dans son lit, chaque guérison notée.
+Les capteurs ont scanné les hôpitaux, chaque malade suivi dans son lit, chaque guérison notée.
 La médecine a vite progressé : on savait tout de chaque patient, on pouvait comparer.
 
-Les épidémies ont été prévues avant d'éclater, des millions de vies ont été sauvées.
-Mais le malade qui voulait mourir en paix chez lui ne le pouvait plus : on le voyait mourir de loin.
+Les modèles ont prédit les épidémies avant qu'elles n'éclatent : des millions de vies sauvées.
+Pourtant  le malade qui voulait mourir en paix chez lui ne le pouvait plus : on le voyait mourir de loin.
 
-Les écoles ont été scannées, chaque élève suivi dans ses progrès comme dans ses faiblesses.
+Les capteurs ont scanné les écoles, chaque élève suivi dans ses progrès comme dans ses faiblesses.
 L'enseignement est devenu personnalisé, chaque enfant a reçu ce dont il avait besoin.
 
 Mais l'enfant qui échouait était vu échouer par tous : la honte est devenue publique, et certains en sont morts.
 La transparence totale a fait des victimes, même parmi les enfants, et nul ne les comptait.
 
-Les tribunaux ont été scannés, chaque procès enregistré, chaque juge vu dans ses décisions.
-La corruption a diminué, les honnêtes ont été protégés.
+Les capteurs ont scanné les tribunaux, chaque procès enregistré, chaque juge vu dans ses décisions.
+La corruption a diminué, et on a protégé les juges honnêtes.
 
-Mais le citoyen dénonçant un crime savait qu'on le voyait aussi : la peur du dénonciateur est restée.
+Pourtant  le citoyen dénonçant un crime savait qu'on le voyait aussi : la peur du dénonciateur est restée.
 La justice a progressé, mais la liberté d'accuser a faibli.
 
-Les armées ont été scannées, chaque soldat suivi, chaque mouvement de troupe lu d'avance.
-Les guerres surprises ont été évitées, les coups d'État déjoués avant d'éclore.
+Les radars ont scanné les armées, chaque soldat suivi, chaque mouvement de troupe lu d'avance.
+Les prévisions ont évité les guerres surprises et déjoué les coups d'État avant qu'ils n'éclorent.
 
 La paix mondiale a semblé possible : nul ne pouvait plus tromper en secret.
-Mais c'était une paix de verre, où chacun savait que l'autre le voyait : la méfiance demeurait.
+Pourtant la paix était de verre, où chacun savait que l'autre le voyait : la méfiance demeurait.
 
-Les gardiens du trône eux-mêmes ont été scannés par leurs rivaux : la peur est montée jusqu'au sommet.
+Les rivaux ont scanné les gardiens du trône eux-mêmes : la peur est montée jusqu'au sommet.
 Chaque gardien surveillait l'autre, nul ne faisait confiance à personne en haut.
 
 Cette méfiance a rendu les décisions précipitées, parfois mauvaises.
 La peur de paraître faible rend faible : la pyramide du pouvoir est devenue instable.
 
-Les révoltes ont été prévues et empêchées : le peuple ne sut jamais qu'il avait voulu se révolter.
+Les algorithmes ont prévu et empêché les révoltes : le peuple ne sut jamais qu'il avait voulu se révolter.
 La prévision tue la révolte avant qu'elle naisse : c'est le pouvoir suprême du radar.
 
 Le peuple vivait en paix, mais une paix non choisie : une paix de troupeau.
@@ -120,7 +120,7 @@ Les artistes ont caché des messages dans leurs œuvres, là où les radars ne r
 Le radar lit les formes, pas le sens caché : l'art est resté un refuge pour la pensée libre.
 
 Poésie, peinture, musique sont devenues des codes connus des seuls initiés.
-Les gardiens ne les comprenaient pas et laissaient faire, pensant que c'était inoffensif.
+Les gardiens ne les comprenaient pas et laissaient faire, persuadés que cela ne faisait aucun mal.
 
 Les enfants ont inventé des langages secrets que les capteurs ne pouvaient décoder.
 L'enfant invente toujours un code pour échapper au regard des adultes : c'est sain.
@@ -142,7 +142,7 @@ Les gardiens ont senti leur filet approcher de la perfection et s'en sont réjou
 À leurs yeux, la perfection du filet était la perfection du monde.
 Ils ne voyaient pas plus loin.
 
-Les philosophes qui leur disaient que la perfection du filet tue la vie ont été enfermés : on ne les a plus écoutés.
+On a enfermé les philosophes qui leur disaient que la perfection du filet tue la vie : on ne les a plus écoutés.
 
 Le chapitre se termine sous un ciel de radars pareils à des étoiles artificielles.
 Sous ces étoiles artificielles, la terre s'apprêtait à s'endormir, et personne ne le savait encore.

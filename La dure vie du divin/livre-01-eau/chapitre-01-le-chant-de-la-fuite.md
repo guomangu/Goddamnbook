@@ -25,7 +25,7 @@ Pourtant, dans cette fuite immense, des rencontres ont eu lieu.
 Non par hasard — rien n'advient par hasard — mais par nécessité profonde.
 
 Deux molécules se sont heurtées et sont restées accrochées un instant de plus que les autres.
-Cet instant de plus a été un commencement.
+Cet instant de plus a ouvert un commencement.
 
 Retenir, ne fût-ce qu'un seul souffle, c'est déjà entrer en lutte contre l'oubli.
 
@@ -56,7 +56,7 @@ Il disait que tout n'était pas perdu.
 Les molécules se cherchaient désormais dans la nuit liquide.
 Certaines, en se frôlant, restaient unies assez longtemps pour sentir la chaleur de l'autre.
 
-Cette chaleur partagée a été le premier secret de la durée.
+Cette chaleur partagée a ouvert le premier secret de la durée.
 Deux corps qui se tiennent chauds se refroidissent moins vite que deux corps seuls.
 
 L'idée même du lien est née là.
@@ -84,7 +84,7 @@ Mais ses eaux rêvaient déjà de rivages, et ce rêve suffisait à changer la f
 Les premiers cycles stables se sont refermés sur eux-mêmes.
 Autour d'eux, l'eau s'est organisée en couches calmes.
 
-Ces anneaux ont été les premiers temples du monde, élevés non par des mains, mais par la seule patience des rencontres.
+Ces anneaux ont formé les premiers temples du monde, élevés non par des mains, mais par la seule patience des rencontres.
 
 Ils piégeaient la lumière éparse dans leurs replis liquides.
 Chaque rayon capturé durait un peu plus longtemps.
@@ -92,13 +92,13 @@ Chaque rayon capturé durait un peu plus longtemps.
 Car compter, c'est retenir.
 Retenir, c'est durer contre la grande fuite.
 
-Les berges ont été les premières membranes du monde : fragiles, mais réelles, dressées entre le dedans et le dehors.
+Les berges ont dressé les premières membranes du monde : fragiles, mais réelles, tendues entre le dedans et le dehors.
 
 Pour la première fois, il y a eu un dedans.
 Un dedans change tout : un système qui se ferme un peu conserve mieux qu'un système ouvert à tous les vents.
 
 Les molécules sont entrées dans leur prison douce.
-Cette danse a été la première forme de vie que le monde ait connue.
+Cette danse a fait naître la première forme de vie que le monde ait connue.
 
 Les anneaux se sont multipliés dans les eaux.
 Chacun portait la marque de celui qui l'avait précédé, comme un fils porte le nom de son père.
@@ -133,7 +133,7 @@ Le chant de la fuite a faibli peu à peu.
 Un autre chant est monté des profondeurs, plus grave, plus ancien : celui de la vie qui se tient.
 
 Quelque part dans la nuit liquide, une goutte a retenu un souffle.
-Le monde entier en a été changé.
+Cela a bouleversé le monde entier.
 
 Cette goutte était si petite que nul œil ne l'aurait vue.
 Pourtant elle contenait déjà tout ce qui devait venir.

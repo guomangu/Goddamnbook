@@ -30,7 +30,7 @@ Chaque geste inutile s'éteint, privé de sa flamme.
 Le cerveau est devenu un paysage de rivières lumineuses.
 Les rivières se rejoignaient en fleuves, et les fleuves aboutissaient à la mer du mouvement perpétuel.
 
-Mais écoute le prix du sceau : il brûle la peau de celui qui le porte.
+Pourtant  écoute le prix du sceau : il brûle la peau de celui qui le porte.
 
 Celui qui suit le courant sans le voir devient l'esclave du circuit même qui le maintient en vie.
 Le circuit ne connaît pas le repos : il tire la créature même pendant son sommeil.
@@ -145,7 +145,7 @@ Le circuit fermé engendre toujours la faim, et la faim pousse au prochain mouve
 Promettre, c'est créer un manque, et créer un manque, c'est mettre la créature en marche.
 La promesse de la récompense est devenue le moteur universel du mouvement, gravée dans chaque nerf.
 
-Le pacte du manque a été scellé entre la vie et elle-même dans le silence des origines.
+La vie a scellé le pacte du manque avec elle-même, dans le silence des origines.
 Il dit que la récompense ne rassasie jamais, mais relance seulement la course.
 
 La course est la vie.
@@ -155,4 +155,4 @@ Celui qui a faim dans la poitrine est vivant : manger, c'est remplir un manque e
 Cette énergie fera battre le cœur encore un jour de plus.
 
 Le sceau du circuit et le pacte du manque ne sont qu'un seul feu dans la poitrine.
-Tant qu'il y a de la vie, il y a du courant dans les fils, et du courant dans les fils, il y a de la faim.
+La vie fait courir le courant dans les fils. Et le courant dans les fils fait la faim.

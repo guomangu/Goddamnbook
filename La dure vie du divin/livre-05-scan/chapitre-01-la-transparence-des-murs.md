@@ -5,7 +5,7 @@
 
 Poussés par leur quête de puissance personnelle, les humains ont tendu sur la terre un filet d'ondes invisibles.
 
-La ville entière a été baignée de ce rayonnement muet.
+Ce rayonnement muet a baigné la ville entière.
 Chaque mur est devenu transparent.
 
 Voici la physique du regard nouveau : les ondes du quotidien portent les voix à travers l'air, et elles peuvent aussi cartographier un grand espace.
@@ -46,7 +46,7 @@ Le dernier refuge du privé s'est ouvert comme les autres.
 Les gardiens du trône savaient tout, pouvaient tout, et nul ne leur échappait.
 
 Les murs de pierre semblaient solides, mais les ondes les traversaient comme la lumière traverse le verre.
-La pierre arrête le regard, pas la fréquence : c'était la loi physique apprise par les gardiens.
+La pierre arrête le regard, pas la fréquence : les gardiens avaient appris cette loi physique.
 
 Chaque maison est devenue une cage de verre pour qui sait lire les ondes.
 Les gardiens savaient lire, et lisaient partout, tout le temps, sans repos.
@@ -62,7 +62,7 @@ Les voleurs qui croyaient agir dans l'ombre étaient vus avant même d'agir.
 Leur silhouette perturbait déjà le champ d'ondes, et le système les signalait comme anomalie.
 
 Le crime a diminué, et les gardiens se sont félicités : la sécurité retrouvée.
-Mais la liberté de se cacher a disparu avec le crime, et nul ne remarqua la différence.
+Pourtant  la liberté de se cacher a disparu avec le crime, et nul ne remarqua la différence.
 
 Les réunions secrètes sont devenues impossibles : chaque salle était traversée d'ondes lisibles.
 
@@ -86,7 +86,7 @@ Les gardiens du trône eux-mêmes étaient vus par d'autres capteurs, et ils le 
 Au sommet, la surveillance était réciproque : chacun surveillait celui d'en haut.
 
 La peur du rang se doublait de la peur d'être vu soi-même : la pyramide tremblait de haut en bas.
-Mais personne n'osait baisser les capteurs : baisser la surveillance, c'était perdre son rang.
+Mais personne n'osait baisser les capteurs : baisser la surveillance signifiait perdre son rang.
 
 Les poètes chantaient encore la liberté, mais leurs micros captaient leurs vers dans le livre des comptes.
 Ils ont appris à chanter sans micro.
@@ -98,7 +98,7 @@ Les amants se retrouvaient aussi dans les caves, là où les murs épais arrêta
 L'amour a besoin d'un lieu où nul œil ne pénètre : les caves étaient ce dernier lieu.
 
 Les vieux murs des forteresses ont arrêté un temps les ondes, et les seigneurs y cachaient leurs secrets.
-Mais les radars du ciel voyaient à travers la pierre épaisse : les secrets ont été lus quand même.
+Pourtant  les radars du ciel voyaient à travers la pierre épaisse : ils ont quand même lu les secrets.
 
 Même les forteresses ne sont plus restées sûres.
 Le dernier refuge de la pierre a cédé devant la fréquence, et les gardiens ont compris que plus rien ne leur échappait.
@@ -134,7 +134,7 @@ Leurs rapports étaient parfaits, et pourtant le monde pourrissait en silence so
 Ce que l'œil ne voit pas, le livre des comptes ne le contient pas : c'est une perte.
 
 Les enfants grandissaient dans la transparence et apprenaient à ne plus rien cacher.
-Une génération entière a appris la conformité avant la liberté : c'était triste.
+Une génération entière a appris la conformité avant la liberté. Triste constat.
 La cachette est l'école de la liberté, et sans cachette, pas de liberté.
 
 Les parents savaient que leurs enfants étaient vus, et ne savaient plus quoi leur apprendre.

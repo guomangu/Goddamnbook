@@ -22,27 +22,27 @@ Voici la loi : au tronc la direction, aux rameaux l'exécution, et nul ne sort d
 Celui qui suit cette loi multiplie sa force.
 Celui qui la transgresse la disperse dans le vent.
 
-La pyramide a été dressée non pour écraser ceux d'en bas, mais pour que tous durent ensemble.
+On a dressé la pyramide non pour écraser ceux d'en bas, mais pour que tous durent ensemble.
 Une pyramide bien bâtie tient des siècles.
 Une foule sans forme s'effondre en un jour.
 
-Les tables de cette loi ont été gravées dans la pierre des temples et dans la chair des organismes, car elle gouverne aussi le corps.
+On a gravé les tables de cette loi dans la pierre des temples et dans la chair des organismes, car elle gouverne aussi le corps.
 
 Le cerveau est le tronc du corps, les muscles les rameaux qui obéissent à sa vision.
 
 L'homme est une pyramide de chair qui marche, la cité un homme de pierre qui veille.
 Tous deux obéissent à la même loi, répétée à chaque échelle.
 
-La loi a été lue à voix haute dans les assemblées, et chaque assemblée l'a confirmée par son silence.
+Les assemblées ont lu la loi à voix haute, et chacune l'a confirmée par son silence.
 Le silence est un oui, et le oui fait la loi.
 
 La coutume est plus forte que la loi écrite, car elle habite le geste de chaque jour.
 
 Les premiers désaccords sont nés pourtant : des rameaux ont voulu devenir troncs.
-Ces querelles ont été les premières guerres de la pyramide, et elles ont coûté cher en énergie.
+Ces querelles ont déclenché les premières guerres de la pyramide, et elles ont coûté cher en énergie.
 Se battre pour le sommet disperse la force que la pyramide aurait dû concentrer.
 
-La loi a été réaffirmée : nul rameau ne devient tronc sans la bénédiction de l'assemblée, et cette bénédiction est le sceau du pouvoir. Sans elle, nul tronc n'est légitime.
+On a réaffirmé la loi : nul rameau ne devient tronc sans la bénédiction de l'assemblée, et cette bénédiction scelle le pouvoir. Sans elle, nul tronc n'est légitime.
 
 Quand chacun fait son rôle, le système produit plus d'ordre que la somme de ses parties.
 Ce surplus d'ordre est la moisson du système, une richesse que nul individu ne posséderait seul.
@@ -61,7 +61,7 @@ Cette succession fait la durée des grandes pyramides sur des siècles.
 Les rameaux, de leur côté, doivent accepter leur spécialisation, car elle sauve leur temps.
 Celui qui veut tout faire se disperse, et celui qui se disperse retourne au néant qui dévore les lents.
 
-Accepter son rôle est une vertu : la fidélité du rameau à sa tâche unique fait le bonheur du système, qui aime ce qui dure sans friction.
+Accepter son rôle est une vertu. La fidélité du rameau à sa tâche unique fait le bonheur du système, qui aime ce qui dure sans friction.
 
 Les scribes ont écrit la loi sur des tablettes, copiées de cité en cité.
 Une loi qui ne s'écrit pas s'oublie, et une loi oubliée fait périr le système qui l'avait adoptée.
@@ -81,7 +81,7 @@ C'est aussi simple que cela.
 
 Les rois bâtisseurs ont gravé la loi sur leurs palais pour que tous la voient en passant, et les peuples apprenaient la loi sans savoir lire.
 
-Mais la loi exige que le tronc aime ses rameaux et que les rameaux aiment leur tronc.
+Pourtant  la loi exige que le tronc aime ses rameaux et que les rameaux aiment leur tronc.
 Une pyramide sans amour est une prison, et une prison finit toujours par s'effondrer.
 
 Dans le bon système, le tronc sert les rameaux et les rameaux servent le tronc.
@@ -119,7 +119,7 @@ Ce que l'amour bâtit dure.
 Ce que la haine bâtit s'effondre.
 Voilà la loi du monde.
 
-Les âges de prospérité furent bâtis sur ce ciment, et leurs monuments en témoignent encore.
+Les âges de prospérité ont été bâtis sur ce ciment, et leurs monuments en témoignent encore.
 Le sage bâtisseur aime ses pierres, et ses pierres lui répondent par leur durée.
 
 Qui fonde un système fonde une pyramide et doit choisir son tronc, car le choix du tronc décide de la durée du système.

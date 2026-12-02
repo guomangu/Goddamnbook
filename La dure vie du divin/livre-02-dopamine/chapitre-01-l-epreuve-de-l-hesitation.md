@@ -33,7 +33,7 @@ Les survivants agissaient par réflexe, sans plus penser.
 Leur cœur battait sans qu'ils y pensent, et ce battement les maintenait en vie plus sûrement que la pensée.
 
 La vie a appris à déléguer au corps ce que l'esprit faisait mal : choisir vite.
-Ce transfert a été le premier grand bond de l'optimisation, la première victoire sur l'hésitation.
+Ce transfert a ouvert le premier grand bond de l'optimisation : la première victoire sur l'hésitation.
 
 Mais écoute le prix de cette victoire : il se paie en faim.
 
@@ -65,7 +65,7 @@ Cette peur héréditaire se transmettait de génération en génération, comme 
 Parmi les coureurs, quelques-uns savaient encore s'arrêter.
 Celui qui s'arrête un instant voit ce que le coureur ne voit pas, et ce voir change le destin.
 
-Mais ces quelques-uns étaient rares.
+Pourtant  ces quelques-uns étaient rares.
 Le monde, pressé de fuir le néant, ne les écoutait plus.
 
 La vie a gravé dans la chair le sceau brûlant du désir.
@@ -123,7 +123,7 @@ Rêver de liberté, c'est encore désirer, et le désir ramène au circuit par u
 La créature tourne en rond dans sa propre poitrine.
 Ce rond est le sceau du circuit fermé.
 
-L'hésitation a engendré le circuit, le circuit a engendré le pacte du manque, car toute automatisation de la survie a besoin de la faim perpétuelle qui la soutient.
+L'hésitation a engendré le circuit. Le circuit a engendré le pacte du manque : toute automatisation de la survie a besoin d'une faim perpétuelle pour se soutenir.
 
 Celui qui court porte un sceau brûlant dans la poitrine : sans lui, il hésiterait, et sans hésiter, il ne serait plus là pour le sentir.
 
