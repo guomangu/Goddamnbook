@@ -92,7 +92,7 @@ Drop flowed, calm, in the circuit.
 "Yes," said Drop, "no leaks today."
 "That's rare and precious."
 
-In the cooling tower, outside, Drop was cooled again.
+In the cooling tower, the outside air cooled Drop again.
 She would head back to the servers, again and again.
 The cycle of the hunt continued.
 
@@ -131,6 +131,6 @@ She moved forward quietly, faithful to her cycle.
 The ocean carried every story of the world inside it.
 One more drop changes nothing, and yet it changes everything.
 
-The gasket was repaired, the pressure rose, and the alarm turned green.
+They repaired the gasket, the pressure rose, and the alarm turned green.
 But tomorrow, another pipe might leak, somewhere else.
 Drop became fresh again in the tower, ready to go back.

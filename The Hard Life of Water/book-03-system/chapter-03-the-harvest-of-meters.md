@@ -20,7 +20,7 @@ And he would pay the bill at the end of the month.
 "The more we use, the more we pay."
 
 Drop then understood the law of the harvest.
-Water was counted like time, because the two are worth the same.
+The meter counted water like time, because the two are worth the same.
 In the city, time and water are the same currency.
 
 "Why are time and water the same?" asked Drop.
@@ -42,7 +42,7 @@ Drop was a little proud to be useful that way.
 
 But the bill went up with every shower too.
 The human below didn't know it, under the hot water.
-Yet every drop of his shower was counted.
+Yet the meter counted every drop of his shower.
 
 "Is that unfair?" asked Drop.
 The old one gave an ame laugh: "That's the law, little one."
@@ -111,7 +111,7 @@ The old drop nodded: "Yes, in a way."
 
 That evening, Drop flowed into a glass on a table.
 The human drank, and the meter advanced one notch.
-Drop was counted, paid for, useful.
+The meter counted Drop: paid for, useful.
 
 "My life as a drop has a price, but it has meaning," she thought.
 "Every liter counts, literally."

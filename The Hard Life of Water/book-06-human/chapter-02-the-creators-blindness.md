@@ -84,9 +84,9 @@ You always have to remember to listen.
 "Good," said Drop. "Your project will be even better."
 He drank his glass of water, and smiled, this time thinking of the others.
 
-In the evening, the improved project was presented.
+In the evening, they presented the improved project.
 This time, everyone agreed.
-The boss's stamp was applied, but with heart this time.
+The boss applied his stamp, but with heart this time.
 
 Drop, in Leo's blood, felt true joy.
 Not the joy of creating alone, the joy of creating together.
@@ -104,7 +104,7 @@ Outside, in the office sewers, Drop found other office drops.
 "Everyone has their hard life," said Drop. "But we all flow the same."
 They moved forward together in the dark.
 
-At the plant, she was cleaned.
+At the plant, they cleaned her.
 She would go back, clean, to the river.
 She carried the creator's lesson with her.
 

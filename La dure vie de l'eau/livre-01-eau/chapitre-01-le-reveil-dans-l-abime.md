@@ -120,7 +120,7 @@ Quelque chose de vivant sommeillait, attendant.
 Et le filet grandissait, paisiblement.
 
 Ainsi l'eau devint le premier livre du monde.
-Toutes les histoires futures y furent écrites, goutte à goutte.
+On y écrivit toutes les histoires futures, goutte à goutte.
 L'abîme noir contenait déjà un secret lumineux.
 
 Le monde voyait sans voir que la fuite avait trouvé son contraire.

@@ -61,7 +61,7 @@ La beauté et la peur marchaient ensemble.
 
 Près du sol, la grosse goutte heurta un courant d'air chaud.
 Elle éclata en mille petites gouttes.
-Goutte fut projetée dans le vide, toute seule.
+Le courant d'air la projeta dans le vide, toute seule.
 
 « Encore ! » cria-t-elle.
 Mais personne ne répondit cette fois.

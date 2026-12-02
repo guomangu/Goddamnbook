@@ -7,7 +7,7 @@ Ce soir-là, Goutte flotta à la surface de l'océan.
 Elle leva les yeux vers le ciel étoilé.
 Des milliers de points lumineux la regardaient.
 
-Goutte fut troublée par cette idée.
+Cette idée troubla Goutte.
 Elle regardait des soleils morts peut-être, depuis longtemps.
 « Le ciel est un cimetière de lumière », pensa-t-elle.
 « Non, dit la vieille, c'est un album photo. »

@@ -39,7 +39,7 @@ The gauge turned drops into numbers.
 "Yes," said the old drop, "that's the price of measurement."
 "Being counted means existing for humans."
 
-In the soil, Drop was absorbed by a tree root.
+In the soil, a tree root absorbed Drop.
 The root weighed her in its way, by drinking her.
 "How much water does the tree drink per day?" asked Drop.
 

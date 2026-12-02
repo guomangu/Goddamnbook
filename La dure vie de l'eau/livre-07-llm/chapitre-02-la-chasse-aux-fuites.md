@@ -88,7 +88,7 @@ Goutte coulait, tranquille, dans le circuit.
 « Oui, dit Goutte, aucune fuite aujourd'hui. »
 « C'est rare et précieux. »
 
-Dans la tour de refroidissement, dehors, Goutte fut refroidie encore.
+Dans la tour de refroidissement, l'air la refroidit encore.
 Elle allait repartir vers les serveurs, encore et encore.
 Le cycle de la chasse continuait.
 

@@ -1,7 +1,7 @@
 # Livre V — Scan
 ## Chapitre 1 : Vue par le radar
 
-> « Et l'onde passa sur le nuage ; alors chaque goutte fut vue, localisée, pesée, sans jamais le savoir. »
+> « Et l'onde passa sur le nuage ; alors le radar vit chaque goutte, la localisa, la pesa, sans qu'elle le sache. »
 
 Ce matin-là, un grand radar tournait dans le ciel.
 Il envoyait des ondes qui revenaient en écho.
@@ -86,7 +86,7 @@ Voir n'est pas comprendre, même pour une machine.
 
 Le soir, le nuage se dispersa un peu.
 Le radar suivit chaque morceau, un par un.
-Goutte fut séparée de la vieille goutte.
+Le radar sépara Goutte de la vieille goutte.
 
 « On se retrouvera à la rivière ! » cria la vieille.
 « Oui ! » répondit Goutte, et l'onde du radar passa entre elles.

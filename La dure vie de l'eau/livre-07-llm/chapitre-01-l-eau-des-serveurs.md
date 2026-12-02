@@ -3,7 +3,7 @@
 
 > « Et l'esprit quitta la chair pour entrer dans le fleuve du courant ; alors l'eau des serveurs comprit qu'elle refroidissait une pensée. »
 
-Ce jour-là, Goutte fut pompée dans un grand tuyau gris.
+Ce jour-là, la pompe la pompa dans un grand tuyau gris.
 Le tuyau menait à une immense salle pleine de machines.
 Des rangées de serveurs clignotaient dans le noir.
 

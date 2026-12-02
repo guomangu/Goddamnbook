@@ -51,7 +51,7 @@ Without the dark, no contrast, no visible stars.
 
 She fell asleep thinking of the weavers of shadow.
 Maybe they too had their "water", their binding agent.
-Maybe everything in the universe was linked by something invisible.
+Maybe something invisible linked everything in the universe.
 
 "Maybe we too are woven," she murmured.
 "By threads we cannot see."

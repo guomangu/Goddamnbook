@@ -3,7 +3,7 @@
 
 > "And the human drank, and the water entered the temple of flesh; then she saw that the body is a factory where every drop has its task."
 
-The glass was lifted, and Drop knew her next hour would be inside a human.
+A hand lifted the glass, and Drop knew her next hour would be inside a human.
 The swallow dragged her into a warm, dark slide.
 In the stomach, the real journey was just beginning.
 
