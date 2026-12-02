@@ -1,269 +1,159 @@
 # Livre V — Scan
 ## Chapitre 2 : Les Grands Radars du ciel et du sol
 
-Les capteurs s'unifièrent.
-Les radars du ciel et du sol se fondirent en un seul système nerveux planétaire.
+Les capteurs se sont unifiés.
+Les radars du ciel et du sol se sont fondus en un seul système nerveux planétaire.
 
-Car un capteur isolé ne voit qu'un coin de rue.
+Un capteur isolé ne voit qu'un coin de rue.
 Mille capteurs reliés voient la foule entière se déplacer comme un seul corps.
 
 Écoute la prophétie rétrospective : un radar à grande échelle sonde les mouvements d'une population entière.
-Le déplacement de la masse devient une courbe.
-La courbe devient une prévision.
-La prévision devient une décision.
+Le déplacement de la masse devient une courbe, la courbe une prévision, la prévision une décision.
 
-Ainsi l'onde qui traverse la plaine ne rapporte pas seulement la distance.
-Elle rapporte aussi le comportement.
+L'onde qui traverse la plaine ne rapporte pas seulement la distance : elle rapporte aussi le comportement.
 
-Sous prétexte d'ordre et de sécurité, les élites figèrent la pyramide dans la transparence.
-Car un monde totalement transparent à leur regard est un monde où nul ne peut monter sans être vu.
+Sous prétexte d'ordre et de sécurité, les élites ont figé la pyramide dans la transparence.
+Un monde totalement transparent à leur regard est un monde où nul ne peut monter sans être vu.
 
-La fréquence devint loi.
-Le signal devint sentence.
-Le réseau devint trône.
-
+La fréquence est devenue loi, le signal sentence, le réseau trône.
 Nul ne sut plus où finissait l'observation et où commençait la prison.
 
-Les satellites tournaient haut dans le ciel.
-Leurs antennes plongeaient vers la terre comme des regards de feu.
+Les satellites tournaient haut dans le ciel, leurs antennes plongeant vers la terre comme des regards de feu.
+Un radar du ciel voit une ville entière d'un seul balayage et lit ses rues comme un livre ouvert.
 
-Car un radar du ciel voit une ville entière d'un seul balayage.
-Il lit ses rues comme un livre ouvert.
-
-Les gardiens du trône virent les mouvements des foules depuis l'espace.
-Cela les rendit fous de pouvoir.
+Les gardiens du trône ont vu les foules se déplacer depuis l'espace : cela les a rendus fous de pouvoir.
 
 Les radars du sol complétaient le réseau.
 Entre le ciel et le sol, nulle cachette n'existait plus.
 
-La terre entière devint un seul œil composé de mille capteurs.
-Cet œil ne dormait jamais.
+La terre entière est devenue un seul œil composé de mille capteurs, et cet œil ne dort jamais.
 
-Les grandes artères des villes furent scannées en permanence.
-Chaque embouteillage devint une courbe lisible.
+Les grandes artères des villes ont été scannées en permanence.
+Chaque embouteillage est devenu une courbe lisible, car la masse des voitures perturbe les ondes et dit où la foule va, et quand.
 
-La masse des voitures perturbait les ondes.
-Cette perturbation disait où la foule allait, et quand.
+Les gardiens pouvaient prévoir les émeutes avant qu'elles n'éclatent, et les empêcher.
+La paix obtenue fut une paix de la peur, où nul n'osait plus se révolter ouvertement.
+Les révoltes ont été noyées dans l'œuf.
+Les gardiens ont appelé cela la stabilité : ils avaient raison.
 
-Alors les gardiens pouvaient prévoir les émeutes avant qu'elles n'éclatent.
-Et les empêcher.
+Les usines ont été scannées, chaque chaîne de production visible depuis le ciel.
 
-La paix ainsi obtenue fut une paix de la peur, où nul n'osait plus se révolter ouvertement.
-Les révoltes furent noyées dans l'œuf.
-Les gardiens appelèrent cela la stabilité.
-Ils avaient raison.
+Les gardiens savaient ce que chaque usine produisait, à quelle heure, pour qui.
+Cette connaissance totale a permis de tout planifier, de ne plus rien perdre en route.
+Mais elle a aussi permis de tout contrôler, et le contrôle total a remplacé lentement la liberté du travail.
 
-Les usines furent scannées.
-Chaque chaîne de production devint visible depuis le ciel.
+Les champs ont été scannés, chaque récolte prévisible avant la moisson.
+Les ondes rebondissaient sur les plantes et disaient leur hauteur, leur densité, leur santé.
 
-Les gardiens savaient ce que chaque usine produisait, à quelle heure, et pour qui.
-Cette connaissance totale du travail permit de tout planifier, de ne plus rien perdre en route.
+Les famines ont été évitées : on savait d'avance où le blé manquerait, on envoyait l'aide.
+Cette aide a sauvé des vies, et les gardiens en étaient fiers à juste titre.
 
-Mais elle permit aussi de tout contrôler.
-Le contrôle total remplaça lentement la liberté du travail.
+Mais le paysan qui recevait l'aide savait aussi qu'on savait tout de sa terre, et cela le gênait.
 
-Les champs furent scannés.
-Chaque récolte devint prévisible avant même la moisson.
+Les ports ont été scannés, chaque navire entrant lu avant d'accoster.
+Les trafics illégaux ont presque disparu, les marchands honnêtes ont prospéré.
+Les marins cachant un passager clandestin ont été découverts : cela a aussi sauvé des vies.
 
-Car les ondes rebondissaient sur les plantes et disaient leur hauteur, leur densité, leur santé.
+La transparence totale du port empêchait traites et abus : une vraie bénédiction.
 
-Alors les famines furent évitées.
-On savait d'avance où le blé manquerait.
-On envoyait l'aide.
+Les frontières ont été scannées jour et nuit, chaque passage enregistré avec l'heure et le visage.
+Les migrations ont été contrôlées, les réfugiés comptés, nul n'est entré sans être vu.
 
-Cette aide sauvait des vies.
-Les gardiens en étaient fiers.
-Ils avaient raison d'être fiers.
+Les gardiens du trône ont décidé qui entrait et qui sortait, sans appel.
+Cette décision a sauvé des vies parfois, condamné d'autres : c'était le pouvoir total.
 
-Mais le paysan qui recevait l'aide savait aussi qu'on savait tout de sa terre.
-Cela le gênait.
+Les aéroports ont été scannés, chaque passager lu avant de montrer son billet.
+Les attentats ont été déjoués avant d'éclater, des centaines de vies ont été sauvées.
+Les gardiens se tenaient droits devant ce résultat, à juste titre.
 
-Les ports furent scannés.
-Chaque navire entrant fut lu avant même d'accoster.
+Mais le passager innocent arrêté par erreur a pleuré, et nul ne l'a entendu dans le bruit des alarmes.
 
-Les trafics illégaux furent presque éradiqués.
-Les marchands honnêtes prospérèrent.
+Les prisons ont été scannées de l'intérieur, chaque détenu vu dans sa cellule à toute heure.
+Les violences ont diminué, car les gardiens voyaient tout avant que cela n'arrive.
 
-Mais les marins qui cachaient un passager clandestin furent découverts.
-Cela sauva des vies aussi.
+Les détenus vivaient sous l'œil permanent : dur, mais plus sûr qu'avant.
 
-La transparence totale du port empêchait les traites et les abus.
-C'était une bénédiction réelle.
+La sécurité totale a remplacé la liberté totale, et le choix s'est fait sans demander l'avis de personne.
 
-Les frontières furent scannées jour et nuit.
-Chaque passage fut enregistré avec l'heure et le visage.
+Les hôpitaux ont été scannés, chaque malade suivi dans son lit, chaque guérison notée.
+La médecine a vite progressé : on savait tout de chaque patient, on pouvait comparer.
 
-Les migrations furent contrôlées.
-Les réfugiés furent comptés.
-Nul ne put entrer sans être vu.
+Les épidémies ont été prévues avant d'éclater, des millions de vies ont été sauvées.
+Mais le malade qui voulait mourir en paix chez lui ne le pouvait plus : on le voyait mourir de loin.
 
-Les gardiens du trône décidèrent qui entrait et qui sortait.
-Leur décision était sans appel.
+Les écoles ont été scannées, chaque élève suivi dans ses progrès comme dans ses faiblesses.
+L'enseignement est devenu personnalisé, chaque enfant a reçu ce dont il avait besoin.
 
-Cette décision sauvait des vies parfois.
-Elle en condamnait d'autres.
-C'était le pouvoir total.
+Mais l'enfant qui échouait était vu échouer par tous : la honte est devenue publique, et certains en sont morts.
+La transparence totale a fait des victimes, même parmi les enfants, et nul ne les comptait.
 
-Les aéroports furent scannés.
-Chaque passager fut lu avant même de montrer son billet.
+Les tribunaux ont été scannés, chaque procès enregistré, chaque juge vu dans ses décisions.
+La corruption a diminué, les honnêtes ont été protégés.
 
-Alors les attentats furent déjoués avant qu'ils n'éclatent.
-Des centaines de vies furent sauvées.
+Mais le citoyen dénonçant un crime savait qu'on le voyait aussi : la peur du dénonciateur est restée.
+La justice a progressé, mais la liberté d'accuser a faibli.
 
-Les gardiens se tenaient droits devant ce résultat.
-Ils avaient raison de se tenir droits.
+Les armées ont été scannées, chaque soldat suivi, chaque mouvement de troupe lu d'avance.
+Les guerres surprises ont été évitées, les coups d'État déjoués avant d'éclore.
 
-Mais le passager innocent arrêté par erreur pleura.
-Nul ne l'entendit dans le bruit des alarmes.
+La paix mondiale a semblé possible : nul ne pouvait plus tromper en secret.
+Mais c'était une paix de verre, où chacun savait que l'autre le voyait : la méfiance demeurait.
 
-Les prisons furent scannées de l'intérieur.
-Chaque détenu fut vu dans sa cellule à toute heure.
+Les gardiens du trône eux-mêmes ont été scannés par leurs rivaux : la peur est montée jusqu'au sommet.
+Chaque gardien surveillait l'autre, nul ne faisait confiance à personne en haut.
 
-Alors les violences en prison diminuèrent.
-Les gardiens voyaient tout avant que cela n'arrive.
+Cette méfiance a rendu les décisions précipitées, parfois mauvaises.
+La peur de paraître faible rend faible : la pyramide du pouvoir est devenue instable.
 
-Les détenus vivaient sous l'œil permanent.
-C'était dur, mais plus sûr qu'avant.
+Les révoltes ont été prévues et empêchées : le peuple ne sut jamais qu'il avait voulu se révolter.
+La prévision tue la révolte avant qu'elle naisse : c'est le pouvoir suprême du radar.
 
-La sécurité totale remplaça la liberté totale.
-Le choix fut fait sans demander l'avis de personne.
+Le peuple vivait en paix, mais une paix non choisie : une paix de troupeau.
+Les gardiens l'appelaient l'ordre et y croyaient sincèrement.
 
-Les hôpitaux furent scannés.
-Chaque malade fut suivi dans son lit.
-Chaque guérison fut notée.
+Au fond des cœurs, quelque chose de vivant se révoltait contre cette paix trop parfaite.
+L'homme n'est pas fait pour être prévu : la prévision totale tue l'imprévu, qui est la vie.
 
-Alors la médecine progressa vite.
-On savait tout de chaque patient.
-On pouvait comparer.
+Une nostalgie du secret est née : premier signe de révolte intérieure.
 
-Les épidémies furent prévues avant qu'elles n'éclatent.
-Des millions de vies furent sauvées.
+Les artistes ont caché des messages dans leurs œuvres, là où les radars ne regardaient pas.
+Le radar lit les formes, pas le sens caché : l'art est resté un refuge pour la pensée libre.
 
-Mais le malade qui voulait mourir en paix chez lui ne le pouvait plus.
-On le voyait mourir de loin.
+Poésie, peinture, musique sont devenues des codes connus des seuls initiés.
+Les gardiens ne les comprenaient pas et laissaient faire, pensant que c'était inoffensif.
 
-Les écoles furent scannées.
-Chaque élève fut suivi dans ses progrès comme dans ses faiblesses.
+Les enfants ont inventé des langages secrets que les capteurs ne pouvaient décoder.
+L'enfant invente toujours un code pour échapper au regard des adultes : c'est sain.
 
-L'enseignement devint personnalisé.
-Chaque enfant reçut ce dont il avait besoin.
+La jeunesse a trouvé dans les interstices du filet des espaces de liberté, et y a grandi.
+Cette jeunesse secrète promettait que la surveillance totale ne durerait pas toujours.
 
-Mais l'enfant qui échouait était vu échouer par tous.
-La honte devint publique.
-Certains en moururent.
+Un ciel plein de radars ferme le chapitre, sur une terre pleine de secrets malgré eux.
+Sous les radars, la vie continuait de se cacher, de renaître, de rêver de liberté.
 
-La transparence totale avait ses victimes, même parmi les enfants.
-Nul ne les comptait.
+Les gardiens savaient que le filet avait des trous, mais pas lesquels.
 
-Les tribunaux furent scannés.
-Chaque procès fut enregistré.
-Chaque juge fut vu dans ses décisions.
+Le Livre V passe au chapitre du Sommeil des foules : cette jeunesse secrète est la dernière lueur avant le sommeil.
 
-La corruption des juges diminua.
-Les honnêtes furent protégés.
+Tant que la jeunesse invente des codes, la surveillance ne lit pas tout.
+Mais un jour viendra où même les codes seront lus : ce jour-là commencera le vrai sommeil.
 
-Mais le citoyen qui dénonçait un crime savait qu'on le voyait aussi.
-La peur du dénonciateur resta.
-
-La justice progressa.
-Mais la dénonciation resta dangereuse.
-La liberté d'accuser faiblit.
-
-Les armées furent scannées.
-Chaque soldat fut suivi.
-Chaque mouvement de troupe fut lu d'avance.
-
-Alors les guerres surprises furent évitées.
-Les coups d'État furent déjoués avant d'éclore.
-
-La paix mondiale sembla possible.
-Car nul ne pouvait plus tromper les autres en secret.
-
-Mais cette paix était une paix de verre, où chacun savait que l'autre le voyait.
-La méfiance demeurait.
-
-Les gardiens du trône eux-mêmes furent scannés par leurs rivaux.
-La peur monta jusqu'au sommet.
-
-Chaque gardien surveillait l'autre.
-Nul ne faisait confiance à personne au sommet.
-
-Cette méfiance au sommet rendit les décisions précipitées, et parfois mauvaises.
-Car la peur de se faire voir faible rend faible.
-La pyramide du pouvoir devint instable.
-
-Les révoltes furent prévues, empêchées.
-Le peuple ne sut jamais qu'il avait voulu se révolter.
-
-Car la prévision tue la révolte avant qu'elle ne naisse.
-C'est le pouvoir suprême du radar.
-
-Le peuple vivait en paix.
-Mais une paix qui n'était pas choisie.
-Une paix de troupeau.
-
-Les gardiens du trône appelaient cela l'ordre.
-Ils croyaient sincèrement avoir raison.
-
-Mais au fond des cœurs, quelque chose de vivant se révoltait contre cette paix trop parfaite.
-Car l'homme n'est pas fait pour être prévu.
-La prévision totale tue l'imprévu, qui est la vie.
-
-Alors une nostalgie du secret naquit dans les cœurs.
-Ce fut le premier signe de révolte intérieure.
-
-Les artistes cachèrent des messages dans leurs œuvres, là où les radars ne regardaient pas.
-Car le radar lit les formes, mais pas le sens caché.
-L'art resta un refuge pour la pensée libre.
-
-La poésie, la peinture, la musique devinrent des codes que seuls les initiés comprenaient.
-Les gardiens ne comprenaient pas ces codes.
-Ils laissaient faire, pensant que c'était inoffensif.
-
-Les enfants inventèrent des langages secrets entre eux, que les capteurs ne pouvaient décoder.
-Car l'enfant invente toujours un code pour échapper au regard des adultes.
-C'est sain.
-
-La jeunesse trouva dans les interstices du filet des espaces de liberté, et y grandit.
-Cette jeunesse secrète fut la promesse que la surveillance totale ne durerait pas toujours.
-
-Le chapitre se referma sur un ciel plein de radars et une terre pleine de secrets malgré eux.
-Car sous les radars, la vie continuait de se cacher, de renaître, de rêver de liberté.
-
-Les gardiens savaient que le filet avait des trous.
-Mais ils ne savaient pas lesquels.
-
-Le Livre V passa au chapitre du Sommeil des foules.
-Cette promesse de jeunesse secrète fut la dernière lueur avant le sommeil des foules.
-
-Car tant que la jeunesse invente des codes, la surveillance ne peut pas tout lire.
-Mais un jour viendra où même les codes seront lus.
-Ce jour-là commencera le vrai sommeil.
-
-Les gardiens sentirent que leur filet approchait de la perfection.
-Ils se réjouirent.
-Car la perfection du filet était à leurs yeux la perfection du monde.
+Les gardiens ont senti leur filet approcher de la perfection et s'en sont réjouis.
+À leurs yeux, la perfection du filet était la perfection du monde.
 Ils ne voyaient pas plus loin.
 
-Les philosophes qui leur disaient que la perfection du filet tue la vie furent enfermés.
-On ne les écouta plus.
+Les philosophes qui leur disaient que la perfection du filet tue la vie ont été enfermés : on ne les a plus écoutés.
 
-Le chapitre se referma sur un ciel de radars qui semblaient des étoiles artificielles.
-Sous ces étoiles artificielles, la terre s'apprêtait à s'endormir.
-Personne ne le savait encore.
+Le chapitre se termine sous un ciel de radars pareils à des étoiles artificielles.
+Sous ces étoiles artificielles, la terre s'apprêtait à s'endormir, et personne ne le savait encore.
 
-Mais ceux qui savaient lire le ciel savaient que les vraies étoiles ne surveillent personne.
-Car les vraies étoiles brillent pour tout le monde, sans livre des comptes, sans capteur, sans trône.
+Qui sait lire le ciel sait pourtant que les vraies étoiles ne surveillent personne.
+Elles brillent pour tout le monde, sans livre des comptes, sans capteur, sans trône.
 
-Alors regarder les vraies étoiles devint un acte de résistance silencieuse.
-Beaucoup le firent.
+Regarder les vraies étoiles est devenu un acte de résistance silencieuse : beaucoup l'ont fait.
+Dans ce regard, la nostalgie du secret renaît : c'est un espoir.
 
-Dans ce regard vers les vraies étoiles, la nostalgie du secret renaissait.
-C'était un espoir.
+Qui lève les yeux vers le ciel le sait : la vraie lumière ne surveille jamais.
+La lumière qui surveille est une lampe de prison ; celle qui brille est celle des étoiles.
 
-Que celui qui lève les yeux vers le ciel sache que la vraie lumière ne surveille jamais.
-Car la lumière qui surveille est une lampe de prison.
-La lumière qui brille est celle des étoiles.
-
-Ainsi finit le chapitre des Grands Radars, sur la différence entre la lampe et l'étoile.
 Le Livre V se termine sur une terre qui dort, prête pour le chapitre suivant.

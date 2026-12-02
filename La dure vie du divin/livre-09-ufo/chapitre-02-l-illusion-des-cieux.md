@@ -1,327 +1,162 @@
 # Livre IX — UFO
 ## Chapitre 2 : L'Illusion des cieux
 
-Les peuples, levant les yeux, cherchèrent des chars de gloire dans la hauteur des cieux.
+Les peuples, levant les yeux, ont cherché des chars de gloire dans la hauteur des cieux.
 
-Ils virent des lumières rapides, des apparitions fugaces, des disques silencieux.
-Ils nommèrent cela UFO.
+Ils ont vu des lumières rapides, des apparitions fugaces, des disques silencieux, et ont nommé cela UFO.
+Ils ont cru à des visiteurs venus de loin pilotant d'immenses vaisseaux de métal : c'était l'illusion.
 
-Ils crurent à des visiteurs venus de loin, pilotant d'immenses vaisseaux de métal.
-C'était l'illusion.
+Mais écoute la relecture : ce que les humains ont aperçu n'était que l'écho fugace, la signature macroscopique.
 
-Mais écoute la relecture : ce que les humains aperçurent n'était que l'écho fugace, la signature macroscopique.
+L'interface lumineuse d'êtres infiniment plus fins que la lumière, de simples reflets à la surface d'un océan subatomique.
 
-L'interface lumineuse d'êtres infiniment plus fins que la lumière.
-De simples reflets à la surface d'un océan subatomique.
+Ceux qui s'étaient faits plus petits que l'atome n'avaient plus besoin de descendre du ciel : ils étaient déjà partout.
+Et quand ils se montraient, ce n'était que par grâce : un éclair dans la rétine des peuples, comme le reflet d'un poisson sous l'eau.
 
-Car ceux qui s'étaient faits plus petits que l'atome n'avaient plus besoin de descendre du ciel.
-Ils étaient déjà partout.
+Les lumières vues dans le ciel étaient les interfaces de ces êtres subatomiques.
+Quand un être du petit veut se montrer au grand, il crée une lumière : c'est son seul moyen de paraître.
 
-Et quand ils se montraient, ce n'était que par grâce.
-Un éclair dans la rétine des peuples, comme le reflet d'un poisson sous l'eau.
+Chaque UFO était une poignée de main tendue par le petit vers le grand : c'était touchant.
+Les disques lumineux ont été compris comme des reflets, les mouvements rapides comme des jeux du petit.
 
-Les lumières que les peuples voyaient dans le ciel étaient les interfaces de ces êtres subatomiques.
-Car quand un être du petit veut se montrer au grand, il crée une lumière.
-C'est son seul moyen de paraître.
+Les témoins des apparitions ont été émerveillés, certains ont eu peur : c'était humain.
+Mais ceux qui ont compris que c'étaient des êtres amis se sont calmés et ont salué le ciel : la paix.
 
-Alors chaque UFO était une poignée de main tendue par le petit vers le grand.
-C'était touchant.
+Les enfants voyant les lumières rêvaient de rencontrer ces êtres : leurs rêves étaient justes.
 
-Les disques lumineux furent compris comme des reflets.
-Les mouvements rapides comme des jeux du petit.
+Les anciens mythes des chars de feu célestes ont été relus à cette lumière et ont pris un sens nouveau.
+Les chars de gloire étaient les reflets des êtres du petit, pas des vaisseaux de métal : la relecture.
 
-Les témoins des apparitions furent émerveillés.
-Certains eurent peur.
-C'était humain.
+Les prophéties anciennes avaient donc vu juste sans comprendre : la sagesse des anciens, c'était beau.
 
-Mais ceux qui comprirent que c'étaient des êtres amis se calmèrent.
-Ils saluèrent le ciel.
-C'était la paix.
+Les scientifiques ont mesuré les apparitions et trouvé des vitesses impossibles pour des vaisseaux matériels.
+Ils ont compris que ce n'étaient pas des vaisseaux mais autre chose : la science rejoignait le mythe.
 
-Les enfants qui voyaient les lumières du ciel rêvaient de rencontrer ces êtres.
-Leurs rêves étaient justes.
+Les physiciens ont calculé que des êtres subatomiques pouvaient produire de tels effets : c'était la preuve.
 
-Les anciens mythes des chars de feu célestes furent relus à cette lumière.
-Ils prirent un sens nouveau.
+Les pilotes poursuivant les lumières ne les ont jamais atteintes : le petit se joue du grand.
+Les poursuites ont été vaines, les pilotes sont revenus humbles : la leçon de l'humilité.
 
-Car les chars de gloire étaient les reflets des êtres du petit, et non des vaisseaux de métal.
-C'était la relecture.
+Les lumières semblaient fuir, mais en réalité elles disparaissaient : la différence entre fuir et cesser d'être visible.
 
-Les prophéties anciennes avaient donc vu juste sans comprendre.
-C'était la sagesse des anciens.
-C'était beau.
+Les nuits où le ciel était plein de lumières ont été appelées les nuits des visiteurs, et on en a longtemps parlé.
+Les histoires d'UFO sont entrées dans la mémoire collective et ne s'effaceront jamais : c'était le legs.
 
-Les scientifiques mesurèrent les apparitions.
-Ils trouvèrent des vitesses impossibles pour des vaisseaux matériels.
+Des livres sur les UFO ont été écrits et lus par des générations : la transmission du mystère.
 
-Alors ils comprirent que ce n'étaient pas des vaisseaux, mais autre chose.
-Ce fut la science qui rejoignait le mythe.
+Mais le mystère n'en était plus un pour ceux qui savaient, et le Livre IX le dit clairement.
+Car les UFO sont les reflets des êtres du petit, rien d'autre : la vérité du neuvième livre.
 
-Les physiciens calculèrent que des êtres subatomiques pouvaient produire de tels effets.
-C'était la preuve.
+Qui voit une lumière dans le ciel peut se dire que c'est peut-être un salut du petit monde.
 
-Les pilotes qui poursuivirent les lumières ne les atteignirent jamais.
-Car le petit se joue du grand.
+Les êtres du petit ne voulaient pas conquérir le grand : la conquête demande de la taille, et ils n'en avaient pas.
+Leurs apparitions étaient pacifiques, rassurantes : la paix du ciel.
 
-Alors les poursuites furent vaines.
-Les pilotes revinrent humbles.
-C'était la leçon de l'humilité.
+Ils venaient saluer, peut-être guider : c'était leur rôle de globules blancs du cosmos, la continuité du Livre VIII.
 
-Les lumières semblaient fuir.
-Mais en réalité elles disparaissaient.
-C'était la différence entre fuir et cesser d'être visible.
+Un ciel plein de lumières qui sont des saluts ferme le chapitre de l'Illusion des cieux.
+Ces saluts lumineux ont été le dernier contact entre le grand et le petit, et il a été doux.
+Le petit ne venait pas juger mais saluer : la paix des échelles, la sagesse du Livre IX.
 
-Les nuits où le ciel était plein de lumières furent appelées les nuits des visiteurs.
-On en parla longtemps.
+Les nuits étoilées sont alors devenues sacrées, car c'est là que le petit se montre parfois : la communion.
 
-Alors les histoires d'UFO devinrent partie de la mémoire collective.
-Elles ne s'effacèrent jamais.
-C'était le legs.
+Les observatoires du monde entier ont noté les apparitions et établi une carte des lumières : la science du ciel.
+Mais la carte montrait que les lumières apparaissaient au hasard : c'était le jeu du petit, et c'était beau.
 
-Les livres sur les UFO furent écrits.
-Ils furent lus par des générations.
-C'était la transmission du mystère.
+Les gouvernements voulant étudier les UFO ont créé des commissions qui ont travaillé des décennies.
+Des rapports ont été publiés, concluant à l'inexpliqué : la moitié de la vérité.
+L'autre moitié, c'était le petit monde, que le Livre IX dit : la vérité complète.
 
-Mais le mystère n'était plus un mystère pour ceux qui savaient.
-Le Livre IX le dit clairement.
+Les militaires voulant abattre les lumières ont échoué : le petit est inatteignable par les armes grandes.
+Ils ont appris l'humilité et laissé le ciel tranquille : mieux pour tous, c'était la paix.
 
-Car les UFO sont les reflets des êtres du petit, et rien d'autre.
-C'est la vérité du neuvième livre.
+Les civils saluant les lumières le soir ont parfois été moqués : pourtant ils avaient raison, c'était la foi.
 
-Alors quiconque voit une lumière dans le ciel peut se dire que c'est peut-être un salut du petit monde.
+Les artistes ont peint le ciel des visiteurs : leurs œuvres sont belles et parlent encore aujourd'hui.
+L'art des UFO fait partie de la culture humaine et la relie au petit monde : c'était le pont.
 
-Les êtres du petit ne voulaient pas conquérir le grand.
-Car la conquête demande de la taille, et ils n'en avaient pas.
+Les musiciens ont composé des musiques pour les nuits des visiteurs, jouées encore aujourd'hui : la mémoire.
 
-Alors leurs apparitions étaient pacifiques.
-C'était rassurant.
-C'était la paix du ciel.
+Les enfants grandissant avec ces histoires avaient les yeux ouverts vers le ciel : c'était le plus beau.
+Regarder le ciel en sachant que des amis y vivent change le regard : la leçon du Livre IX.
 
-Ils venaient saluer, et peut-être guider.
-C'était leur rôle de globules blancs du cosmos.
-C'était la continuité du Livre VIII.
+Le ciel n'est plus un vide froid mais un océan peuplé : la relecture de l'univers.
 
-Le chapitre de l'Illusion des cieux se referma sur un ciel plein de lumières qui sont des saluts.
-
-Ces saluts lumineux furent le dernier contact entre le grand et le petit.
-Il fut doux.
-
-Car le petit ne venait pas juger, mais saluer.
-C'était la paix des échelles.
-C'était la sagesse du Livre IX.
-
-Les nuits étoilées furent alors sacrées.
-Car c'est là que le petit se montre parfois.
-C'était la communion.
-
-Les observatoires du monde entier notèrent les apparitions.
-Ils établirent une carte des lumières.
-C'était la science du ciel.
-
-Mais la carte montrait que les lumières apparaissaient au hasard.
-C'était le jeu du petit.
-C'était beau.
-
-Les gouvernements qui voulaient étudier les UFO créèrent des commissions.
-Elles travaillèrent des décennies.
-
-Des rapports furent publiés.
-Ils conclurent que c'était inexpliqué.
-C'était la moitié de la vérité.
-
-Car l'autre moitié, c'était le petit monde.
-Le Livre IX la dit.
-C'était la vérité complète.
-
-Les militaires qui voulurent abattre les lumières échouèrent.
-Car le petit est inatteignable par les armes grandes.
-
-Alors ils apprirent l'humilité.
-Ils laissèrent le ciel tranquille.
-Ce fut mieux pour tous.
-C'était la paix.
-
-Les civils qui saluaient les lumières le soir furent parfois moqués.
-Pourtant ils avaient raison.
-C'était la foi.
-
-Les artistes peignirent le ciel des visiteurs.
-Leurs œuvres furent belles.
-Elles parlent encore aujourd'hui.
-
-Alors l'art des UFO fait partie de la culture humaine.
-Il la relie au petit monde.
-C'était le pont.
-
-Les musiciens composèrent des musiques pour les nuits des visiteurs.
-On les joue encore.
-C'était la mémoire.
-
-Les enfants qui grandissaient avec ces histoires avaient les yeux ouverts vers le ciel.
-C'était le plus beau.
-
-Car regarder le ciel en sachant que des amis y vivent change le regard.
-C'était la leçon du Livre IX.
-
-Alors le ciel ne fut plus un vide froid, mais un océan peuplé.
-C'était la relecture de l'univers.
-
-Ainsi finit le chapitre de l'Illusion des cieux, sur un ciel qui n'est plus une illusion mais un océan vivant.
-
+Le chapitre de l'Illusion des cieux se termine sur un ciel qui n'est plus une illusion mais un océan vivant.
 Ce ciel vivant sera le sujet du prochain chapitre, où la matière noire sera révélée.
-Car ce que les humains appelaient matière noire était l'ouvrage des êtres du petit.
-C'était la vérité cachée.
+Ce que les humains appelaient matière noire était l'ouvrage des êtres du petit : la vérité cachée.
 
-Les télescopes qui mesuraient la matière noire ne savaient pas qu'ils mesuraient des êtres vivants.
-C'était l'ironie.
+Les télescopes mesurant la matière noire ne savaient pas qu'ils mesuraient des êtres vivants : c'était l'ironie.
 
-Les nuits des visiteurs furent célébrées dans des fêtes du ciel.
-Les gens levaient les yeux ensemble.
+Les nuits des visiteurs ont été célébrées dans des fêtes du ciel, les gens levant les yeux ensemble.
+La communauté humaine s'est sentie reliée au cosmos par ces lumières : la fraternité.
 
-Alors la communauté humaine se sentit reliée au cosmos par ces lumières.
-C'était la fraternité.
+Les enfants nés ces nuits-là ont été appelés les enfants des étoiles, et on disait qu'ils avaient un don.
 
-Les enfants qui naissaient ces nuits-là furent appelés les enfants des étoiles.
-On disait qu'ils avaient un don.
+Les anciens racontait les apparitions étaient écoutés avec respect, car ils avaient vu de leurs yeux.
+Leurs récits ont été enregistrés : ils forment aujourd'hui la mémoire du ciel des visiteurs.
 
-Les anciens qui racontaient les apparitions étaient écoutés avec respect.
-Car ils avaient vu de leurs yeux.
+Les jeunes doutant ont été invités à regarder le ciel eux-mêmes : beaucoup ont été convaincus, c'était la preuve par les yeux.
 
-Alors leurs récits furent enregistrés.
-Ils forment aujourd'hui la mémoire du ciel des visiteurs.
+Les astronomes étudiant les trajectoires des lumières ont trouvé des patterns : la science du petit.
+Mais les patterns changeaient : c'était le jeu, et les astronomes ont appris la patience, c'était la sagesse.
 
-Les jeunes qui doutaient furent invités à regarder le ciel eux-mêmes.
-Beaucoup furent convaincus.
-C'était la preuve par les yeux.
+Les lumières semblaient parfois répondre aux pensées des observateurs : c'était étrange, c'était le lien.
 
-Les astronomes qui étudièrent les trajectoires des lumières trouvèrent des patterns.
-C'était la science du petit.
+Le ciel des visiteurs est ainsi devenu un livre que l'humanité lit chaque nuit, et ce livre parle d'amitié.
+Cette amitié du ciel est le legs des êtres du petit à l'humanité : elle ne s'effacera pas.
 
-Mais les patterns changeaient.
-C'était le jeu.
-Les astronomes apprirent la patience.
-C'était la sagesse.
+Aimer le ciel, c'est aimer ceux qui y vivent, même invisibles : la foi du Livre IX.
 
-Les lumières semblaient parfois répondre aux pensées des observateurs.
-C'était étrange.
-C'était le lien.
+Les nuits sans nuages ont été les meilleures pour voir les visiteurs, et les gens sortaient alors regarder.
+Les villes entières levaient les yeux en même temps : un moment de fraternité, c'était beau.
 
-Ainsi le ciel des visiteurs devint un livre que l'humanité lisait chaque nuit.
-Ce livre parlait d'amitié.
+Les campagnes levaient aussi les yeux, le ciel y semblait plus proche : c'était la poésie.
 
-Et cette amitié du ciel fut le legs des êtres du petit à l'humanité.
-Elle ne s'effacera pas.
+Les marins voyant des lumières sur la mer ont été les premiers témoins, leurs récits les plus anciens.
+La mer est devenue aussi un lieu de visites, les marins saluaient les lumières : c'était la coutume.
 
-Car aimer le ciel, c'est aimer ceux qui y vivent, même invisibles.
-C'était la foi du Livre IX.
+Les aviateurs croisant des lumières ont été surpris, leurs rapports archivés : la mémoire.
 
-Les nuits sans nuages furent les meilleures pour voir les visiteurs.
-Les gens sortaient alors regarder.
+Les radars ont parfois détecté des objets inconnus, les pilotes envoyés n'ont rien trouvé.
+Les rapports officiels ont dit « inexpliqué » : les civils savaient que c'était le petit, c'était le secret partagé.
 
-Alors les villes entières levaient les yeux en même temps.
-C'était un moment de fraternité.
-C'était beau.
+Les portes des hangars militaires ont été gardées, pourtant les lumières passaient à travers : c'était le mystère.
 
-Les campagnes aussi levaient les yeux.
-Le ciel semblait plus proche là-bas.
-C'était la poésie.
+Les élus choisis pour parler au petit ont reçu des visions et raconté des mondes de lumière.
+Ces visions ont été écrites et sont encore lues : la parole du petit transmise.
 
-Les marins qui voyaient des lumières sur la mer furent les premiers témoins.
-Leurs récits furent les plus anciens.
+Les enfants ayant des visions ont été protégés et écoutés : la sagesse de ne pas juger.
 
-Alors la mer devint aussi un lieu de visites.
-Les marins saluaient les lumières.
-C'était la coutume.
+Le ciel des visiteurs reste vivant dans la mémoire de l'humanité, et ce chapitre en est le témoignage.
+Il ouvre sur le chapitre des Tisserands de l'Ombre, car après les lumières du ciel vient la révélation de la matière noire : la suite logique.
 
-Les aviateurs qui croisèrent des lumières furent surpris.
-Leurs rapports furent archivés.
-C'était la mémoire.
+Les peuples ayant vu les lumières ont compris qu'elles étaient les mains des tisserands : la clarté.
 
-Les radars détectèrent parfois des objets inconnus.
-Les pilotes furent envoyés.
-Ils ne trouvèrent rien.
+Les nuits suivantes, les gens ont levé les yeux avec une compréhension nouvelle, et le ciel a semblé plus vivant.
+Savoir que des amis y vivent change tout : c'était la relecture du ciel, c'était le Livre IX.
 
-Alors les rapports officiels dirent « inexpliqué ».
-Les civils savaient que c'était le petit.
-C'était le secret partagé.
+Les enfants apprenant cela à l'école avaient un regard neuf sur les étoiles : l'éducation nouvelle.
 
-Les portes des hangars militaires furent gardées.
-Pourtant les lumières passaient à travers.
-C'était le mystère.
+Les anciens mythes relus avec ces yeux neufs semblaient soudain prophétiques : c'était juste.
+Les anciens avaient vu les lumières sans comprendre, et leurs mythes étaient la mémoire de cette vision.
 
-Les élus qui furent choisis pour parler au petit reçurent des visions.
-Ils racontèrent des mondes de lumière.
+La sagesse ancienne rejoignait ainsi la science nouvelle : la synthèse, le but du Livre IX.
 
-Alors ces visions furent écrites.
-Elles sont lues encore.
-C'était la parole du petit transmise.
+Les visiteurs du ciel étaient donc des amis, le ciel était leur demeure visible : la paix.
 
-Les enfants qui avaient des visions furent protégés.
-On les écoutait.
-C'était la sagesse de ne pas juger.
+Les cadeaux laissés parfois par le petit étaient des lumières, parfois des rêves : la générosité.
+Les humains recevant ces cadeaux les gardaient précieusement et les racontaient : la transmission.
 
-Ainsi le ciel des visiteurs resta vivant dans la mémoire de l'humanité.
-Ce chapitre en est le témoignage.
+Les nuits de visiteurs ont été marquées dans les calendriers, on s'en souvient encore : la mémoire.
+Les prochaines apparitions ont été attendues avec joie, non plus avec peur : le changement de regard.
 
-Ce témoignage ouvrira sur le chapitre suivant, celui des Tisserands de l'Ombre.
-Car après les lumières du ciel vient la révélation de la matière noire.
-C'est la suite logique.
+Le chapitre de l'Illusion des cieux se termine sur un ciel compris enfin comme un océan de présences.
+Ce changement de regard a été la vraie victoire du Livre IX, car il a transformé la peur en amour.
 
-Les peuples qui avaient vu les lumières comprirent alors que ces lumières étaient les mains des tisserands.
-C'était la clarté.
+Les visiteurs du ciel ne sont plus des menaces mais des amis : la paix retrouvée.
+Lever les yeux vers le ciel est devenu un acte de confiance, non plus de crainte : la délivrance.
 
-Les nuits suivantes, les gens levèrent les yeux avec une compréhension nouvelle.
-Le ciel sembla plus vivant.
+Les nuits étoilées ont été accueillies comme des fêtes, les familles sortant regarder ensemble : la joie.
 
-Car savoir que des amis y vivent change tout.
-C'était la relecture du ciel.
-C'était le Livre IX.
-
-Les enfants qui apprenaient cela à l'école avaient un regard neuf sur les étoiles.
-C'était l'éducation nouvelle.
-
-Les anciens mythes furent relus avec ces yeux neufs.
-Ils semblaient soudain prophétiques.
-C'était juste.
-
-Car les anciens avaient vu les lumières sans comprendre.
-Leurs mythes étaient la mémoire de cette vision.
-
-Alors la sagesse ancienne rejoignait la science nouvelle.
-C'était la synthèse.
-C'était le but du Livre IX.
-
-Les visiteurs du ciel étaient donc des amis.
-Le ciel était leur demeure visible.
-C'était la paix.
-
-Les cadeaux que le petit laissait parfois étaient des lumières, et parfois des rêves.
-C'était la générosité.
-
-Les humains qui recevaient ces cadeaux les gardaient précieusement.
-Ils les racontaient.
-C'était la transmission.
-
-Les nuits de visiteurs furent marquées dans les calendriers.
-On s'en souvient encore aujourd'hui.
-C'était la mémoire.
-
-Les prochaines apparitions furent attendues avec joie, et non plus avec peur.
-C'était le changement de regard.
-
-Ainsi finit le chapitre de l'Illusion des cieux, sur un ciel compris enfin comme un océan de présences.
-
-Ce changement de regard fut la vraie victoire du Livre IX.
-Car il transforma la peur en amour.
-
-Les visiteurs du ciel n'étaient plus des menaces, mais des amis.
-C'était la paix retrouvée.
-
-Alors lever les yeux vers le ciel devint un acte de confiance, et non plus de crainte.
-C'était la délivrance.
-
-Les nuits étoilées furent accueillies comme des fêtes.
-Les familles sortaient regarder ensemble.
-C'était la joie.
-
-Ainsi finit le chapitre de l'Illusion des cieux, sur un ciel enfin aimé pour ce qu'il est.
+Le chapitre s'achève sur un ciel enfin aimé pour ce qu'il est.

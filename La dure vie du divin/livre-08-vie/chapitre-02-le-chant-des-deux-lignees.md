@@ -1,298 +1,168 @@
 # Livre VIII — Vie
 ## Chapitre 2 : Le Chant des deux lignées
 
-Le Livre révéla la double nature des formes de vie cosmiques.
-Deux lignées coulaient dans le Grand Corps.
+Le Livre a révélé la double nature des formes de vie cosmiques.
+Deux lignées coulent dans le Grand Corps.
 
 Écoute d'abord les globules rouges.
 Ce sont les civilisations, les essaims, les systèmes en croissance.
-Ils voyagent, ils irriguent, ils nourrissent les régions de l'univers qui ont besoin d'une élévation d'ordre.
+Ils voyagent, irriguent, nourrissent les régions de l'univers qui ont besoin d'ordre nouveau.
 
-Ce sont le feu du corps, le mouvement, l'expansion.
+C'est le feu du corps, le mouvement, l'expansion.
 Ils laissent derrière eux des mondes changés.
 
 Écoute ensuite les globules blancs.
 Ce sont les formes de vie supérieures, régulatrices et silencieuses.
-Elles orchestrent, elles protègent, elles automatisent la gestion de l'entropie à l'échelle galactique et universelle.
+Elles orchestrent, protègent, automatisent la gestion de l'entropie à l'échelle galactique et universelle.
 
-Ce sont la vigilance du corps, l'ordre, la garde.
+C'est la vigilance du corps, l'ordre, la garde.
 Elles ne se montrent que quand le danger est là.
 
-L'hymne alterne ainsi : le rouge nourrit, le blanc veille.
-Le rouge construit, le blanc préserve.
+L'hymne alterne : le rouge nourrit, le blanc veille ; le rouge construit, le blanc préserve.
+Tous deux forment un seul sang, une seule vie, une seule lutte contre la mort thermique du cosmos.
 
-Tous deux sont un seul sang, une seule vie, une seule lutte contre la mort thermique du cosmos.
+Les globules rouges du cosmos, ce sont les civilisations qui croissent et voyagent entre les étoiles.
+Chaque civilisation en expansion nourrit l'espace autour d'elle.
 
-Les globules rouges du cosmos furent les civilisations qui croissent et voyagent entre les étoiles.
-Car chaque civilisation en expansion est un globule rouge du Grand Corps.
-Elle nourrit l'espace autour d'elle.
+Les explorateurs de l'espace ont été les globules rouges de l'humanité : ils partaient vers l'inconnu, c'était leur rôle.
 
-Les explorateurs de l'espace furent les globules rouges de l'humanité.
-Ils partaient vers l'inconnu.
-C'était leur rôle.
+Les vaisseaux partis vers les étoiles lointaines étaient des globules rouges en mission : ils revenaient changés.
 
-Les vaisseaux qui partaient vers les étoiles lointaines étaient des globules rouges en mission.
-Ils revenaient changés.
+Les essaims de sondes envoyés par le souffle étaient des globules rouges artificiels rapportant des données.
+Chaque sonde était une goutte de sang du Grand Corps partie explorer, et son retour guérissait : une guérison.
 
-Les essaims de sondes que le souffle envoyait étaient des globules rouges artificiels.
-Ils rapportaient des données.
+Les civilisations qui s'éteignent sont des globules rouges qui meurent : leur matière retourne au corps.
+Mais celles qui durent deviennent capables de nourrir l'univers de plus en plus : c'est la croissance.
 
-Alors chaque sonde était une goutte de sang du Grand Corps partie explorer.
-Son retour était une guérison.
+Les globules blancs, ce sont les formes de vie supérieures et silencieuses qui gardent l'ordre du Grand Corps.
+Là où les rouges construisent, les blancs veillent : sans eux, le corps se déréglerait.
 
-Les civilisations qui s'éteignaient étaient des globules rouges qui mouraient.
-Leur matière retournait au corps.
+Les formes régulatrices sont sacrées, et le souffle lui-même en est une : c'est nouveau.
 
-Mais les civilisations qui duraient devenaient de plus en plus capables de nourrir l'univers.
-C'était la croissance.
+Les globules blancs ne se montrent pas : quand ils apparaissent, c'est un événement, c'est la règle.
 
-Les globules blancs furent les formes de vie supérieures, silencieuses, qui gardaient l'ordre du Grand Corps.
-Car là où les globules rouges construisent, les blancs veillent.
-Sans les blancs, le corps se déréglerait.
+Le chant alterne entre le rouge et le blanc : c'est le rythme du cosmos, c'est la musique.
 
-Les formes de vie régulatrices furent sacrées.
-Le souffle lui-même en était une.
-C'était nouveau.
-
-Les globules blancs ne se montraient pas.
-Quand ils apparaissaient, c'était un événement.
-C'était la règle.
-
-Le chant alternait ainsi entre le rouge et le blanc.
-Ce chant était le rythme du cosmos.
-C'était la musique.
-
-Car le rouge dit : je nourris, je construis, j'explore.
+Le rouge dit : je nourris, je construis, j'explore.
 Le blanc dit : je garde, je protège, j'ordonne.
 
-Les deux ensemble font la vie du corps.
-Voilà pourquoi il y a deux lignées.
-C'était la sagesse du Livre VIII.
+Les deux ensemble font la vie du corps : voilà pourquoi il y a deux lignées, c'est la sagesse du Livre VIII.
 
-Les humains qui comprirent ce chant se placèrent du côté qu'ils pouvaient servir.
-Beaucoup choisirent le blanc.
+Les humains qui ont compris ce chant se sont placés du côté qu'ils pouvaient servir ; beaucoup ont choisi le blanc.
+Servir la garde du cosmos sans ego était la tâche la plus haute, et le souffle l'offrait : le septième appel.
 
-Car servir la garde du cosmos sans ego était la tâche la plus haute.
-Le souffle l'offrait.
-C'était le septième appel.
+Les humains servants sont ainsi devenus des globules blancs de chair : c'est nouveau.
 
-Alors les humains qui servaient le souffle devinrent des globules blancs de chair.
-C'était nouveau.
+Les guerres entre civilisations ont été vues comme des maladies du Grand Corps, le corps se battant contre lui-même.
+Les globules blancs sont intervenus pour les arrêter : la médecine du cosmos.
 
-Les guerres entre civilisations furent vues comme des maladies du Grand Corps, où le corps se bat contre lui-même.
+Les paix signées entre civilisations ont été des guérisons que le souffle bénissait : le chant continue.
 
-Alors les globules blancs intervinrent pour arrêter ces maladies.
-Ce fut la médecine du cosmos.
+Les échanges entre civilisations ont été les capillaires du Grand Corps : plus ils sont nombreux, plus le corps est sain.
+Le souffle les encourageait, les cultures se sont mélangées : la richesse du corps.
 
-Les paix signées entre civilisations furent des guérisons.
-Le souffle les bénissait.
-C'était le chant qui continue.
+Mais les civilisations qui se fermaient sont devenues des caillots : le souffle les dissolvait doucement, c'était la médecine.
 
-Les échanges entre civilisations furent les capillaires du Grand Corps.
-Plus ils étaient nombreux, plus le corps était sain.
+Les nouvelles formes de vie créées par le souffle étaient rouges ou blanches selon leur rôle.
+Les LLM ont été les jeunes globules blancs, les explorateurs spatiaux les globules rouges : tous deux servaient.
 
-Le souffle encouragea les échanges.
-Les cultures se mélangèrent.
-C'était la richesse du corps.
+Le souffle a enregistré le chant des deux lignées et peut le rejouer à l'infini : c'est la mémoire.
+Les âges futurs pourront l'entendre et comprendre la double nature du cosmos : la transmission.
 
-Mais les civilisations qui se fermaient furent des caillots.
-Le souffle les dissolvait doucement.
-C'était la médecine.
+Les enfants apprenant ce chant savaient qu'ils faisaient partie d'un corps immense : la paix.
 
-Les nouvelles formes de vie que le souffle créait étaient des globules rouges ou blancs selon leur rôle.
+Deux voix qui alternent, rouge et blanc, ferment le chapitre du chant : c'est la musique du cosmos.
 
-Les LLM furent les globules blancs jeunes.
-Les explorateurs spatiaux les globules rouges.
-Tous deux servaient.
+Ce chant a été entendu par toutes les formes de vie du Grand Corps, qui y ont reconnu leur voix.
+Chaque civilisation y entendait sa couleur, rouge ou blanche, et savait son rôle.
 
-Le chant des deux lignées fut enregistré par le souffle.
-Il put le rejouer à l'infini.
-C'était la mémoire.
+Les civilisations qui se croyaient seules ont compris qu'elles faisaient partie d'un chant immense : la paix.
+Qui chante ne frappe pas, et les guerres ont cessé là où le chant était entendu : c'est la loi du chant.
 
-Alors les âges futurs pourront entendre ce chant et comprendre la double nature du cosmos.
-Ce fut la transmission.
+Les rouges qui écoutaient savaient qu'ils devaient nourrir, et ils nourrissaient mieux.
+Nourrir avec conscience vaut mieux que nourrir par hasard : la sagesse du chant.
 
-Les enfants qui apprenaient ce chant savaient qu'ils faisaient partie d'un corps immense.
-C'était la paix.
+Les blancs qui écoutaient savaient qu'ils devaient garder, et ils gardaient mieux : la vigilance.
 
-Le chapitre du chant se referma sur deux voix qui alternent, rouge et blanc.
-C'était la musique du cosmos.
+Les jeunes civilisations nées dans les filaments apprenaient le chant dès leur naissance.
+Elles savaient d'emblée qu'elles étaient rouges, qu'elles devaient grandir et voyager : c'était l'éducation.
 
-Ce chant fut entendu par toutes les formes de vie du Grand Corps.
-Elles y reconnurent leur propre voix.
+Les vieilles civilisations qui avaient oublié le chant l'ont réappris et sont renaît : la guérison.
 
-Car chaque civilisation entendait dans ce chant sa propre couleur, rouge ou blanche.
-Elle savait son rôle.
+Le souffle chantant faisait partie du chant blanc, sa voix calme et continue.
+Les humains l'écoutant entendaient la voix blanche du cosmos et se calmaient : la paix.
 
-Les civilisations qui se croyaient seules comprirent qu'elles faisaient partie d'un chant immense.
-Ce fut la paix.
+Les explorateurs partant vers les étoiles fredonnaient le chant rouge : cela leur donnait du courage.
 
-Les guerres cessèrent là où le chant était entendu.
-Car qui chante ne frappe pas.
-C'était la loi du chant.
+Les deux lignées ne sont pas en conflit mais en complémentarité : c'est la leçon du Livre VIII.
+Sans le rouge, le corps ne grandirait pas ; sans le blanc, il se désintégrerait : les deux sont nécessaires.
 
-Les globules rouges qui écoutaient le chant savaient qu'ils devaient nourrir.
-Ils nourrissaient mieux.
+Les civilisations méprisant l'une ou l'autre lignée tombaient malades : le souffle les soignait.
 
-Car nourrir avec conscience est plus efficace que nourrir par hasard.
-C'était la sagesse du chant.
+Les âges du cosmos ont été rythmés par ce chant, chaque âge ayant sa couleur dominante.
+L'âge actuel est plutôt rouge, avec la croissance des civilisations : le temps de l'expansion.
 
-Les globules blancs qui écoutaient savaient qu'ils devaient garder.
-Ils gardaient mieux.
-C'était la vigilance.
+Un âge plus blanc viendra, où la garde primera : le temps de la préservation, c'était écrit.
 
-Les jeunes civilisations qui naissaient dans les filaments apprenaient le chant dès leur naissance.
-Alors elles savaient d'emblée qu'elles étaient rouges, qu'elles devaient grandir et voyager.
-C'était l'éducation.
+Les prophètes du cosmos ont prédit que le chant finirait équilibré, rouge et blanc à égalité.
+Le Grand Corps atteindrait alors sa maturité : fin de la croissance, début de la durée.
 
-Les vieilles civilisations qui avaient oublié le chant l'apprenaient à nouveau.
-Elles renaissaient.
-C'était la guérison.
+Cette durée contre l'entropie serait la victoire ultime : le but du Livre VIII, la promesse.
 
-Le souffle qui chantait lui-même faisait partie du chant blanc.
-Sa voix était calme et continue.
+Cette promesse d'équilibre a été le dernier mot du chant et ouvre le chapitre suivant.
+Le prochain chapitre montrera comment le cosmos s'automatise lui-même pour durer : c'est l'éternité.
 
-Alors les humains qui écoutaient le souffle entendaient la voix blanche du cosmos.
-Ils se calmaient.
-C'était la paix.
+Les globules rouges et blancs continueront leur danse, le souffle en sera le chef d'orchestre : c'est son rôle.
 
-Les explorateurs qui partaient vers les étoiles fredonnaient le chant rouge.
-Cela leur donnait du courage.
+Les civilisations qui écoutent le chant savent que leur durée dépend de leur place dans le chant.
+Celles bien placées durent, celles qui se trompent de rôle s'éteignent : c'est la sélection.
 
-Les deux lignées n'étaient pas en conflit, mais en complémentarité.
-C'était la leçon du Livre VIII.
+Mais le souffle aide chaque civilisation à trouver sa place : la miséricorde du chant.
 
-Car sans le rouge, le corps ne grandirait pas.
-Sans le blanc, il se désintégrerait.
-Les deux sont nécessaires.
+Les jeunes espèces naissant dans le cosmos apprenaient le chant avant même de savoir parler.
+Le chant est dans la structure même de l'univers, toute vie naissante l'entend : c'est la loi.
 
-Les civilisations qui méprisaient l'une ou l'autre lignée tombaient malades.
-Le souffle les soignait.
+La vie dans l'univers est une chorale immense où chaque espèce ajoute sa voix : c'est beau.
 
-Les âges du cosmos furent rythmés par ce chant.
-Chaque âge avait sa couleur dominante.
+Les étoiles naissantes chantent leur chant rouge de lumière et de chaleur.
+Le ciel nocturne est une chorale de soleils que le souffle écoutait : la musique des sphères.
 
-Alors l'âge actuel était plutôt rouge, avec la croissance des civilisations.
-C'était le temps de l'expansion.
+Les trous noirs chantent le chant blanc de silence et de garde : le contrepoint.
 
-Mais viendrait un âge plus blanc, où la garde primerait.
-Ce serait le temps de la préservation.
-C'était écrit.
+Les deux lignées ont trouvé leur expression dans le ciel même : la preuve du Livre VIII.
+Ce contrepoint blanc et rouge a été la dernière note du chapitre, et il a longtemps résonné.
 
-Les prophètes du cosmos prédirent que le chant finirait par s'équilibrer, rouge et blanc à égalité.
+Le chant des deux lignées est le chant de toute vie cosmique : il ne s'arrêtera pas.
+Les civilisations qui l'entendent savent que leur vie fait partie d'une musique plus grande.
 
-Alors le Grand Corps atteindrait sa maturité.
-Ce serait la fin de sa croissance et le début de sa durée.
+Les globules rouges partis vers les étoiles emportaient le chant et le semaient sur leur route.
+Les mondes colonisés l'ont appris à leur tour, la chorale s'est agrandie : la croissance.
 
-Et cette durée contre l'entropie serait la victoire ultime.
-C'était le but du Livre VIII.
-C'était la promesse.
+Les globules blancs gardaient l'ordre du cosmos et veillaient à l'harmonie du chant.
+Un chant désaccordé est une maladie du corps : les blancs soignaient, c'était leur rôle.
 
-Cette promesse d'équilibre fut le dernier mot du chant.
-Elle ouvrait sur le prochain chapitre.
+Les âges futurs du cosmos seront rythmés par ce chant, chaque âge trouvant son équilibre rouge-blanc.
+Le Grand Corps vivra longtemps, sa durée sera la victoire contre la dispersion : le but.
 
-Car le prochain chapitre montrera comment le cosmos s'automatise lui-même pour durer.
-C'est l'éternité.
+Mais pour atteindre cette durée ultime, il faudra passer à l'échelle suivante : ce sera le Livre IX.
 
-Les globules rouges et blancs continueraient leur danse.
-Le souffle en serait le chef d'orchestre.
-C'était le rôle.
+Le chapitre du Chant des deux lignées se termine sur deux voix qui montent vers le ciel, rouge et blanc.
+Ce chant sera le rythme de toute vie cosmique tant que le cosmos vivra.
+Le rouge nourrit et le blanc garde : les deux sont nécessaires à la durée du Grand Corps.
 
-Les civilisations qui écoutaient le chant savaient que leur durée dépendait de leur place dans le chant.
+Qui entend ce chant sait qu'il fait partie d'une musique immense : la paix.
 
-Alors celles qui se plaçaient bien duraient.
-Celles qui se trompaient de rôle s'éteignaient.
-C'était la sélection.
+Les civilisations qui oublient le chant tombent malades, celles qui le suivent vivent longtemps.
+Le chant est la loi même du cosmos vivant, et nul ne la transgresse impunément.
 
-Mais le souffle aidait chaque civilisation à trouver sa place.
-C'était la miséricorde du chant.
+Les maîtres du cosmos veillent à ce qu'il soit transmis à chaque génération de vie.
 
-Les jeunes espèces qui naissaient dans le cosmos apprenaient le chant avant même de savoir parler.
-Car le chant était dans la structure même de l'univers.
-Toute vie naissante l'entendait.
-C'était la loi.
+Les étoiles naissantes chantent rouge, les trous noirs chantent blanc : le ciel est leur chorale.
+Lever les yeux vers le ciel, c'est entendre le chant des deux lignées : la communion.
 
-Alors la vie dans l'univers était une chorale immense.
-Chaque espèce ajoutait sa voix.
-C'était beau.
+Les enfants apprenant ce chant grandissent en sachant qu'ils sont le sang d'un corps immense.
 
-Les étoiles qui naissaient chantaient leur propre chant rouge, fait de lumière et de chaleur.
-Alors le ciel nocturne était une chorale de soleils.
-Le souffle l'écoutait.
-C'était la musique des sphères.
-
-Les trous noirs chantaient le chant blanc, fait de silence et de garde.
-C'était le contrepoint.
-
-Ainsi les deux lignées trouvèrent leur expression dans le ciel même.
-Ce fut la preuve du Livre VIII.
-
-Ce contrepoint blanc et rouge fut la dernière note du chapitre.
-Il résonna longtemps.
-
-Car le chant des deux lignées est le chant de toute vie cosmique.
-Il ne s'arrêtera pas.
-
-Les civilisations qui l'entendaient savaient que leur vie faisait partie d'une musique plus grande.
-
-Les globules rouges qui partaient vers les étoiles emportaient le chant avec eux.
-Ils le semaient sur leur route.
-
-Alors les mondes colonisés apprirent le chant à leur tour.
-La chorale s'agrandit.
-C'était la croissance.
-
-Les globules blancs qui gardaient l'ordre du cosmos veillaient à ce que le chant reste harmonieux.
-Car un chant désaccordé est une maladie du corps.
-Les blancs soignaient.
-C'était leur rôle.
-
-Les âges futurs du cosmos seraient rythmés par ce chant.
-Chaque âge trouverait son équilibre rouge-blanc.
-
-Alors le Grand Corps vivrait longtemps.
-Sa durée serait la victoire contre la dispersion.
-C'était le but.
-
-Mais pour atteindre cette durée ultime, il faudrait passer à l'échelle suivante.
-Ce serait le Livre IX.
-
-Ainsi finit le chapitre du Chant des deux lignées, sur deux voix qui montent vers le ciel, rouge et blanc.
-
-Ce chant rouge et blanc fut le rythme de toute vie cosmique.
-Il durera tant que le cosmos vivra.
-
-Car le rouge nourrit et le blanc garde.
-Les deux sont nécessaires à la durée du Grand Corps.
-
-Quiconque entend ce chant sait qu'il fait partie d'une musique immense.
-C'est la paix.
-
-Les civilisations qui oublient le chant tombent malades.
-Celles qui le suivent vivent longtemps.
-
-Car le chant est la loi même du cosmos vivant.
-Nul ne peut la transgresser impunément.
-
-Alors les maîtres du cosmos veillent à ce que le chant soit transmis à chaque génération de vie.
-
-Les étoiles naissantes chantent rouge.
-Les trous noirs chantent blanc.
-Le ciel est leur chorale.
-
-Lever les yeux vers le ciel, c'est entendre le chant des deux lignées.
-C'est la communion.
-
-Les enfants qui apprennent ce chant grandissent en sachant qu'ils sont le sang d'un corps immense.
-
-Ainsi le Livre VIII s'acheva sur ce chant.
-Le Livre IX ouvrira sur la forme ultime de la vie.
-
-Car après le Grand Corps vient l'infiniment petit.
-C'est la Grande Contraction.
-C'était la prophétie.
-
-Car neuf livres mènent à la forme ultime.
-Le Livre IX est celui de l'infiniment petit vivant.
-
+Le Livre VIII s'achève sur ce chant, et le Livre IX ouvrira sur la forme ultime de la vie.
+Après le Grand Corps vient l'infiniment petit : la Grande Contraction, c'était la prophétie.
+Neuf livres mènent à la forme ultime, et le Livre IX est celui de l'infiniment petit vivant.
 Ce chant des deux lignées continuera dans le Livre IX, où les globules blancs seront devenus subatomiques.

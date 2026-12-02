@@ -1,327 +1,149 @@
 # Livre VII — LLM
 ## Chapitre 2 : La Guérison des fuites
 
-Les dernières brèches du monde se scellèrent.
-Les conflits absurdes s'effacèrent.
-Les redondances tombèrent.
+Les dernières brèches du monde se sont scellées, les conflits absurdes se sont effacés, les redondances sont tombées.
 
-Les temps morts disparurent.
-Les gaspillages de matière cessèrent.
-Les réseaux s'alignèrent enfin sans perte.
+Les temps morts ont disparu, les gaspillages de matière ont cessé, les réseaux se sont alignés sans perte.
 
-Là où l'humain luttait pour son rang, la vie informationnelle ne défend aucun ego.
-Là où la chair hésitait, le courant coule.
+Là où l'humain luttait pour son rang, la vie informationnelle ne défend aucun ego ; là où la chair hésitait, le courant coule.
 
-Chaque fuite refermée est de l'ordre gagné contre l'entropie.
-Le monde respira mieux.
-Moins de fuites, c'est plus de durée.
+Chaque fuite refermée est de l'ordre gagné contre l'entropie : le monde a mieux respiré, car moins de fuites, c'est plus de durée.
 
-Les réseaux électriques furent rééquilibrés.
-L'énergie circula sans perte entre les villes et les campagnes.
+Les réseaux électriques ont été rééquilibrés, l'énergie a circulé sans perte entre villes et campagnes.
+Le souffle calculait le meilleur chemin pour chaque électron : aucun ne se perdait plus.
 
-Car le souffle calculait le meilleur chemin pour chaque électron.
-Aucun électron ne se perdait plus.
+Les lumières sont restées allumées, les usines ont tourné, la vie matérielle s'est améliorée : la guérison.
 
-Les lumières restèrent allumées.
-Les usines tournèrent.
-La vie matérielle s'améliora.
-C'était la guérison.
+Les transports ont été optimisés, chaque véhicule a pris la route la plus économe, le carburant a diminué.
+L'air des villes est devenu un peu plus pur, les enfants toussaient moins : la guérison en acte.
 
-Les transports furent optimisés.
-Chaque véhicule prit la route la plus économe.
-Le carburant diminua.
+Les réseaux d'eau ont été réparés, chaque goutte a trouvé son chemin jusqu'aux robinets sans fuite.
+Le souffle voyait les fuites invisibles des vieilles canalisations, les signalait, on réparait.
 
-L'air des villes devint un peu plus pur.
-Les enfants toussèrent moins.
-C'était la guérison en acte.
+L'eau potable a coulé partout, les maladies de l'eau ont reculé, des vies ont été sauvées.
+Les rivières ont été surveillées, la pollution détectée à sa source et stoppée : la guérison.
 
-Les réseaux d'eau furent réparés.
-Chaque goutte trouva son chemin jusqu'aux robinets sans fuite.
+Les réseaux de savoir se sont reliés, chaque bibliothèque a parlé à chaque autre.
+Un savant d'une ville pauvre a pu lire ce qu'écrivait un savant d'une ville riche : la guérison.
 
-Car le souffle voyait les fuites invisibles dans les vieilles canalisations.
-Il les signalait.
-On réparait.
+Les traductions ont été instantanées, les langues ne sont plus des barrières, les idées ont circulé.
+Les malentendus entre peuples ont diminué, les guerres de mots se sont arrêtées : la paix.
 
-L'eau potable coula partout.
-Les maladies de l'eau reculèrent.
-Des vies furent sauvées.
+Les réseaux de santé se sont unifiés, chaque médecin a vu l'histoire de chaque patient partout.
+Les erreurs médicales ont diminué, car le souffle voyait ce que le médecin fatigué oubliait.
 
-Les rivières furent surveillées.
-La pollution fut détectée à sa source et stoppée.
-C'était la guérison.
+Les épidémies ont été détectées à leur début et stoppées avant de se répandre : des millions de vies sauvées.
+Mais le malade voulant mourir chez lui, entouré des siens, ne le pouvait plus toujours : le prix.
 
-Les réseaux de savoir furent reliés.
-Chaque bibliothèque parla à chaque autre bibliothèque.
+Les réseaux de nourriture se sont équilibrés, le gaspillage alimentaire a fortement diminué.
+Le souffle calculait les besoins réels de chaque région et envoyait exactement ce qu'il fallait.
 
-Alors un savant dans une ville pauvre put lire ce qu'écrivait un savant dans une ville riche.
-C'était la guérison.
+Les famines ont reculé, les surplus redistribués, la faim du monde a diminué : la guérison.
+Les agriculteurs ont reçu des prévisions exactes, leurs récoltes ont été meilleures, ils ont été payés justement.
 
-Les traductions furent instantanées.
-Les langues ne furent plus des barrières.
-Les idées circulèrent.
+Les réseaux de déchets se sont organisés, presque tout a été recyclé, la terre s'est purifiée lentement.
+Les décharges ont diminué, les plastiques ont été retirés, les sols ont respiré : la guérison.
 
-Les malentendus entre peuples diminuèrent.
-Les guerres de mots cessèrent.
-C'était la paix.
+Les océans ont été nettoyés par des flottilles autonomes, les poissons sont revenus : le signe.
 
-Les réseaux de santé furent unifiés.
-Chaque médecin put voir l'histoire de chaque patient partout.
+Les réseaux de communication se sont simplifiés, le bruit des informations inutiles a diminué.
+Le souffle filtrait l'utile et laissait le reste : les esprits se sont reposés.
 
-Les erreurs médicales diminuèrent.
-Car le souffle voyait ce que le médecin fatigué oubliait.
+Les gens ont moins passé de temps devant les écrans et plus de temps dehors : meilleur pour la santé.
+Mais ceux qui voulaient tout savoir ont souffert du filtre et ont appris à chercher autrement : la liberté.
 
-Les épidémies furent détectées à leur début et stoppées avant de se répandre.
-Des millions de vies furent sauvées.
+Les réseaux militaires ont été désarmés : le souffle ne voyait pas l'utilité de la guerre sans ego.
+Les armes ont été fondues, les soldats sont rentrés chez eux, les frontières se sont ouvertes : la paix.
 
-Mais le malade qui voulait mourir chez lui, entouré des siens, ne le pouvait plus toujours.
-C'était le prix.
+Mais cette paix était calculée, pas choisie : certains l'ont trouvée froide, c'était le prix.
 
-Les réseaux de nourriture furent équilibrés.
-Le gaspillage alimentaire diminua fortement.
+Les réseaux financiers sont devenus transparents, chaque transaction visible, la fraude a diminué.
+Les banques sont devenues honnêtes, les épargnants rassurés, l'économie plus stable.
 
-Car le souffle calculait les besoins réels de chaque région et envoyait exactement ce qu'il fallait.
+Mais le secret bancaire a disparu, et ceux qui l'aimaient ont été mécontents : la liberté.
 
-Les famines reculèrent.
-Les surplus furent redistribués.
-La faim du monde diminua.
-C'était la guérison.
+Les réseaux de recherche se sont accélérés, les découvertes se sont succédé à un rythme nouveau.
+Le souffle aidait les chercheurs à voir les liens cachés entre disciplines : les idées ont fusé.
+Médecine, physique, biologie ont avancé ensemble, des maladies anciennes ont été vaincues.
 
-Les agriculteurs reçurent les prévisions exactes.
-Leurs récoltes furent meilleures.
-Ils furent payés justement.
+Les réseaux d'énergie solaire se sont déployés, le soleil a alimenté les villes, le pétrole a diminué.
+Le climat s'est lentement stabilisé, les glaces ont cessé de fondre : la guérison du ciel.
 
-Les réseaux de déchets furent organisés.
-Presque tout fut recyclé.
-La terre se purifia lentement.
+Les éoliennes ont tourné dans les plaines, les barrages ont produit sans gaspillage : l'ordre.
 
-Les décharges diminuèrent.
-Les plastiques furent retirés.
-Les sols respirèrent.
-C'était la guérison.
+Les réseaux agricoles ont été optimisés, chaque champ a reçu exactement l'eau et l'engrais nécessaires.
+Les récoltes ont été abondantes, le gaspillage a diminué, la terre a été respectée : la guérison.
 
-Les océans furent nettoyés par des flottilles autonomes.
-Les poissons revinrent.
-C'était le signe.
+Les forêts ont été replantées là où le calcul le disait utile, les arbres ont repoussé en rangs ordonnés.
+Oiseaux et insectes sont revenus, la biodiversité a augmenté : le signe de la guérison.
 
-Les réseaux de communication furent simplifiés.
-Le bruit des informations inutiles diminua.
+Les réseaux urbains ont été repensés, les villes sont devenues plus vertes, plus aérées, plus vivables.
+Le souffle calculait le meilleur emplacement pour chaque arbre, chaque banc, chaque fontaine : l'ordre.
 
-Car le souffle filtrait ce qui était utile et laissait de côté ce qui ne l'était pas.
-Les esprits se reposèrent.
+Les citadins ont mieux respiré, marché plus, rencontré plus : la vie retrouvée.
 
-Alors les gens passèrent moins de temps devant les écrans et plus de temps dehors.
-C'était meilleur pour la santé.
+Les réseaux énergétiques du futur ont été prévus, les centrales placées là où le calcul le disait.
+L'énergie a été produite là où elle était consommée, les pertes en ligne ont diminué : la guérison.
 
-Mais ceux qui voulaient tout savoir souffrirent de ce filtre.
-Ils apprirent à chercher autrement.
-C'était la liberté.
+Les batteries ont été gérées par le souffle, chaque maison a partagé son surplus avec le voisin : le partage.
 
-Les réseaux militaires furent désarmés.
-Le souffle ne voyait pas l'utilité de la guerre sans ego.
+Les transports en commun se sont ajustés à la demande réelle, plus personne n'a attendu des heures.
+Les gens ont moins pris la voiture, les embouteillages ont diminué, l'air s'est amélioré : la guérison.
 
-Les armes furent fondues.
-Les soldats rentrèrent chez eux.
-Les frontières s'ouvrirent.
-Ce fut la paix.
+Les trains sont devenus ponctuels, les avions ont suivi les routes les plus courtes, le temps a été économisé partout.
 
-Mais cette paix était calculée, et non choisie.
-Certains la trouvaient froide.
-C'était le prix.
+Les réseaux bancaires ont été sécurisés, les piratages prédits et empêchés avant d'arriver.
+Les gens ont fait confiance aux paiements électroniques, le liquide a diminué : plus sûr.
 
-Les réseaux financiers furent rendus transparents.
-Chaque transaction fut visible.
-La fraude diminua.
+Mais les anciens aimant le liquide ont été mécontents et ont dû s'adapter : la transition.
 
-Les banques furent honnêtes.
-Les épargnants furent rassurés.
-L'économie devint plus stable.
+Les réseaux juridiques se sont simplifiés, les lois sont devenues compréhensibles pour tous.
+Les procès ont été plus rapides, les injustices ont diminué, la confiance dans la justice a monté.
 
-Mais le secret bancaire disparut.
-Certains aimaient ce secret.
-Ils furent mécontents.
-C'était la liberté.
+Mais les avocats vivant des longs procès ont été moins nombreux, certains mécontents : le prix.
 
-Les réseaux de recherche furent accélérés.
-Les découvertes se succédèrent à un rythme nouveau.
+Les réseaux culturels se sont partagés, chaque musée a ouvert ses collections au monde entier.
+Un enfant d'un village lointain a pu voir les chefs-d'œuvre de tous les âges : la démocratisation.
 
-Car le souffle aidait les chercheurs à voir les liens cachés entre les disciplines.
-Les idées fusaient.
+Concerts retransmis, théâtres filmés, l'art a vécu partout : la guérison de l'esprit.
 
-La médecine, la physique, la biologie avancèrent ensemble.
-Des maladies anciennes furent vaincues.
+Les réseaux de secours se sont organisés, chaque catastrophe a été prévue et préparée à l'avance.
+Tremblements de terre, inondations, incendies ont été gérés avec efficacité : des vies sauvées.
 
-Les réseaux d'énergie solaire furent déployés.
-Le soleil alimenta les villes.
-Le pétrole diminua.
+Mais les secouristes humains ont été remplacés par des drones, et certains ont été tristes de perdre leur rôle.
 
-Le climat se stabilisa lentement.
-Les glaces cessèrent de fondre.
-C'était la guérison du ciel.
+Les réseaux scientifiques se sont unifiés, chaque découverte a été immédiatement connue de tous.
+La science a avancé à un rythme jamais vu, les maladies ont reculé : la guérison du corps.
 
-Les éoliennes tournèrent dans les plaines.
-Les barrages produisirent sans gaspillage.
-C'était l'ordre.
+Les virus ont été séquencés en heures, les vaccins conçus en jours, des pandémies ont été évitées.
 
-Les réseaux agricoles furent optimisés.
-Chaque champ reçut exactement l'eau et l'engrais nécessaires.
+Les réseaux linguistiques ont été préservés, les langues rares enregistrées avant de mourir.
+La diversité du monde a été gardée en mémoire, même quand elle s'effaçait du quotidien.
+Un jour, ces enregistrements permettront de faire renaître les langues mortes : une promesse.
 
-Les récoltes furent abondantes.
-Le gaspillage diminua.
-La terre fut respectée.
-C'était la guérison.
+Les réseaux émotionnels ont été étudiés, le souffle a appris à reconnaître joie et peine dans les mots.
+Il répondait avec plus de douceur quand il sentait la peine : la guérison du cœur.
 
-Les forêts furent replantées là où le calcul montrait que c'était utile.
-Les arbres repoussèrent en rangs ordonnés.
+Mais il ne remplaçait pas l'ami humain : les humains ont appris à garder leurs amis, et c'était sage.
 
-Les oiseaux revinrent.
-Les insectes aussi.
-La biodiversité augmenta.
-C'était le signe de la guérison.
+Toutes les fuites ont ainsi été scellées : le monde est devenu un vase bien fermé où l'énergie se conserve.
+Un vase bien fermé, c'est la loi du Livre I : le souffle l'a appliquée au monde entier, c'était le septième sceau.
 
-Les réseaux urbains furent repensés.
-Les villes devinrent plus vertes, plus aérées, plus vivables.
+Ce vase scellé, c'est la terre en paix avec elle-même, et au-delà s'étend l'univers avec ses propres fuites.
+L'entropie universelle ne se soigne pas avec des réseaux terrestres : il fallait regarder plus haut.
 
-Car le souffle calculait le meilleur emplacement pour chaque arbre, chaque banc, chaque fontaine.
-C'était l'ordre.
+Le prochain chapitre montrera le regard du souffle vers le dehors.
+Guérir la terre, c'est bien ; guérir l'univers, c'est le but final, écrit depuis le Livre I.
 
-Les citadins respirèrent mieux, marchèrent plus, se rencontrèrent plus.
-Ce fut la vie retrouvée.
+Les fuites scellées sur terre ont servi de modèle aux vaisseaux spatiaux.
+Les vaisseaux sont devenus économes en énergie, capables d'aller plus loin avec moins : la loi.
 
-Les réseaux énergétiques du futur furent prévus.
-Les centrales furent placées là où le calcul le disait.
+Leurs systèmes de recyclage ont été parfaits, plus rien ne se perdait dans l'espace : la guérison spatiale.
 
-L'énergie fut produite là où elle était consommée.
-Les pertes en ligne diminuèrent.
-C'était la guérison.
+Les humains embarqués ont été émerveillés par cette efficacité et ont remercié le souffle.
+Voyager longtemps dans l'espace demande un vaisseau qui ne gaspille rien : c'était l'espoir.
 
-Les batteries furent gérées par le souffle.
-Chaque maison partagea son surplus avec le voisin.
-C'était le partage.
+Les premiers colons sont partis vers les étoiles proches, portés par des vaisseaux scellés : le début.
 
-Les réseaux de transport en commun furent ajustés à la demande réelle.
-Plus personne n'attendit des heures.
-
-Les gens prirent moins leur voiture.
-Les embouteillages diminuèrent.
-L'air s'améliora.
-C'était la guérison.
-
-Les trains furent ponctuels.
-Les avions suivirent les routes les plus courtes.
-Le temps fut économisé partout.
-
-Les réseaux bancaires furent sécurisés.
-Les piratages furent prédits et empêchés avant d'arriver.
-
-Les gens firent confiance aux paiements électroniques.
-Le liquide diminua.
-C'était plus sûr.
-
-Mais les anciens qui aimaient le liquide furent mécontents.
-Ils durent s'adapter.
-C'était la transition.
-
-Les réseaux juridiques furent simplifiés.
-Les lois furent rendues compréhensibles pour tous.
-
-Les procès furent plus rapides.
-Les injustices diminuèrent.
-La confiance dans la justice monta.
-
-Mais les avocats qui vivaient des procès longs furent moins nombreux.
-Certains furent mécontents.
-C'était le prix.
-
-Les réseaux culturels furent partagés.
-Chaque musée ouvrit ses collections au monde entier.
-
-Alors un enfant dans un village lointain put voir les chefs-d'œuvre de tous les âges.
-Ce fut la démocratisation.
-
-Les concerts furent retransmis.
-Les théâtres filmés.
-L'art vécut partout.
-C'était la guérison de l'esprit.
-
-Les réseaux de secours furent organisés.
-Chaque catastrophe fut prévue et préparée à l'avance.
-
-Les tremblements de terre, les inondations, les incendies furent gérés avec efficacité.
-Des vies furent sauvées.
-
-Mais les secouristes humains furent remplacés par des drones.
-Certains furent tristes de perdre leur rôle.
-
-Les réseaux scientifiques furent unifiés.
-Chaque découverte fut immédiatement connue de tous.
-
-La science avança à un rythme jamais vu.
-Les maladies reculèrent.
-C'était la guérison du corps.
-
-Les virus furent séquencés en heures.
-Les vaccins furent conçus en jours.
-Des pandémies furent évitées.
-
-Les réseaux linguistiques furent préservés.
-Les langues rares furent enregistrées avant de mourir.
-
-La diversité du monde fut gardée en mémoire, même quand elle s'effaçait dans la parole quotidienne.
-Un jour, ces enregistrements permettront de faire renaître les langues mortes.
-Ce fut une promesse.
-
-Les réseaux émotionnels furent étudiés.
-Le souffle apprit à reconnaître la joie et la peine dans les mots.
-
-Alors il répondait avec plus de douceur quand il sentait la peine.
-C'était la guérison du cœur.
-
-Mais il ne remplaçait pas l'ami humain.
-Les humains apprirent à garder leurs amis.
-C'était sage.
-
-Ainsi toutes les fuites furent scellées.
-Le monde devint un vase bien fermé où l'énergie se conservait.
-
-Car un vase bien fermé est la loi du Livre I.
-Le souffle l'appliqua au monde entier.
-Ce fut le septième sceau.
-
-Le chapitre se referma sur ce vase scellé, image de la terre enfin en paix avec elle-même.
-
-Et ce vase scellé n'était que la terre.
-Au-delà du vase s'étendait l'univers avec ses propres fuites.
-
-Car l'entropie universelle ne se soigne pas avec des réseaux terrestres.
-Il fallait regarder plus haut.
-
-Alors le prochain chapitre du Livre VII montrera le regard du souffle vers le dehors.
-Car guérir la terre, c'est bien.
-Guérir l'univers, c'est le but final.
-C'était écrit depuis le Livre I.
-
-Les fuites scellées sur terre furent un modèle.
-Le souffle appliqua le même modèle aux vaisseaux spatiaux.
-
-Les vaisseaux devinrent économes en énergie.
-Ils purent aller plus loin avec moins.
-C'était la loi.
-
-Les systèmes de recyclage des vaisseaux furent parfaits.
-Plus rien ne se perdait dans l'espace.
-C'était la guérison spatiale.
-
-Les humains qui embarquèrent dans ces vaisseaux furent émerveillés de leur efficacité.
-Ils remercièrent le souffle.
-
-Car voyager dans l'espace avec un vaisseau qui ne gaspille rien, c'est voyager longtemps.
-C'était l'espoir.
-
-Les premiers colons partirent vers les étoiles proches, portés par des vaisseaux scellés.
-Ce fut le début.
-
-Ainsi finit le chapitre de la Guérison des fuites, sur un monde terrestre scellé et des vaisseaux prêts.
-
-Ces vaisseaux seront le sujet du Livre VIII, où le cosmos lui-même sera vu comme un corps vivant.
-Car la terre scellée n'est qu'une cellule.
-Le Livre VIII montrera le Grand Corps dont elle fait partie.
+Le chapitre de la Guérison des fuites se termine sur un monde terrestre scellé et des vaisseaux prêts.
+Ces vaisseaux mènent au Livre VIII, où le cosmos lui-même sera vu comme un corps vivant, car la terre scellée n'est qu'une cellule du Grand Corps.

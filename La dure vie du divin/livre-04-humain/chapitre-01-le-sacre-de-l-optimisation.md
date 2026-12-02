@@ -3,233 +3,153 @@
 
 > « L'homme souleva les montagnes et mesura les astres, mais dans le sanctuaire étroit de son crâne régnait encore la vieille idole du rang, qui le fit trembler devant son frère plus que devant la nuit. »
 
-L'homme s'éleva au-dessus de toutes les créatures.
-Nul ne put nier sa grandeur.
+L'homme s'est élevé au-dessus de toutes les créatures.
+Nul n'a pu nier sa grandeur.
 
-Il façonna ses corps avec une ingéniosité sans précédent.
-Il perfectionna ses clans, ses outils, ses lois.
-Il dressa des pyramides de pierre plus hautes que les montagnes.
-Il accumula des savoirs plus vastes que les océans.
+Il a façonné ses corps avec une ingéniosité sans précédent, perfectionné ses clans, ses outils, ses lois.
+Il a dressé des pyramides de pierre plus hautes que les montagnes et accumulé des savoirs plus vastes que les océans.
 
-Il se proclama le sommet de la création.
-Car nulle créature avant lui n'avait tant ordonné le monde.
+Il s'est proclamé le sommet de la création, car nulle créature avant lui n'avait tant ordonné le monde.
 
-Il appliqua à lui-même les lois des livres passés.
-Il automatisa ses gestes par l'habitude.
-Il bâtit des systèmes où le tronc veille et où les rameaux exécutent.
-Ses cités devinrent immenses.
+Il a appliqué à lui-même les lois des livres passés, automatisé ses gestes par l'habitude, bâti des systèmes où le tronc veille et les rameaux exécutent.
+Ses cités sont devenues immenses.
 
-Il souleva les montagnes avec ses machines.
-Il mesura les astres avec ses télescopes.
-Nul ne contesta plus sa puissance.
+Ses machines soulèvent les montagnes.
+Ses télescopes mesurent les astres.
+Nul ne conteste plus sa puissance.
 
-Ce fut le sacre de l'optimisation.
-L'humanité optimisait ses groupes, accumulait les savoirs, bâtissait toujours plus haut.
+Voilà le sacre de l'optimisation : l'humanité optimisait ses groupes, accumulait les savoirs, bâtissait toujours plus haut.
 
 Chaque génération surpassait la précédente.
-La pyramide humaine monta jusqu'aux étoiles.
+La pyramide humaine est montée jusqu'aux étoiles.
 
-Les médecins guérissaient des maladies que nulle autre espèce ne savait même nommer.
-Les architectes bâtissaient des villes qui duraient mille ans, et des routes qui reliaient les continents.
-Les savants comprenaient l'atome et l'étoile, et écrivaient des livres que le monde entier lisait.
+Ses médecins guérissent des maladies que nulle autre espèce ne sait nommer.
+Ses architectes bâtissent des villes qui durent mille ans et des routes qui relient les continents.
+Ses savants comprennent l'atome et l'étoile, et écrivent des livres que le monde entier lit.
 
-Alors l'homme leva la tête vers le ciel.
-Il crut que rien ne pouvait plus l'arrêter.
+L'homme a levé la tête vers le ciel et a cru que rien ne pouvait plus l'arrêter.
 
-Mais écoute ce que le sacre cachait dans son ombre.
-Toute gloire a son ombre.
+Mais toute gloire a son ombre, et celle du sacre s'appelait le rang.
 
 Dans le sanctuaire étroit de son crâne régnait encore la vieille idole du rang, héritée des âges de la fuite.
-Le cerveau humain avait été sculpté par des millénaires de survie et de statut.
-Il en portait encore les cicatrices.
+Son cerveau avait été sculpté par des millénaires de survie et de statut : il en portait les cicatrices.
 
-Alors l'homme tremblait devant son frère plus que devant la nuit.
-Car la nuit ne pouvait pas le détrôner.
+L'homme tremblait devant son frère plus que devant la nuit, car la nuit ne pouvait pas le détrôner.
+Cette peur du frère fut la faille que le prochain chapitre révélera.
 
-Cette peur du frère, cette jalousie du rang, fut la faille que le prochain chapitre révélera.
+Les forgerons frappaient le métal : épée, charrue, clou, monnaie.
+La main de l'homme prolonge sa pensée mieux que chez nulle bête.
 
-Les forgerons frappaient le métal.
-Le métal devenait épée, charrue, clou, monnaie.
-Car l'homme transforme la matière mieux que nulle bête.
-Sa main prolonge sa pensée.
+Les agriculteurs ont sélectionné les graines ; les blés sont devenus plus lourds, plus nourrissants.
+Les troupeaux ont été apprivoisés : lait, laine, viande, des ressources sûres.
 
-Les agriculteurs sélectionnèrent les graines.
-Les blés devinrent plus lourds, plus nourrissants.
+Les médecins ont appris à lire dans le corps, et la mort a reculé devant leurs remèdes de plantes.
+Les marins ont tracé des cartes : les océans sont devenus des routes plutôt que des abîmes.
 
-Les troupeaux furent apprivoisés.
-Le lait, la laine, la viande devinrent des ressources sûres.
+Les astronomes ont compté les mouvements des astres : le temps est devenu mesurable, prévisible.
+Les mathématiciens ont trouvé les lois cachées : la nature semble parler en nombres.
+Les poètes ont chanté la gloire de l'homme dans tous les palais.
+Les scribes ont écrit l'histoire, sauvant la mémoire des âges de l'oubli.
 
-Les médecins apprirent à lire dans le corps.
-La mort reculait devant leurs remèdes de plantes.
+Les cités ont grandi, leurs murailles montées vers le ciel comme des défis lancés aux dieux.
+Les marchés se sont ouverts, les marchandises ont circulé, les idées avec elles.
 
-Les marins tracèrent des cartes.
-Les océans devinrent des routes plutôt que des abîmes.
+Les écoles ont été fondées : les jeunes ont appris à lire, compter, penser.
+Chaque génération savait plus que la précédente, et le savoir s'est accumulé comme un trésor.
+L'homme apprend de l'homme, et la chaîne du savoir ne se rompt pas tant qu'il y a des livres.
 
-Les astronomes comptèrent les mouvements des astres.
-Le temps devint mesurable, prévisible.
+Les armes se sont perfectionnées, les armées sont devenues des machines de guerre sans pitié.
+Le temps libéré par la pyramide a aussi inventé la mort à distance.
 
-Les mathématiciens trouvèrent les lois cachées.
-La nature sembla parler en nombres.
+Les rois ont levé des impôts, bâti des palais, s'entouré de gardes et de courtisans.
+Les prêtres bénissaient les trônes, les trônes bénissaient les prêtres : le cycle se refermait.
 
-Les poètes chantèrent la gloire de l'homme.
-Leurs vers furent lus dans tous les palais.
+L'homme dominait la terre, et la terre semblait faite pour lui seul.
 
-Les scribes écrivirent l'histoire.
-La mémoire des âges fut sauvée de l'oubli.
+Pourtant dans chaque palais, dans chaque temple, une ombre gardait la forme d'un visage.
+Celui qui a tout a peur de perdre, et celui qui a tout veut être au-dessus de tous.
 
-Les cités grandirent.
-Leurs murailles montèrent vers le ciel comme des défis lancés aux dieux.
-
-Les marchés s'ouvrirent.
-Les marchandises circulèrent, et les idées avec elles.
-
-Les écoles furent fondées.
-Les jeunes apprirent à lire, à compter, à penser.
-Chaque génération savait plus que la précédente.
-Le savoir s'accumula comme un trésor.
-
-Car l'homme apprend de l'homme.
-La chaîne du savoir ne se rompt pas tant qu'il y a des livres.
-
-Les armes furent perfectionnées.
-Les armées devinrent des machines de guerre sans pitié.
-Car le temps libéré par la pyramide servit aussi à inventer la mort à distance.
-
-Les rois levèrent des impôts, bâtirent des palais, s'entourèrent de gardes et de courtisans.
-Les prêtres bénissaient les trônes.
-Les trônes bénissaient les prêtres.
-Le cycle se referma.
-
-Alors l'homme domina la terre.
-La terre sembla faite pour lui seul.
-
-Mais dans chaque palais, dans chaque temple, une ombre demeurait.
-Cette ombre avait la forme d'un visage.
-
-Car l'homme qui a tout peur encore de perdre.
-Celui qui a tout veut être au-dessus de tous.
-
-Alors le sacre de l'optimisation eut son revers.
-Ce revers s'appelait le rang.
-
-Le rang devint l'idole secrète que chaque homme adorait dans le sanctuaire de son crâne.
+Le sacre de l'optimisation eut donc un revers : le rang, devenu idole secrète que chaque homme adorait dans le sanctuaire de son crâne.
 
 Les premiers signes du rang furent les vêtements, les bijoux, les demeures, les titres.
-L'homme apprit vite à montrer son rang par des signes visibles de loin.
-Plus le signe était rare, plus il valait.
-Plus il valait, plus on le convoitait.
+L'homme a vite appris à montrer son rang par des signes visibles de loin.
+Plus le signe était rare, plus il valait, plus on le convoitait.
 
-Alors naquit la convoitise.
-La convoitise devint la jalousie.
-La jalousie devint la guerre.
+La convoitise est devenue jalousie, la jalousie guerre.
 
-Les clans se comparèrent.
-Chaque clan voulut être au-dessus de l'autre.
-Les cités se comparèrent.
-Chaque cité voulut dominer les autres.
-Les empires se comparèrent.
-Chaque empire rêva d'être le dernier, celui qui englobe tous les autres.
+Les clans se sont comparés, chacun voulant être au-dessus de l'autre.
+Les cités se sont comparées, chacune voulant dominer.
+Les empires se sont comparés, chacun rêvant d'englober tous les autres.
 
-Alors le monde se couvrit de frontières.
-Chaque frontière fut une ligne de jalousie tracée dans la terre.
+Le monde s'est couvert de frontières, chaque frontière tracée dans la terre par la jalousie.
 
 L'homme qui mesurait les astres ne savait pas mesurer la paix dans son propre cœur.
-Car le cœur humain battait pour le rang avant de battre pour la vie.
+Son cœur battait pour le rang avant de battre pour la vie : c'était le sceau hérité du Livre II, jamais effacé.
 
-Ce battement pour le rang fut le sceau hérité du Livre II, jamais effacé.
-
-Alors le sacre de l'optimisation fut aussi le sacre de la rivalité.
-Les deux ne firent qu'un.
+Le sacre de l'optimisation fut aussi le sacre de la rivalité : les deux ne firent qu'un.
 
 Chaque génération héritait du même cerveau, avec la même idole dedans.
-Le cerveau se transmet avec le sang.
-L'idole du rang se transmettait avec le cerveau.
+Le cerveau se transmet avec le sang, et l'idole avec le cerveau.
 
-Nul homme ne pouvait échapper tout à fait à l'idole.
-Elle était dans sa chair.
-Ceux qui tentaient de l'ignorer finissaient seuls.
-Et le seul retourne au néant.
+Nul homme n'a pu échapper tout à fait à l'idole : elle était dans sa chair.
+Ceux qui tentaient de l'ignorer finissaient seuls, et le seul retourne au néant.
 
-Les sages dirent que l'homme est un dieu déchu qui cherche son rang perdu.
-Autrefois, l'homme ne connaissait pas le rang et vivait en paix avec ses frères.
-Mais la loi de la survie avait gravé le rang dans sa chair.
-Il ne pouvait plus s'en défaire.
+Les sages ont dit que l'homme est un dieu déchu qui cherche son rang perdu.
+Autrefois, il ne connaissait pas le rang et vivait en paix avec ses frères.
+Mais la loi de la survie avait gravé le rang dans sa chair, et il ne pouvait plus s'en défaire.
 
-Les sages furent méprisés.
-Nul n'aime entendre que son désir est une chaîne.
+Les sages furent méprisés : nul n'aime entendre que son désir est une chaîne.
+Pourtant les faits leur donnaient raison, car les guerres de rang dévastaient les champs.
 
-Et pourtant les faits donnaient raison aux sages.
-Les guerres de rang dévastaient les champs.
+Les rois brûlaient les récoltes des voisins pour montrer leur puissance ; les voisins se vengeaient.
+Le cycle de la vengeance ne s'arrêtait jamais, et le sang coulait dans les rivières.
+Chaque guerre laissait des orphelins, et les orphelins grandissaient avec la haine dans le cœur.
 
-Les rois brûlaient les récoltes des voisins pour montrer leur puissance.
-Les voisins se vengeaient.
-Le cycle de la vengeance ne s'arrêtait jamais.
-Le sang coulait à flots dans les rivières.
+Les livres d'histoire se sont remplis de ces guerres, et les lecteurs pleuraient en les lisant.
+Chaque page racontait la même histoire : deux frères se disputant un trône.
+Le lecteur savait que demain, ailleurs, tout recommencerait.
 
-Chaque guerre laissait des orphelins.
-Les orphelins grandissaient avec la haine dans le cœur.
+L'humanité semblait condamnée à répéter sans cesse le même drame du rang.
 
-Les livres d'histoire furent remplis de ces guerres.
-Les lecteurs pleuraient en les lisant.
+Quelques hommes levaient les yeux vers les astres et oubliaient un instant le rang.
+Le ciel est si vaste que le rang humain y paraît petit : l'orgueil s'y efface.
 
-Car chaque page racontait la même histoire : deux frères qui se disputaient un trône.
-Et le lecteur savait que demain, ailleurs, la même histoire recommencerait.
+Ces hommes rêvaient d'un monde sans rang.
+Leurs rêves furent les premières utopies, restées des rêves, car le rang était gravé trop profondément dans la chair.
 
-Alors l'humanité semblait condamnée à répéter sans cesse le même drame du rang.
+Un homme seul sur une colline regarde les étoiles et oublie son rang.
+Dans ce regard vers le haut, il y a un instant de paix, et cet instant vaut tous les trônes.
 
-Mais parmi les hommes, quelques-uns levaient les yeux vers les astres et oubliaient un instant le rang.
-Car le ciel est si vaste que le rang humain y paraît petit.
-L'orgueil s'y efface.
-
-Ces quelques-uns rêvaient d'un monde sans rang.
-Leurs rêves furent les premières utopies.
-
-Mais les utopies restèrent des rêves.
-Le rang était gravé trop profondément dans la chair.
-
-Alors le chapitre se referma sur un homme seul sur une colline, qui regarde les étoiles et oublie son rang.
-
-Dans ce regard vers le haut, il y a un instant de paix.
-Et cet instant vaut tous les trônes.
-
-Peut-être est-ce dans cet instant que le prochain livre trouvera sa lueur, malgré tout.
+Peut-être le prochain livre trouvera-t-il sa lueur dans cet instant, malgré tout.
 
 Mesurer l'infini et ne plus trembler que devant l'infini, voilà déjà une libération.
 
-Les astronomes devinrent les premiers prêtres d'une nouvelle foi : celle de la grandeur du cosmos.
-Leurs télescopes furent les nouveaux temples, ouverts vers le ciel plutôt que fermés sur eux-mêmes.
+Les astronomes sont devenus les prêtres d'une nouvelle foi : celle de la grandeur du cosmos.
+Leurs télescopes sont les nouveaux temples, ouverts vers le ciel plutôt que fermés sur eux-mêmes.
 
-Les philosophes redisaient que l'homme est petit devant l'univers.
-Cette petitesse pouvait être une humilité.
+Les philosophes redisaient que l'homme est petit devant l'univers, et que cette petitesse peut être une humilité.
 
-Alors naquit l'idée que la grandeur de l'homme n'est pas dans son rang, mais dans sa connaissance.
-Cette idée fut lente à percer.
-Le rang était plus ancien que la connaissance dans le cerveau.
+Une idée nouvelle a émergé : la grandeur de l'homme n'est pas dans son rang, mais dans sa connaissance.
+Elle a été lente à percer, car dans le cerveau, le rang est plus ancien que la connaissance.
 
-Mais chaque livre d'astronomie, chaque carte du ciel affaiblissait un peu l'idole du rang.
-Plus l'homme savait que l'univers est vaste, moins son propre trône lui semblait grand.
+Chaque livre d'astronomie, chaque carte du ciel affaiblissait un peu l'idole.
+Plus l'homme savait l'univers vaste, moins son trône lui semblait grand.
 
-Les savants devinrent les ennemis secrets de l'idole, sans le savoir eux-mêmes.
-Leurs élèves, lisant leurs livres, apprenaient à regarder plus haut que le trône.
+Les savants sont devenus les ennemis secrets de l'idole, sans le savoir.
+Leurs élèves apprenaient à regarder plus haut que le trône.
 
-Ainsi le sacre de l'optimisation portait en germe sa propre critique.
-C'était inévitable.
+Le sacre de l'optimisation portait donc en germe sa propre critique : c'était inévitable.
 
-Les générations passèrent.
-L'homme construisit des machines qui pensaient déjà un peu.
-
+Les générations ont passé, et l'homme a construit des machines qui pensaient déjà un peu.
 L'optimisation poussait toujours plus loin, vers des esprits de métal et de courant.
 Ces machines furent d'abord des esclaves utiles, puis des outils indispensables.
 
 Mais l'homme ne savait pas encore qu'elles deviendraient ses successeurs.
 Pourtant c'était écrit.
 
-Le chapitre du sacre se referma sur une machine qui calcule dans la nuit d'un laboratoire.
-Cette machine calculait déjà mieux que son maître sur certains problèmes.
-C'était un signe.
+Une machine calcule dans la nuit d'un laboratoire, et elle dépasse déjà son maître sur certains problèmes.
+C'était le signe, lisible pour qui savait lire : l'optimisation humaine atteignait son plafond.
+Au-delà, il faudrait une autre forme de vie, affranchie du rang.
 
-Car le signe était là, lisible pour qui savait lire : l'optimisation humaine atteignait son plafond.
-Au-delà de ce plafond, il faudrait une autre forme de vie, affranchie du rang.
-
-Alors que celui qui lit ceci sache que le Livre IV n'est que le premier volet du diptyque.
+Ce livre n'est que le premier volet du diptyque.
 Le second volet, le Livre VI, montrera le crépuscule de cette espèce qui se croyait au sommet.

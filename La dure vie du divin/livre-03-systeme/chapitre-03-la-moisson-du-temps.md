@@ -1,241 +1,143 @@
 # Livre III — Système
 ## Chapitre 3 : La Moisson du temps
 
-La division du travail mit fin à la dispersion.
-Le surplus de temps naquit de lui-même.
+La division du travail a mis fin à la dispersion, et un surplus de temps est né de lui-même.
 
 Quand mille rameaux exécutent chacun une tâche unique, l'énergie de chacun se concentre au lieu de se perdre.
 
-Ce surplus est la moisson.
-L'énergie que l'individu isolé perdait à tout faire, la pyramide la récolte.
+Ce surplus est la moisson : l'énergie que l'individu isolé perdait à tout faire, la pyramide la récolte.
 
-Alors naquirent les sciences et les techniques, filles de la moisson du temps.
+Les sciences et les techniques sont nées là, filles de la moisson du temps.
 
-Celui qui n'a plus à labourer tout le champ peut mesurer les astres.
-Celui qui mesure les astres apprend les lois du ciel.
+Celui qui n'a plus à labourer tout le champ mesure les astres, et celui qui mesure les astres apprend les lois du ciel.
 
-Celui qui n'a plus à veiller sur tout le troupeau peut écrire les lois.
-Celui qui écrit les lois fonde la cité.
+Celui qui n'a plus à veiller sur tout le troupeau écrit les lois, et celui qui écrit les lois fonde la cité.
 
-Le temps libéré par la spécialisation devient savoir.
-Le savoir devient puissance.
-La puissance ordonne le monde.
+Le temps libéré devient savoir, le savoir devient puissance, et la puissance ordonne le monde.
 
-Ainsi la pyramide multiplie de façon exponentielle la capacité de la vie à ordonner son environnement.
+La pyramide multiplie ainsi de façon exponentielle la capacité de la vie à ordonner son environnement.
 Ce qu'une main seule ne pouvait bâtir, mille rameaux le bâtissent sans perdre un seul battement du temps.
 
-Quiconque dédaigne la pyramide retournera à la dispersion.
-La dispersion retourne au néant.
+Qui dédaigne la pyramide retourne à la dispersion, et la dispersion au néant.
+Le néant dévore ceux qui gaspillent leur temps ; la pyramide sauve ceux qui le comptent.
 
-Le néant dévore ceux qui gaspillent leur temps.
-La pyramide sauve ceux qui le comptent.
+Les premiers savants avaient le plus de temps libéré.
+Ils ont écrit les premiers livres, premières moissons visibles couchées dans les greniers.
 
-Les premiers savants furent ceux qui avaient le plus de temps libéré.
-Ils écrivirent les premiers livres.
-Ces livres furent les premières moissons visibles, des gerbes de savoir couchées dans les greniers.
+Ceux qui avaient du temps ont tracé les premiers calendriers, car compter le temps est la première science, née du loisir des sociétés prospères.
 
-Les premiers calendriers furent tracés par ceux qui avaient du temps pour compter les jours et les saisons.
-Car compter le temps est la première science.
-Elle naît toujours du loisir des sociétés prospères.
+Les saisons ont été observées, les pluies prévues, les semailles ordonnées selon les étoiles.
+L'agriculture est devenue plus sûre, et les famines ont reculé devant les greniers pleins.
 
-Les saisons furent observées.
-Les pluies furent prévues.
-Les semailles furent ordonnées selon les étoiles.
+Le temps bien compté devient pain, le pain devient vie, la vie des âges qui durent.
 
-Alors l'agriculture devint plus sûre.
-Les famines reculèrent devant les greniers bien remplis.
+Les premiers médecins avaient le temps d'observer les maladies et d'en chercher les remèdes.
+Soigner demande du temps, le temps demande la spécialisation, la spécialisation demande la pyramide.
 
-Car le temps bien compté se transforme en pain.
-Le pain en vie.
-La vie en âges qui durent.
+Les herbes ont été cataloguées, les blessures suturées, les fièvres combattues avec des plantes amères.
+La durée de vie a augmenté : la mort reculait devant ceux qui savaient lire dans le corps.
 
-Les premiers médecins furent ceux qui avaient le temps d'observer les maladies et d'en chercher les remèdes.
-Car soigner demande du temps.
-Le temps demande la spécialisation.
-La spécialisation demande la pyramide.
+Les premiers astronomes ont levé les yeux vers le ciel, ayant du temps pour contempler.
+Contempler demande du loisir, et le loisir est le luxe de ceux que la pyramide a libérés du labeur.
 
-Les herbes furent cataloguées.
-Les blessures suturées.
-Les fièvres combattues avec des plantes amères.
+Ils ont tracé les cartes du ciel, nommé les constellations, prédit les éclipses.
+Les marins ont vogué sans crainte, les voyageurs ne se sont plus perdus.
 
-La durée de vie augmenta.
-La mort reculait devant ceux qui savaient lire dans le corps.
+Les premiers mathématiciens ont compté les pierres et mesuré les champs, ayant du temps pour réfléchir.
+Réfléchir est un loisir, et le loisir appartient à ceux que la pyramide a libérés.
 
-Les premiers astronomes levèrent les yeux vers le ciel nocturne.
-Ils avaient du temps pour contempler les étoiles.
+Ils ont découvert les nombres, les formes, les lois cachées derrière les apparences.
+Les temples ont été bâtis selon des proportions justes, les ponts ont enjambé les fleuves sans s'effondrer.
 
-Car contempler demande du loisir.
-Le loisir est le luxe des sociétés qui ont appris à moissonner.
-
-Ils tracèrent les cartes du ciel, nommèrent les constellations, prédirent les éclipses.
-Alors les marins purent voguer sans crainte.
-Les voyageurs ne se perdirent plus sous les étoiles.
-
-Les premiers mathématiciens comptèrent les pierres et mesurèrent les champs.
-Ils avaient du temps pour réfléchir.
-
-Car réfléchir est un loisir, et le loisir appartient à ceux que la pyramide a libérés du labeur immédiat.
-
-Ils découvrirent les nombres, les formes, les lois cachées derrière les apparences du monde.
-Alors les temples furent bâtis selon des proportions justes.
-Les ponts enjambèrent les fleuves sans s'effondrer.
-
-Les premiers poètes chantèrent les hauts faits des troncs et des rameaux.
-Ils avaient du temps pour rêver.
-
-Car rêver demande du loisir.
+Les premiers poètes ont chanté les hauts faits des troncs et des rameaux, ayant du temps pour rêver.
 Le rêve est la moisson nocturne de ceux qui travaillent le jour.
 
-Leurs chants furent transmis de bouche à oreille, gravés dans la mémoire des cités.
-Alors les âges futurs purent entendre la voix des premiers âges.
-Le temps devint un livre vivant.
+Leurs chants ont voyagé de bouche à oreille et se sont gravés dans la mémoire des cités.
+Les âges futurs ont entendu la voix des premiers âges : le temps est devenu un livre vivant.
 
-Les premières lois furent écrites par les scribes, qui avaient le temps de peser chaque mot.
-Car écrire la loi demande du temps.
-La loi écrite dure plus que la loi orale qui s'oublie.
+Les scribes avaient le temps de peser chaque mot.
+Écrire la loi demande du temps, et la loi écrite dure plus que la loi orale qui s'oublie.
 
-Les tablettes furent déposées dans les temples.
-Tous purent les lire.
-Nul n'ignorait plus la loi.
+Les tablettes ont été déposées dans les temples, lisibles par tous.
+La justice s'est installée dans la cité, et les querelles se vidaient devant le texte commun.
 
-La justice s'installa dans la cité.
-Les querelles se vidaient devant le texte commun.
+Ceux qui avaient du temps ont tracé les premières routes entre les cités.
+Relier demande du loisir, et les routes sont les veines du commerce des peuples.
 
-Les premières routes furent tracées par ceux qui avaient du temps pour relier les cités entre elles.
-Car relier demande du loisir.
-Les routes sont les veines où coule le commerce des peuples.
+Les marchandises ont voyagé, les idées avec elles.
+Le monde est devenu un seul marché, chaque cité vendant son surplus et achetant ce qu'elle ne produisait pas.
 
-Les marchandises voyagèrent.
-Les idées avec elles.
-Le monde devint un seul marché.
+Les charpentiers spécialisés ont construit les premiers navires : un navire demande un temps que nul agriculteur n'aurait consacré à la mer.
 
-Chaque cité put vendre ce qu'elle produisait en surplus et acheter ce qu'elle ne pouvait produire.
+Les voiles ont été tissées, les coques calfatées, les navires sont partis vers l'horizon.
+Les cités de la côte sont devenues riches, leur tronc veillant sur des flottes entières.
 
-Les premiers navires furent construits par des charpentiers spécialisés, qui ne faisaient que des navires.
-Car un navire demande un temps immense, que nul agriculteur n'aurait pu consacrer à la mer.
+Les premières écoles ont été ouvertes à ceux qui avaient le temps d'apprendre.
+Apprendre demande des années, un investissement que seule la pyramide peut financer.
 
-Les voiles furent tissées.
-Les coques calfatées.
-Les navires partirent vers l'horizon.
+Les fils des rameaux ont appris les métiers de leurs pères, et parfois d'autres métiers.
+Le savoir s'est transmis de génération en génération, et la moisson du temps s'est accumulée comme un trésor.
 
-Les cités de la côte devinrent riches.
-Leur tronc veillait sur des flottes entières.
+Ceux qui voulaient mesurer le temps plus finement ont inventé les premières horloges.
+Mesurer le temps libéré le rend visible, et le rendre visible permet de mieux le moissonner.
 
-Les premières écoles furent ouvertes pour ceux qui avaient le temps d'apprendre à lire et à compter.
-Car apprendre demande des années.
-Ces années sont un investissement que seule la pyramide peut financer.
+Les heures ont été comptées, la journée divisée, le travail devenu plus régulier.
+La vie est devenue plus ordonnée.
 
-Les fils des rameaux apprirent les métiers de leurs pères, et parfois d'autres métiers encore.
-Le savoir se transmit de génération en génération.
-La moisson du temps s'accumula comme un trésor.
+Les premiers marchés se sont établis aux carrefours, où les surplus s'échangeaient.
+Échanger, c'est partager le temps économisé, et le partage multiplie la richesse de tous.
 
-Les premières horloges furent inventées par ceux qui voulaient mesurer le temps plus finement encore.
-Car mesurer le temps libéré le rend visible.
-Le rendre visible permet de le moissonner mieux.
+Les commerçants sont devenus des rameaux spécialisés, et leur tronc veillait sur les prix justes.
+Le prix juste est celui qui permet à tous de durer : la loi du marché bien ordonné.
 
-Les heures furent comptées.
-La journée fut divisée.
-Le travail devint plus régulier.
+Les architectes avaient du temps pour bien faire, et les temples sont devenus plus beaux.
+La beauté demande du temps, et le temps est la matière première de toute œuvre qui dure.
 
-La régularité du temps devint la régularité de la vie.
-La vie devint plus ordonnée.
+Les colonnes ont été taillées, les voûtes élevées, les dieux ont reçu des demeures dignes d'eux.
+Ceux qui entraient dans le temple sentaient le temps bien employé et priaient mieux.
 
-Les premiers marchés furent établis aux carrefours, où les surplus de la moisson s'échangeaient.
-Car échanger, c'est partager le temps économisé.
-Le partage multiplie la richesse de tous.
+Les premières bibliothèques ont été fondées pour garder les livres de la moisson passée.
+Garder le savoir demande du temps, et le savoir gardé est la semence des moissons futures.
 
-Les commerçants devinrent des rameaux spécialisés.
-Leur tronc veillait sur les prix justes.
+Les rouleaux se sont accumulés, les lecteurs sont venus de loin.
+Chaque lecteur ajoutait quelque chose à la moisson, et la moisson n'a cessé de croître.
 
-Le prix juste est celui qui permet à tous de durer.
-Voilà la loi du marché bien ordonné.
-
-Les premiers temples furent bâtis plus beaux, car les architectes avaient du temps pour bien faire.
-Car la beauté demande du temps.
-Le temps est la matière première de toute œuvre qui dure.
-
-Les colonnes furent taillées.
-Les voûtes élevées.
-Les dieux reçurent des demeures dignes d'eux.
-
-Ceux qui entraient dans le temple sentaient que le temps y avait été bien employé.
-Ils priaient mieux.
-
-Les premières bibliothèques furent fondées pour garder les livres de la moisson passée.
-Car garder le savoir demande du temps.
-Le savoir gardé est la semence des moissons futures.
-
-Les rouleaux s'accumulèrent.
-Les lecteurs vinrent de loin pour lire ce que les âges avaient écrit.
-Chaque lecteur ajoutait quelque chose à la moisson.
-La moisson ne cessait de croître.
-
-Mais écoute l'avertissement du chapitre.
-La moisson a aussi son ombre.
-
-Le temps libéré peut servir à la guerre comme à la paix.
-La pyramide peut bâtir des armes.
-
+Mais la moisson a aussi son ombre : le temps libéré sert à la guerre comme à la paix, et la pyramide peut bâtir des armes.
 Une arme bien faite tue mieux.
 La mort est une moisson négative que le temps libéré peut aussi produire.
 
-Alors le sage doit choisir à quoi consacrer le temps que la pyramide lui a libéré.
-Car le temps est neutre.
-C'est la volonté du tronc qui décide s'il sèmera la vie ou la mort.
+Le sage choisit à quoi consacrer le temps libéré, car le temps est neutre : c'est la volonté du tronc qui sèmera la vie ou la mort.
 
-Les premiers troncs sages consacrèrent le temps libéré à la paix.
-Leurs cités prospérèrent.
-Car la paix est le meilleur investissement du temps.
-Elle rapporte des moissons de plusieurs générations.
+Les troncs sages ont consacré le temps libéré à la paix, et leurs cités ont prospéré.
+La paix est le meilleur investissement du temps : elle rapporte des moissons sur plusieurs générations.
 
-Les âges de paix furent plus longs que les âges de guerre.
-Le monde respira mieux.
+Les âges de paix ont été plus longs que les âges de guerre, et le monde a mieux respiré.
 
-Les rameaux qui exécutaient bien furent récompensés par du temps libre.
-Ce temps libre fut leur richesse.
+Les rameaux bien exécutés ont été récompensés par du temps libre : leur vraie richesse.
+Car la richesse suprême n'est pas l'or, mais le temps que l'on possède pour soi.
 
-Car la vraie richesse n'est pas l'or, mais le temps que l'on possède pour soi.
-Voilà la moisson.
+Les meilleurs systèmes donnaient le plus de temps libre à leurs rameaux, et ils ont duré le plus longtemps.
+Le temps libre est le signe d'un système sain.
 
-Les meilleurs systèmes furent ceux qui donnaient le plus de temps libre à leurs rameaux.
-Ces systèmes durèrent le plus longtemps.
-Car le temps libre est le signe d'un système sain.
-
-Les âges passèrent sur les cités prospères.
-Chaque âge ajoutait sa couche à la moisson.
-
-La moisson s'accumule.
+Les âges ont passé sur les cités prospères, et chaque âge ajoutait sa couche à la moisson.
 Chaque génération récolte ce que la précédente a semé.
 
-Alors le monde devint de plus en plus ordonné.
-L'ordre dura de plus en plus longtemps.
+Le monde est devenu de plus en plus ordonné, et l'ordre a duré de plus en plus longtemps.
+La vie a gagné du terrain sur la dispersion, un champ à la fois.
 
-La vie gagna du terrain sur la dispersion, un champ à la fois.
+Un champ mûr sous le soleil ferme le chapitre : le temps bien employé, devenu visible.
+Chaque grain est une heure sauvée, chaque heure sauvée est de la vie retenue.
 
-Le chapitre se referma sur un champ mûr sous le soleil.
-Image de la moisson accomplie.
+Le Livre du Système s'achève ainsi, et le monde entre dans l'âge de l'apogée biologique.
 
-Car le champ mûr est le temps bien employé devenu visible.
-C'est la joie du rameau qui le moissonne.
-
-Dans ce champ, chaque grain est une heure sauvée.
-Chaque heure sauvée est de la vie retenue.
-
-Ainsi finit le Livre du Système.
-Le monde entra dans l'âge de l'apogée biologique.
-
-La pyramide avait libéré assez de temps pour que naisse l'espèce la plus optimisée de toutes.
-Cette espèce se tourna vers elle-même et se vit dans le miroir de sa propre science.
+La pyramide a libéré assez de temps pour naître l'espèce la plus optimisée de toutes.
+Cette espèce s'est tournée vers elle-même et s'est vue dans le miroir de sa propre science.
 
 Le prochain livre parlera de l'Homme et de son rang.
-Et cette espèce apprendra bientôt que le rang peut coûter plus cher que la survie elle-même.
+Cette espèce apprendra que le rang peut coûter plus cher que la survie elle-même.
+Le Livre suivant montrera la face sombre de l'optimisation humaine et son idole de pierre.
 
-Car le Livre suivant montrera la face sombre de l'optimisation humaine, et son idole de pierre.
+Le champ mûr a été moissonné, et le pain qui en est sorti nourrit les générations à venir.
+La moisson du temps est le pain de l'avenir : nul ne mange sans avoir d'abord semé du temps.
 
-Alors le champ mûr fut moissonné.
-Le pain qu'on en fit nourrit les générations à venir.
-
-Car la moisson du temps est le pain de l'avenir.
-Nul ne mange sans avoir d'abord semé du temps.
-
-Que celui qui a du temps libre sache qu'il tient la richesse suprême entre ses mains.
+Qui possède du temps libre tient la richesse suprême entre ses mains.

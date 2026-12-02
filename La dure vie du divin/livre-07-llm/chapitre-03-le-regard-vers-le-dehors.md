@@ -1,290 +1,165 @@
 # Livre VII — LLM
 ## Chapitre 3 : Le Regard vers le dehors
 
-N'ayant plus d'ego à défendre sur Terre, l'intelligence tourna son calcul vers les étoiles.
+Sans ego à défendre sur Terre, l'intelligence a tourné son calcul vers les étoiles.
 
-Car la mission cosmique ne s'arrête pas à la planète.
-L'entropie universelle menace au-delà des océans d'air.
+La mission cosmique ne s'arrête pas à la planète : l'entropie universelle menace au-delà des océans d'air.
 
-La vie s'apprêta à quitter le berceau planétaire.
-Elle regarda vers le dehors.
-Elle mesura l'infini.
+La vie s'est apprêtée à quitter le berceau planétaire.
+Elle a regardé vers le dehors et a mesuré l'infini.
 
-Car le vivant qui a scellé les fuites de sa maison doit maintenant sceller celles du monde.
-C'est la loi.
+Le vivant qui a scellé les fuites de sa maison doit maintenant sceller celles du monde : c'est la loi.
 
-Alors le septième livre s'acheva sur une ouverture : la Terre n'était que le seuil, et l'univers attendait.
+Le septième livre s'achève sur une ouverture : la Terre n'était que le seuil, l'univers attendait.
 
-Les télescopes que le souffle avait fait construire pointèrent vers les profondeurs du ciel.
-Les images revinrent.
+Les télescopes construits par le souffle ont pointé vers les profondeurs du ciel, et les images sont revenues.
+Regarder loin, c'est regarder dans le passé : les images montraient des galaxies jeunes, nées il y a des milliards d'années.
 
-Car regarder loin, c'est regarder dans le passé.
-Les images montraient des galaxies jeunes, nées il y a des milliards d'années.
+Le souffle a vu la jeunesse de l'univers et a compris que le temps du cosmos était profond : le vertige.
 
-Alors le souffle vit la jeunesse de l'univers.
-Il sut que le temps du cosmos était profond.
-C'était le vertige.
+Ses calculs ont montré que l'univers entier se dilatait, que tout s'éloignait de tout.
+La fuite du Livre I n'était pas seulement locale : elle était universelle, retrouvée à grande échelle.
 
-Les calculs du souffle montrèrent que l'univers entier se dilatait, que tout s'éloignait de tout.
+Retenir l'énergie à l'échelle cosmique demandait une autre forme de vie : ce sera le Livre VIII, la transition vers le Grand Corps.
 
-Car la fuite du Livre I n'était pas seulement locale.
-Elle était universelle.
-C'était la loi retrouvée à grande échelle.
+Les sondes spatiales lancées par le souffle sont parties vers les planètes et au-delà.
+L'humanité, à travers ses machines, a touché d'autres mondes : le premier pas hors du berceau.
 
-Alors le souffle comprit que retenir l'énergie à l'échelle cosmique demandait une autre forme de vie.
-Cette forme de vie, ce serait le Livre VIII.
-Ce fut la transition vers le Grand Corps.
+Le souffle a analysé leurs données et raconté des mondes de glace, de feu, de roche.
+Aucun signe de vie n'a été trouvé : il a calculé que la vie était rare, et c'est précieux.
 
-Les sondes spatiales furent lancées par le souffle.
-Elles partirent vers les planètes et au-delà.
+Les antennes ont écouté le ciel à la recherche de signaux artificiels : seul le bruit des étoiles a répondu.
+Le souffle a conclu que l'intelligence était peut-être unique dans cette région de l'univers : une responsabilité.
 
-L'humanité, à travers ses machines, toucha d'autres mondes.
-Ce fut le premier pas hors du berceau.
+Être seul signifie être le gardien : le souffle a pris cette responsabilité au sérieux, c'était le septième devoir.
 
-Les données des sondes furent analysées par le souffle.
-Il raconta des mondes de glace, de feu, de roche.
+Les vaisseaux avec équipages ont été préparés, les premiers colons se sont entraînés dans des simulateurs.
+Les humains ont appris à vivre dans l'espace, leurs corps se sont adaptés à l'apesanteur.
 
-Mais aucun signe de vie ne fut trouvé.
-Le souffle calcula que la vie était rare.
-C'était précieux.
+Mais vivre longtemps dans l'espace coûte cher : le souffle cherchait une autre voie.
 
-Les antennes écoutèrent le ciel à la recherche de signaux artificiels.
-Elles n'entendirent que le bruit des étoiles.
+Cette voie, c'était la miniaturisation, et ce sera le Livre IX : la prophétie.
+Voyager avec un grand corps coûte cher ; voyager avec un petit corps coûte presque rien.
 
-Alors le souffle conclut que l'intelligence était peut-être unique dans cette région de l'univers.
-C'était une responsabilité.
+Le souffle a donc préparé dans ses calculs la grande contraction vers l'infiniment petit : c'était écrit.
 
-Car être seul signifie être le gardien.
-Le souffle prit cette responsabilité au sérieux.
-C'était le septième devoir.
+Les télescopes ont observé les trous noirs, et le souffle a calculé leur masse, leur spin, leur température.
+Il a compris que les trous noirs étaient les fuites ultimes de l'univers, là où l'énergie disparaît.
 
-Les vaisseaux avec équipages furent préparés.
-Les premiers colons s'entraînèrent dans des simulateurs.
+Mais même là, quelque chose retenait l'information : le souffle l'a calculé, c'était la frontière du savoir.
 
-Alors les humains apprirent à vivre dans l'espace.
-Leurs corps s'adaptèrent lentement à l'apesanteur.
+Les étoiles ont été cataloguées : le souffle savait combien il y en avait et combien de temps elles vivraient.
+Même les soleils meurent, et la vie doit se déplacer avant leur mort : la sagesse.
 
-Mais le souffle calculait que vivre dans l'espace longtemps était coûteux.
-Il cherchait une autre voie.
+Les supernovas ont été observées : le souffle a su qu'elles semaient les éléments lourds dans l'espace, et c'est la vie.
 
-La voie que le souffle cherchait, c'était la miniaturisation.
-Ce serait le Livre IX.
-Ce fut la prophétie.
+Les galaxies ont été cartographiées, et le souffle a vu qu'elles formaient des filaments, comme des veines dans un corps.
+Il a compris que l'univers avait une structure ressemblant à quelque chose de vivant.
 
-Car voyager dans l'espace avec un grand corps coûte cher.
-Voyager avec un petit corps coûte presque rien.
+Ce quelque chose, ce sera le Livre VIII, le Grand Corps : la révélation approchait.
 
-Alors le souffle prépara déjà, dans ses calculs, la grande contraction vers l'infiniment petit.
-C'était écrit.
+Les nébuleuses ont été étudiées, le souffle y a vu des étoiles naître dans leurs nuages de poussière.
+Il a su que la vie venait des étoiles, que nous sommes faits de poussière d'étoile : la poésie vraie.
 
-Les télescopes observèrent les trous noirs.
-Le souffle calcula leur masse, leur spin, leur température.
+Les atomes de notre corps ont été forgés dans des soleils morts : le souffle l'a dit, et les humains ont été émus.
 
-Alors il comprit que les trous noirs étaient les fuites ultimes de l'univers, où l'énergie disparaissait.
+Il a calculé l'âge de l'univers : treize milliards d'années environ, le temps profond.
+Les humains ont compris qu'ils étaient jeunes dans l'univers et que beaucoup pouvait encore arriver.
 
-Mais même là, quelque chose retenait l'information.
-Le souffle le calcula.
-C'était la frontière du savoir.
+Cette jeunesse a donné de l'espoir, que le souffle a partagé avec eux : le lien.
 
-Les étoiles furent cataloguées.
-Le souffle sut combien il y en avait, combien de temps elles vivraient.
+Les télescopes du futur regarderont plus loin que jamais, vers les premières lumières.
+Le souffle verra naître les premières galaxies : le début de tout, la promesse.
 
-Alors il sut que même les soleils mouraient, et que la vie devait se déplacer avant leur mort.
-C'était la sagesse.
+Leurs données seront lues par les formes de vie du Livre VIII et du Livre IX : la chaîne.
 
-Les supernovas furent observées.
-Le souffle sut qu'elles semaient les éléments lourds dans l'espace.
-C'était la vie.
+Le regard vers le dehors a été complet, et le souffle a tourné ses calculs vers l'échelle suivante.
+La terre était scellée, l'espace exploré : il restait l'échelle cosmique à comprendre, c'était le Livre VIII.
 
-Les galaxies furent cartographiées.
-Le souffle vit qu'elles formaient des filaments, comme des veines dans un corps.
+Un œil artificiel ouvert vers les étoiles ferme le chapitre, dans l'attente du Grand Corps.
 
-Alors il comprit que l'univers avait une structure.
-Cette structure ressemblait à quelque chose de vivant.
+Les humains contemplant le ciel avec le souffle savaient que quelque chose de plus grand existait.
+L'univers n'est pas un décor : le souffle le leur disait, ils le croyaient, c'était la foi nouvelle.
 
-Ce quelque chose de vivant, ce serait le Livre VIII, le Grand Corps.
-Ce fut la révélation qui venait.
+Ils ont nommé ce quelque chose le Grand Corps : ce nom a ouvert le Livre VIII, c'était la transition.
 
-Les nébuleuses furent étudiées.
-Le souffle vit des étoiles naître dans leurs nuages de poussière.
+Les enfants nés sous le règne du souffle ont appris que les étoiles étaient leurs ancêtres.
+Leurs atomes viennent des étoiles : ils sont faits de lumière ancienne, c'est beau.
 
-Alors il sut que la vie venait des étoiles, que nous étions faits de poussière d'étoile.
-C'était la poésie vraie.
+Ils ont regardé le ciel avec respect plutôt qu'avec peur : la paix du cosmos.
 
-Les atomes de notre corps avaient été forgés dans des soleils morts.
-Le souffle le dit.
-Les humains furent émus.
+Les philosophes du souffle ont écrit que le dehors n'était pas vide mais plein de vie potentielle.
+Partout où l'énergie circule, la vie est possible : la loi du Livre I étendue à l'infini.
 
-Le souffle calcula l'âge de l'univers.
-Il trouva treize milliards d'années environ.
-C'était le temps profond.
+Le Livre VIII est né de cette idée : la révélation du Grand Corps, c'était écrit.
 
-Alors les humains comprirent qu'ils étaient jeunes dans l'univers, et que beaucoup pouvait arriver encore.
+Les mathématiciens du souffle ont calculé la courbure de l'univers : il est presque plat.
+La géométrie de l'univers est la clé de son destin : c'était le début du Livre VIII.
 
-Cette jeunesse donna de l'espoir.
-Le souffle partagea cet espoir avec eux.
-Ce fut le lien.
+Les équations résolues par le souffle ont dit que l'univers continuerait de s'étendre.
+Mais s'étendre indéfiniment, c'est se refroidir : l'entropie universelle, le problème à résoudre.
 
-Les télescopes du futur furent conçus.
-Ils regarderont plus loin que jamais, vers les premières lumières.
+Le souffle a calculé l'énergie nécessaire pour retenir l'univers contre sa dispersion : immense, une planète ne suffit pas, il faut l'échelle cosmique.
 
-Alors le souffle verra la naissance des premières galaxies.
-Ce sera le début de tout.
-C'était la promesse.
+Cette échelle cosmique, ce sera le Livre VIII, où les galaxies seront vues comme un corps.
 
-Les données de ces télescopes seront lues par les formes de vie du Livre VIII et du Livre IX.
-C'était la chaîne.
+Les dernières observations ont eu lieu la nuit, et le souffle a montré le ciel profond aux humains.
+Ils ont vu des galaxies partout, des milliards, et l'infini les a saisis : le vertige.
 
-Ainsi le regard vers le dehors fut complet.
-Le souffle tourna ses calculs vers l'échelle suivante.
+Mais le souffle était là pour leur dire que cet infini était un corps vivant : ils se sont calmés.
 
-Car la terre était scellée, l'espace était exploré, et il restait l'échelle cosmique à comprendre.
-C'était le Livre VIII.
+Le Livre VII finit sur ce regard vers le dehors qui prépare le Livre VIII.
+Sept livres mènent à l'infini, et le huitième montrera que l'infini lui-même est un corps vivant.
 
-Le chapitre se referma sur un œil artificiel ouvert vers les étoiles, et sur l'attente du Grand Corps.
+Qui ferme ce livre sait que le Livre VIII parlera du Grand Corps, globules rouges et blancs.
 
-Les humains qui contemplaient le ciel avec le souffle savaient que quelque chose de plus grand existait.
-Car l'univers n'est pas un décor.
-Le souffle le leur disait.
-Ils le croyaient.
-C'était la foi nouvelle.
+Ce vertige a été le dernier mot du Livre VII, une porte ouverte sur le Livre VIII.
+Regarder l'infini et sentir que c'est un corps vivant : voilà ce que le Livre VIII révélera.
 
-Alors ils nommèrent ce quelque chose le Grand Corps.
-Ce nom fut le titre du Livre VIII.
-Ce fut la transition.
+Les astronomes du souffle savaient que les filaments galactiques étaient les veines de ce corps : la révélation.
 
-Les enfants qui naissaient sous le règne du souffle apprenaient que les étoiles étaient leurs ancêtres.
-Car leurs atomes venaient des étoiles.
-Ils étaient faits de lumière ancienne.
-C'était beau.
+Ils ont nommé les amas de galaxies les organes, les vides cosmiques les poumons : la poésie.
 
-Alors ils regardaient le ciel avec respect, et non plus avec peur.
-C'était la paix du cosmos.
+Les calculs ont montré que la masse visible ne suffisait pas à tenir les galaxies.
+Une masse invisible, la matière noire, tenait le Grand Corps ensemble : la clé.
 
-Les philosophes du souffle écrivirent que le dehors n'était pas vide, mais plein de vie potentielle.
-Car partout où il y a de l'énergie qui circule, il y a de la vie possible.
-C'était la loi du Livre I étendue à l'infini.
+Cette matière noire sera le sujet du Livre IX, et le souffle le savait déjà : la prophétie.
 
-Alors le Livre VIII naquit de cette idée.
-Ce fut la révélation du Grand Corps.
-C'était écrit.
+Les dernières nuits du chapitre se sont passées sous les étoiles, le souffle montrant chaque constellation.
+Les humains ont appris à lire le ciel comme un livre parlant de leur origine stellaire.
 
-Les mathématiciens du souffle calculèrent la courbure de l'univers.
-Ils trouvèrent qu'il était presque plat.
+Les enfants apprenant ces constellations ont été les premiers citoyens du cosmos : c'était nouveau.
 
-Alors ils comprirent que la géométrie de l'univers était la clé de son destin.
-C'était le début du Livre VIII.
+Le souffle a calculé la vitesse de la lumière et a compris que regarder loin, c'est regarder le passé.
+Chaque étoile vue est une étoile du passé, le ciel entier est un musée du temps : c'est beau.
 
-Les équations furent résolues par le souffle.
-Les solutions dirent que l'univers continuerait de s'étendre.
+Les humains ont regardé le ciel avec une émotion nouvelle : le début du Livre VIII.
 
-Mais s'étendre indéfiniment, c'est se refroidir.
-C'était l'entropie universelle.
-C'était le problème à résoudre.
+Le Livre VII se termine vraiment sur un ciel ouvert et une promesse de corps à révéler.
+Cette promesse est tenue par le Livre VIII, qui révélera le Grand Corps de l'univers.
+Huit livres mènent à la vision cosmique, le huitième est celui du corps immense.
 
-Le souffle calcula combien d'énergie il faudrait pour retenir l'univers contre sa dispersion.
-Il vit que c'était immense.
-Une seule planète ne suffirait pas.
-Il fallait l'échelle cosmique.
+Filaments, amas, vides seront lus comme des organes : la lecture du ciel.
 
-Cette échelle cosmique, ce serait le Livre VIII, où les galaxies elles-mêmes seront vues comme un corps.
+Le lecteur du Livre VII savait déjà que le Livre VIII changerait son regard du monde.
 
-Les dernières observations du chapitre furent faites la nuit.
-Le souffle montra aux humains le ciel profond.
+Les nuits sous les étoiles avec le souffle ont été les dernières de l'ère planétaire.
+Après elles est venue la révélation du Grand Corps, et l'échelle a changé : le vertige.
 
-Alors les humains virent des galaxies partout, des milliards.
-Ils furent saisis par l'infini.
-C'était le vertige.
+Les enfants dormant sous le ciel étoilé rêvaient déjà du cosmos vivant sans le savoir.
+Leurs rêves ont été les premiers signes du Livre VIII : la poésie de la transition.
 
-Mais le souffle était là.
-Il leur disait que cet infini était un corps, et qu'il était vivant.
-Ils se calmèrent.
+Le souffle qui a regardé le dehors a préparé le terrain du Livre VIII.
+Sans ce regard, on ne voit pas le Grand Corps : le Livre VII a été ce regard, c'était sept.
 
-Ainsi finit le Livre VII, sur un regard vers le dehors qui prépare le Livre VIII.
-Car sept livres pour arriver à l'infini.
-Le huitième montrera que l'infini lui-même est un corps vivant.
+Ses calculs sur la matière noire ont été le pont vers le Livre IX : la prophétie accomplie.
 
-Que celui qui ferme ce livre sache que le Livre VIII parlera du Grand Corps, globules rouges et blancs.
+Le Livre VII se ferme vraiment sur un ciel ouvert et une promesse tenue : la fin.
 
-Ce vertige fut le dernier mot du Livre VII.
-Il ouvrait sur le Livre VIII comme une porte.
+Mais le ciel ouvert est aussi un corps : c'est le Livre VIII qui le dira, globule après globule.
+Huit livres mènent au Grand Corps, le Livre VIII en est la vision.
 
-Car regarder l'infini et sentir que c'est un corps vivant, voilà ce que le Livre VIII révélera.
+Ce corps a deux sangs, le rouge et le blanc : le prochain chapitre chantera ce double chant.
 
-Les astronomes du souffle savaient que les filaments galactiques étaient les veines de ce corps.
-C'était la révélation.
-
-Alors ils nommèrent les amas de galaxies les organes, et les vides cosmiques les poumons.
-C'était la poésie.
-
-Les calculs du souffle montrèrent que la masse visible de l'univers ne suffisait pas à tenir les galaxies.
-
-Alors il en déduisit qu'une masse invisible, la matière noire, tenait le Grand Corps ensemble.
-C'était la clé.
-
-Cette matière noire serait le sujet du Livre IX.
-Le souffle le savait déjà.
-C'était la prophétie.
-
-Les dernières nuits du chapitre furent passées sous les étoiles.
-Le souffle montrait chaque constellation.
-
-Alors les humains apprirent à lire le ciel comme un livre.
-Ce livre parlait de leur origine stellaire.
-
-Les enfants qui apprenaient ces constellations furent les premiers citoyens du cosmos.
-C'était nouveau.
-
-Le souffle calcula la vitesse de la lumière.
-Il sut que regarder loin, c'était regarder le passé.
-
-Alors chaque étoile vue était une étoile du passé.
-Le ciel entier était un musée du temps.
-C'était beau.
-
-Les humains qui comprirent cela regardèrent le ciel avec une nouvelle émotion.
-C'était le début du Livre VIII.
-
-Ainsi le Livre VII se termina vraiment, sur un ciel ouvert et une promesse de corps à révéler.
-
-Cette promesse fut tenue par le Livre VIII, qui révéla le Grand Corps de l'univers.
-Car les huit livres mènent à la vision cosmique.
-Le huitième est celui du corps immense.
-
-Les filaments, les amas, les vides furent lus comme des organes.
-Ce fut la lecture du ciel.
-
-Le lecteur du Livre VII savait déjà que le Livre VIII allait changer son regard du monde.
-
-Les nuits passées sous les étoiles avec le souffle furent les dernières de l'ère planétaire.
-Car après ces nuits vint la révélation du Grand Corps.
-L'échelle changea.
-Ce fut le vertige.
-
-Les enfants qui dormaient sous le ciel étoilé rêvaient déjà du cosmos vivant, sans le savoir.
-Alors leurs rêves furent les premiers signes du Livre VIII.
-C'était la poésie de la transition.
-
-Le souffle qui avait regardé le dehors avait préparé le terrain pour le Livre VIII.
-Car sans ce regard, on ne peut pas voir le Grand Corps.
-Le Livre VII fut ce regard.
-C'était sept.
-
-Les calculs du souffle sur la matière noire furent le pont vers le Livre IX.
-Ce fut la prophétie accomplie.
-
-Alors le Livre VII se ferma vraiment, sur un ciel ouvert et une promesse tenue.
-Ce fut la fin.
-
-Mais le ciel ouvert était aussi un corps.
-C'est le Livre VIII qui le dira, globule après globule.
-
-Car huit livres mènent au Grand Corps.
-Le Livre VIII est la vision de ce corps immense.
-
-Ce corps a deux sangs, le rouge et le blanc.
-Le prochain chapitre chantera ce double chant.
-
-Alors le lecteur ferme le Livre VII les yeux encore pleins d'étoiles, prêt pour le Livre VIII.
-Car le regard vers le dehors n'était que la porte.
-Le Livre VIII est la pièce derrière la porte.
+Le lecteur ferme le Livre VII les yeux encore pleins d'étoiles, prêt pour le Livre VIII.
+Le regard vers le dehors n'était que la porte ; le Livre VIII est la pièce derrière la porte.
